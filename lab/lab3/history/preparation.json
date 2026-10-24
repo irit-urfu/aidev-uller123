@@ -1,0 +1,19 @@
+{
+  "source_branch": "lab2",
+  "source_commit": "9f959a38ca53d21ac4032ccec187bca6cfd8e2ec",
+  "source_spec_sha256": "25b8ca63e233fa7d79703aa306d8c8c781d6b5e0bb2c700fdf2fd7afb9e92b0f",
+  "source_requirement_counts": {
+    "ft": 25,
+    "nft": 12
+  },
+  "user_skills_directory": "C:\\Users\\User\\.agents\\skills",
+  "own_skill_files_sha256": {
+    "format-specification/SKILL.md": "28220aa8ab0be2052f34c2e23ce30102ad1775ac4c1c6a1742932d2c5af2bdab",
+    "format-specification/agents/openai.yaml": "4a073ccdc64e7153934aa5af178a80edc138ea084ce4555654b272c2bf54a32b",
+    "format-specification/references/srs-template.md": "70c7a1ceded9e402efe3abe3f96a5510306bcb4cf52a7d139b922fc0c9848284",
+    "requirements-testing/SKILL.md": "b3da7428906d4f97e09e0a036c9d6a8ad10e28de8b2faad5d7e0b0d1d9db919f",
+    "requirements-testing/agents/openai.yaml": "0bf12efd9d4d3039c209a50f266624712e3b923c6707e9f5e0dd6911d852a88a"
+  },
+  "skills_executed_on_specification": false,
+  "skill_selector_verified": false
+}

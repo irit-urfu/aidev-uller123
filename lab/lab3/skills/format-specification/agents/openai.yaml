@@ -1,0 +1,4 @@
+interface:
+  display_name: "Оформление спецификации"
+  short_description: "Оформление готовых требований в учебный SRS"
+  default_prompt: "Используй $format-specification для оформления готовой спецификации без изменения требований."
