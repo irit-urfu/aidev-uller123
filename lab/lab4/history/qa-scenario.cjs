@@ -1,0 +1,78 @@
+const {chromium}=require('C:/Users/User/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs=require('fs'),path=require('path'),assert=require('assert');
+const root=__dirname, out=path.join(root,'screenshots');fs.mkdirSync(out,{recursive:true});
+(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true});
+ const context=await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,locale:'ru-RU',reducedMotion:'reduce'});
+ const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const url=require('url').pathToFileURL(path.join(root,'dist/index.html')).href;
+ const snap=async name=>{await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(200);await page.screenshot({path:path.join(out,name),fullPage:false})};
+ await page.goto(url,{waitUntil:'networkidle'});
+ await page.locator('h1').waitFor();
+ assert.equal(await page.locator('.card').count(),6);
+ await page.locator('a[href="#routes"]').click();
+ await page.locator('#routes').scrollIntoViewIfNeeded();
+ await page.evaluate(()=>document.getElementById('routes').scrollIntoView({block:'start'}));
+ await snap('01-catalog-mobile.png');
+ await page.locator('[data-action="all"]').first().click();
+ assert.equal(await page.locator('.card').count(),20);
+ await snap('01b-full-catalog-mobile.png');
+ await page.locator('[data-action="topic"][data-id="museums"]').click();
+ const museumCount=await page.locator('.card').count();assert(museumCount>2,'Expanded museum choice');
+ assert.equal(await page.locator('[data-id="museums"]').getAttribute('aria-pressed'),'true');
+ await snap('02-interest-museums-mobile.png');
+ await page.locator('.card[data-tour="museum"] .card-main').click();
+ await page.waitForURL(/#route\/museum$/);
+ assert.equal(await page.locator('.detail-title h1').innerText(),'Город, который рассказывает');
+ await snap('03-route-mobile.png');
+ const firstStop=page.locator('.stop[data-place="architecture"]');
+ await firstStop.scrollIntoViewIfNeeded();
+ await page.evaluate(()=>document.querySelector('[data-place="architecture"]').scrollIntoView({block:'start'}));
+ assert((await firstStop.innerText()).includes('Горького'));
+ const mapHref=await firstStop.locator('.map-link').getAttribute('href');assert(mapHref.includes('/1053402153/'));
+ assert.equal(await firstStop.locator('.map-link').getAttribute('target'),'_blank');
+ assert((await firstStop.innerText()).includes('400'));
+ await snap('04-stop-mobile.png');
+ await page.evaluate(()=>window.scrollTo(0,0));
+ await page.locator('.detail-title [data-action="save"]').click();
+ assert.equal(await page.locator('.detail-title [data-action="save"]').getAttribute('aria-pressed'),'true');
+ await snap('05-save-mobile.png');
+ await page.locator('.nav-fav').click();
+ await page.waitForURL(/#favorites$/);
+ await page.locator('.saved-header').waitFor();
+ assert.equal(await page.locator('.card').count(),1);
+ assert.equal(await page.locator('.card').getAttribute('data-tour'),'museum');
+ await snap('06-favorites-mobile.png');
+ await page.reload({waitUntil:'networkidle'});assert.equal(await page.locator('.card').getAttribute('data-tour'),'museum');
+ // Independently verify all-catalog mode, union semantics, sorting and navigation preservation.
+ await page.locator('.brand').click();
+ await page.locator('[data-action="topic"][data-id="museums"]').click();
+ await page.locator('[data-action="all"]').first().click();assert.equal(await page.locator('.card').count(),20);
+ assert.equal(await page.locator('[data-id="museums"]').getAttribute('aria-pressed'),'true');
+ assert.equal(await page.locator('.mode-note').count(),1);
+ await page.locator('[data-id="architecture"][data-action="topic"]').click();
+ const cardIds=await page.locator('.card').evaluateAll(nodes=>nodes.map(n=>n.dataset.tour));assert.equal(cardIds.length,new Set(cardIds).size);
+ await page.selectOption('#sort','desc');
+ const times=await page.locator('.card-meta').evaluateAll(nodes=>nodes.map(n=>Number(n.textContent.match(/≈ (\d+) мин/)[1])));
+ assert(times.every((v,i)=>i===0||times[i-1]>=v));
+ await page.locator('[data-id="museums"][data-action="topic"]').click();
+ await page.locator('[data-id="architecture"][data-action="topic"]').click();assert.equal(await page.locator('.card').count(),6);
+ // Every route opens, every stop has a non-placeholder address and real prepared map target.
+ for(const id of await page.evaluate(()=>tours.map(t=>t.id))){
+   await page.goto(url+'#route/'+id,{waitUntil:'domcontentloaded'});
+   await page.waitForFunction(id=>document.querySelector('.detail-title h1')?.textContent===tours.find(t=>t.id===id)?.title,id);
+   const stopCount=await page.locator('.stop').count();assert(stopCount>=2&&stopCount<=10);
+   assert.equal(await page.locator('.stop .map-link').count(),stopCount);
+   assert(!(await page.locator('body').innerText()).includes('точный адрес будет добавлен'));
+ }
+ const dataCheck=await page.evaluate(()=>({routes:tours.length,recommendations:tours.filter(t=>t.recommended).length,places:Object.keys(places).length,missingAssets:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src)}));
+ assert.equal(dataCheck.missingAssets.length,0);
+ // Desktop screenshot and overflow checks at both principal sizes.
+ await page.setViewportSize({width:1440,height:900});await page.goto(url,{waitUntil:'networkidle'});await snap('07-home-desktop.png');
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.setViewportSize({width:360,height:800});await page.goto(url+'#route/museum',{waitUntil:'networkidle'});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ assert.equal(errors.length,0,errors.join('\n'));
+ fs.writeFileSync(path.join(root,'qa-results.json'),JSON.stringify({tool:'Isolated headless Microsoft Edge / Playwright',...dataCheck,museumChoices:museumCount,mainScenario:'recommendations → full catalog → museums → route/museum → architecture stop → save → favorites/museum',screenshots:['01-catalog-mobile.png','01b-full-catalog-mobile.png','02-interest-museums-mobile.png','03-route-mobile.png','04-stop-mobile.png','05-save-mobile.png','06-favorites-mobile.png','07-home-desktop.png'],checks:['6 initial recommendations','20 full-catalog routes','ANY-interest filtering without duplicates','selection retained while filtering disabled','sort descending','last deselection restores recommendations','same route saved and shown in favorites','favorites persist across page reload','20 route pages have 2–10 stops and prepared map links','no horizontal overflow at 360px and 1440px','no uncaught JavaScript errors'],limitations:['No Safari, load or performance acceptance tests','External map destination content not tested; stored link target verified','Some covers may remain explicitly labelled illustrations']},null,2));
+ await browser.close();console.log('Scenario passed; 8 real screenshots saved. '+JSON.stringify(dataCheck));
+})().catch(e=>{console.error(e.stack);process.exit(1)});

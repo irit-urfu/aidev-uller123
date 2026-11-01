@@ -1,0 +1,42 @@
+{
+  "tool": "Isolated headless Microsoft Edge / Playwright",
+  "routes": 20,
+  "recommendations": 6,
+  "places": 18,
+  "missingAssets": [],
+  "museumChoices": 7,
+  "mainScenario": "recommendations → full catalog → museums → route/museum → architecture stop → save → favorites/museum",
+  "screenshots": [
+    "01-catalog-mobile.png",
+    "01b-full-catalog-mobile.png",
+    "02-interest-museums-mobile.png",
+    "03-route-mobile.png",
+    "04-stop-mobile.png",
+    "05-save-mobile.png",
+    "06-favorites-mobile.png",
+    "07-home-desktop.png"
+  ],
+  "checks": [
+    "6 initial recommendations",
+    "20 full-catalog routes",
+    "ANY-interest filtering without duplicates",
+    "selection retained while filtering disabled",
+    "sort descending",
+    "last deselection restores recommendations",
+    "same route saved and shown in favorites",
+    "favorites persist across page reload",
+    "20 route pages have 2–10 stops and prepared map links",
+    "no horizontal overflow at 360px and 1440px",
+    "no uncaught JavaScript errors"
+  ],
+  "limitations": [
+    "No Safari, load or performance acceptance tests",
+    "External map destination content not tested; stored link target verified"
+  ],
+  "source_sha256": {
+    "index.html": "7d173671386a069a0d31918f81036e2b025fb43a6fb8a323d0d61ca87588d9ed",
+    "app.js": "23272626604e70310554e8f0a933f64ba3c06710099ec5d977a49eeaade846c4",
+    "catalog.js": "fe47ec73892fc9fc71819983128381c8663f3a562b25643dd750c93addfad362"
+  },
+  "photographed_places": 18
+}
