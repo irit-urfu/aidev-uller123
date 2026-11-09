@@ -1,0 +1,16 @@
+{
+  "external_reviews_received": 2,
+  "points_in_second_review": 7,
+  "points_addressed": 7,
+  "functional_requirements": 25,
+  "nonfunctional_requirements": 12,
+  "price_fixture_routes": 6,
+  "application_tests_run": false,
+  "review3_sha256": {
+    "spec": "fff87656b1819759dc662ecd8a577e4063919957710920ad1ac1ba8276c41a96",
+    "vision": "5ee589f15f119bf7d9aa886d023c0ed66d2af00b6325f1721809d81cbb5d4980",
+    "product": "3a1b1072fccbc84eb12577994240e4b381066785d57790041d2cd2bd617456ff",
+    "design": "e30e38213fd3349170d9c51476d5202222d4a4dcf5c0b85765626471b3103080",
+    "testing": "c7430cb8d306a9a9efdd664d222872112a0dad9bcea9a823c6dbf6cdb207358d"
+  }
+}

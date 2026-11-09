@@ -1,0 +1,21 @@
+{
+  "reviewer": "Claude",
+  "external_review_rounds_completed": 1,
+  "review_points": 23,
+  "decisions": {
+    "accepted": 21,
+    "rejected_change_with_clarification": 1,
+    "partially_accepted": 1
+  },
+  "functional_requirements": 25,
+  "nonfunctional_requirements": 12,
+  "real_routes_minimum": 20,
+  "application_tests_run": false,
+  "review_v2_sha256": {
+    "spec": "fff87656b1819759dc662ecd8a577e4063919957710920ad1ac1ba8276c41a96",
+    "vision": "836a19ef6145688bcce3e407aa6e9ceb9378cd6cdc97c44a3daeb69d2d6e1ce0",
+    "product": "3b8bf3ea318ae56c8770a15c118b51863050c5581c148f7766a80c1cc4d9a68b",
+    "design": "52ec04a93e54b157cd4475ea7bcef0d16d923f10c6e848e198a06d75750f0b66",
+    "testing": "5ebd0ac940fb3c1b7fe0b38ef24680910241d9e378207c655c2883555b5724ec"
+  }
+}

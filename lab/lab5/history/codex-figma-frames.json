@@ -1,0 +1,58 @@
+[
+  {
+    "id": "2022:897",
+    "key": "catalog",
+    "name": "Э-1.1 Каталог — рекомендации",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-897",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "2022:1020",
+    "key": "museums",
+    "name": "Э-1.2 Каталог — музеи",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-1020",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "2022:1149",
+    "key": "overview",
+    "name": "Э-2.1 Маршрут — обзор",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-1149",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "2022:1177",
+    "key": "stops",
+    "name": "Э-2.2 Маршрут — остановки",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-1177",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "2022:1233",
+    "key": "saved",
+    "name": "Э-2.3 Маршрут — сохранён",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-1233",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "2022:1261",
+    "key": "favorites",
+    "name": "Э-3.1 Избранное — один маршрут",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-1261",
+    "width": 390,
+    "height": 844
+  },
+  {
+    "id": "2022:1297",
+    "key": "fromfavorites",
+    "name": "Э-2.В Маршрут — из избранного",
+    "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2022-1297",
+    "width": 390,
+    "height": 844
+  }
+]

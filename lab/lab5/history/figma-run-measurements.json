@@ -1,0 +1,29 @@
+{
+  "before": {
+    "source": "user screenshot credits-before.png",
+    "organization": "fiit-urfu-craft",
+    "metric": "Ежемесячная ИИ квота",
+    "display": "1,4 / 2 000",
+    "counter": 1.4,
+    "limit": 2000
+  },
+  "after": {
+    "source": "images/credits-after-sourcecraft.jpg",
+    "metric": "Использовано квоты — ежемесячной",
+    "display": "410 / 2000",
+    "counter": 410,
+    "organization": "not displayed in this menu; account yurokonelove",
+    "captured_at": "2026-11-09T06:55:35.194058+00:00"
+  },
+  "delta": 408.6,
+  "drawing_started_at": "2026-11-08T20:14:08.927000+00:00",
+  "drawing_finished_at": null,
+  "status": "SourceCraft failed; Codex completed seven editable frames; cloud sync not confirmed",
+  "delta_note": "Approximate account counter difference, not isolated task billing. Before and after are different UI surfaces; after organization not independently displayed. SourceCraft retries share the same task; Codex is not billed by this counter.",
+  "first_cancel_at": "2026-11-08T20:55:34.612000+00:00",
+  "first_attempt_elapsed_seconds": 2485.685,
+  "last_resume_at": "2026-11-09T06:18:54.606000+00:00",
+  "active_total_seconds": null,
+  "codex_mcp_build_start": "2026-11-09T06:35:32.910Z",
+  "codex_mcp_build_end": "2026-11-09T06:40:34.298000+00:00"
+}

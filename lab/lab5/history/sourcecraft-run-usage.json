@@ -1,0 +1,884 @@
+{
+  "source": "ui_messages.json; metadata only",
+  "drawingStart": 1794168848927,
+  "events": [
+    {
+      "ts": 1794168848957,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 15361,
+        "tokensOut": 168,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168857192,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 15902,
+        "tokensOut": 142,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168862492,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 23298,
+        "tokensOut": 152,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168867189,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 34961,
+        "tokensOut": 144,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168872475,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 41395,
+        "tokensOut": 91,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168899760,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 42078,
+        "tokensOut": 121,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168921935,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 43756,
+        "tokensOut": 2522,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794168979053,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 46944,
+        "tokensOut": 1637,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169012427,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 49047,
+        "tokensOut": 654,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169091214,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 50220,
+        "tokensOut": 55,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169100004,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 50898,
+        "tokensOut": 384,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169115427,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 51852,
+        "tokensOut": 55,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169218978,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 52603,
+        "tokensOut": 298,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169323839,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 53409,
+        "tokensOut": 219,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169356166,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 54229,
+        "tokensOut": 285,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169433988,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 55323,
+        "tokensOut": 550,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794169445088,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 136311,
+        "tokensOut": 65536,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170109774,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 137384,
+        "tokensOut": 380,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170177165,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 138271,
+        "tokensOut": 940,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170253030,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 139890,
+        "tokensOut": 966,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170312329,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 141451,
+        "tokensOut": 557,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170329208,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 142516,
+        "tokensOut": 130,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170479812,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 143214,
+        "tokensOut": 1099,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170514201,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 144891,
+        "tokensOut": 824,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170532624,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 146293,
+        "tokensOut": 734,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170559459,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 148310,
+        "tokensOut": 1324,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794170586851,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 150222,
+        "tokensOut": 65536,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794171334612,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "user_cancelled"
+      }
+    },
+    {
+      "ts": 1794171496571,
+      "kind": "resume_task"
+    },
+    {
+      "ts": 1794171603803,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "user_cancelled"
+      }
+    },
+    {
+      "ts": 1794202288727,
+      "kind": "resume_task"
+    },
+    {
+      "ts": 1794202291197,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "user_cancelled"
+      }
+    },
+    {
+      "ts": 1794202292666,
+      "kind": "resume_task"
+    },
+    {
+      "ts": 1794202293406,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794202364772,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794202446234,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 216541,
+        "tokensOut": 1294,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794202584678,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 218420,
+        "tokensOut": 55,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794202681861,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 219187,
+        "tokensOut": 661,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794202698264,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 271169,
+        "tokensOut": 718,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794202716974,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 316236,
+        "tokensOut": 542,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794202734333,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 317364,
+        "tokensOut": 21,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794202761870,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 318251,
+        "tokensOut": 565,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794203423022,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 319339,
+        "tokensOut": 21,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794203617512,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 320319,
+        "tokensOut": 1009,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794203639434,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794203710492,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 321862,
+        "tokensOut": 1186,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794203733934,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794203805088,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794203886486,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 323582,
+        "tokensOut": 629,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794203917161,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 324756,
+        "tokensOut": 347,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794203994403,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 325660,
+        "tokensOut": 133,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204021225,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 326483,
+        "tokensOut": 158,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204060463,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 327330,
+        "tokensOut": 352,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204193191,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 328391,
+        "tokensOut": 340,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204211676,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 329434,
+        "tokensOut": 642,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204241988,
+      "kind": "resume_task"
+    },
+    {
+      "ts": 1794204243456,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 330845,
+        "tokensOut": 121,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204288847,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 331514,
+        "tokensOut": 113,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204367762,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 332308,
+        "tokensOut": 283,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204376896,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 338738,
+        "tokensOut": 830,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204431485,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 345238,
+        "tokensOut": 1201,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204483169,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 347176,
+        "tokensOut": 1283,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204525297,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 349173,
+        "tokensOut": 853,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204544882,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794204616118,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 350758,
+        "tokensOut": 771,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204650417,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 352249,
+        "tokensOut": 191,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204662969,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 353169,
+        "tokensOut": 1578,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204695044,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794204756807,
+      "kind": "resume_task"
+    },
+    {
+      "ts": 1794204759501,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 355503,
+        "tokensOut": 1146,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204787500,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 357379,
+        "tokensOut": 1359,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0
+      }
+    },
+    {
+      "ts": 1794204818871,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794204890063,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794204971515,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794205073159,
+      "kind": "api_req_started",
+      "usage": {
+        "apiProtocol": "openai",
+        "tokensIn": 0,
+        "tokensOut": 0,
+        "cacheWrites": 0,
+        "cacheReads": 0,
+        "cost": 0,
+        "cancelReason": "streaming_failed"
+      }
+    },
+    {
+      "ts": 1794205134606,
+      "kind": "resume_task"
+    }
+  ]
+}
