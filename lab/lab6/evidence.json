@@ -1,0 +1,1100 @@
+{
+  "section": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2040-216",
+  "brand": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/?node-id=2040-217",
+  "frame_count": 25,
+  "frames": {
+    "1.1": {
+      "nodeId": "2041:3557",
+      "name": "Э-1.1 Рекомендации · телефон",
+      "key": "1.1",
+      "width": 390,
+      "height": 844,
+      "textCount": 49,
+      "horizontalFit": [],
+      "imageHashes": 5,
+      "autoLayout": 60,
+      "instances": 9
+    },
+    "1.2": {
+      "nodeId": "2041:3744",
+      "name": "Э-1.2 Музеи · телефон",
+      "key": "1.2",
+      "width": 390,
+      "height": 844,
+      "textCount": 54,
+      "horizontalFit": [],
+      "imageHashes": 4,
+      "autoLayout": 65,
+      "instances": 9
+    },
+    "1.3": {
+      "nodeId": "2041:3952",
+      "name": "Э-1.3 Несколько тем, сначала длинные · телефон",
+      "key": "1.3",
+      "width": 390,
+      "height": 844,
+      "textCount": 28,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 34,
+      "instances": 9
+    },
+    "1.4": {
+      "nodeId": "2041:4045",
+      "name": "Э-1.4 Весь каталог · телефон",
+      "key": "1.4",
+      "width": 390,
+      "height": 844,
+      "textCount": 133,
+      "horizontalFit": [],
+      "imageHashes": 11,
+      "autoLayout": 157,
+      "instances": 9
+    },
+    "1.5": {
+      "nodeId": "2041:4583",
+      "name": "Э-1.5 Нет совпадений · телефон",
+      "key": "1.5",
+      "width": 390,
+      "height": 844,
+      "textCount": 12,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 16,
+      "instances": 9
+    },
+    "1.6": {
+      "nodeId": "2041:4619",
+      "name": "Э-1.6 Загрузка каталога · телефон",
+      "key": "1.6",
+      "width": 390,
+      "height": 844,
+      "textCount": 5,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 6,
+      "instances": 2
+    },
+    "1.7": {
+      "nodeId": "2041:4638",
+      "name": "Э-1.7 Ошибка каталога · телефон",
+      "key": "1.7",
+      "width": 390,
+      "height": 844,
+      "textCount": 6,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 8,
+      "instances": 3
+    },
+    "2.1": {
+      "nodeId": "2041:4662",
+      "name": "Э-2.1 Обзор маршрута · телефон",
+      "key": "2.1",
+      "width": 390,
+      "height": 844,
+      "textCount": 15,
+      "horizontalFit": [],
+      "imageHashes": 1,
+      "autoLayout": 15,
+      "instances": 5
+    },
+    "2.2": {
+      "nodeId": "2041:4718",
+      "name": "Э-2.2 Остановки · телефон",
+      "key": "2.2",
+      "width": 390,
+      "height": 844,
+      "textCount": 35,
+      "horizontalFit": [],
+      "imageHashes": 3,
+      "autoLayout": 25,
+      "instances": 8
+    },
+    "2.3": {
+      "nodeId": "2041:4794",
+      "name": "Э-2.3 Маршрут сохранён · телефон",
+      "key": "2.3",
+      "width": 390,
+      "height": 844,
+      "textCount": 15,
+      "horizontalFit": [],
+      "imageHashes": 1,
+      "autoLayout": 15,
+      "instances": 5
+    },
+    "2.4": {
+      "nodeId": "2041:4844",
+      "name": "Э-2.4 Маршрут из избранного · телефон",
+      "key": "2.4",
+      "width": 390,
+      "height": 844,
+      "textCount": 15,
+      "horizontalFit": [],
+      "imageHashes": 1,
+      "autoLayout": 15,
+      "instances": 5
+    },
+    "2.5": {
+      "nodeId": "2041:4892",
+      "name": "Э-2.5 Все расходы известны · телефон",
+      "key": "2.5",
+      "width": 390,
+      "height": 844,
+      "textCount": 23,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 19,
+      "instances": 3
+    },
+    "2.6": {
+      "nodeId": "2041:4948",
+      "name": "Э-2.6 Бесплатно · телефон",
+      "key": "2.6",
+      "width": 390,
+      "height": 844,
+      "textCount": 23,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 19,
+      "instances": 3
+    },
+    "2.7": {
+      "nodeId": "2041:5004",
+      "name": "Э-2.7 Известная часть равна нулю · телефон",
+      "key": "2.7",
+      "width": 390,
+      "height": 844,
+      "textCount": 23,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 20,
+      "instances": 3
+    },
+    "2.8": {
+      "nodeId": "2041:5064",
+      "name": "Э-2.8 Все цены неизвестны · телефон",
+      "key": "2.8",
+      "width": 390,
+      "height": 844,
+      "textCount": 21,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 19,
+      "instances": 3
+    },
+    "2.9": {
+      "nodeId": "2041:5118",
+      "name": "Э-2.9 Загрузка маршрута · телефон",
+      "key": "2.9",
+      "width": 390,
+      "height": 844,
+      "textCount": 5,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 7,
+      "instances": 3
+    },
+    "2.10": {
+      "nodeId": "2041:5140",
+      "name": "Э-2.10 Ошибка из каталога · телефон",
+      "key": "2.10",
+      "width": 390,
+      "height": 844,
+      "textCount": 6,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 9,
+      "instances": 4
+    },
+    "2.11": {
+      "nodeId": "2041:5163",
+      "name": "Э-2.11 Ошибка из избранного · телефон",
+      "key": "2.11",
+      "width": 390,
+      "height": 844,
+      "textCount": 6,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 9,
+      "instances": 4
+    },
+    "3.1": {
+      "nodeId": "2041:5186",
+      "name": "Э-3.1 Сохранённые маршруты · телефон",
+      "key": "3.1",
+      "width": 390,
+      "height": 844,
+      "textCount": 12,
+      "horizontalFit": [],
+      "imageHashes": 1,
+      "autoLayout": 14,
+      "instances": 3
+    },
+    "3.2": {
+      "nodeId": "2041:5231",
+      "name": "Э-3.2 Избранное пусто · телефон",
+      "key": "3.2",
+      "width": 390,
+      "height": 844,
+      "textCount": 6,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 8,
+      "instances": 3
+    },
+    "3.3": {
+      "nodeId": "2041:5252",
+      "name": "Э-3.3 Временное избранное · телефон",
+      "key": "3.3",
+      "width": 390,
+      "height": 844,
+      "textCount": 13,
+      "horizontalFit": [],
+      "imageHashes": 1,
+      "autoLayout": 15,
+      "instances": 3
+    },
+    "3.4": {
+      "nodeId": "2041:5300",
+      "name": "Э-3.4 Временное избранное пусто · телефон",
+      "key": "3.4",
+      "width": 390,
+      "height": 844,
+      "textCount": 7,
+      "horizontalFit": [],
+      "imageHashes": 0,
+      "autoLayout": 9,
+      "instances": 3
+    },
+    "1.desktop": {
+      "nodeId": "2041:5324",
+      "name": "Э-1.desktop Каталог · десктоп",
+      "key": "1.desktop",
+      "width": 1440,
+      "height": 900,
+      "textCount": 49,
+      "horizontalFit": [],
+      "imageHashes": 5,
+      "autoLayout": 60,
+      "instances": 9
+    },
+    "2.desktop": {
+      "nodeId": "2041:5515",
+      "name": "Э-2.desktop Маршрут · десктоп",
+      "key": "2.desktop",
+      "width": 1440,
+      "height": 900,
+      "textCount": 45,
+      "horizontalFit": [],
+      "imageHashes": 3,
+      "autoLayout": 36,
+      "instances": 10
+    },
+    "3.desktop": {
+      "nodeId": "2041:5629",
+      "name": "Э-3.desktop Избранное · десктоп",
+      "key": "3.desktop",
+      "width": 1440,
+      "height": 900,
+      "textCount": 12,
+      "horizontalFit": [],
+      "imageHashes": 1,
+      "autoLayout": 14,
+      "instances": 3
+    }
+  },
+  "prototype": {
+    "sectionId": "2040:216",
+    "connectionCount": 27,
+    "connections": [
+      {
+        "from": "1.1",
+        "action": "Тема / museums",
+        "to": "1.2",
+        "id": "2041:3585",
+        "destination": "2041:3744"
+      },
+      {
+        "from": "1.2",
+        "action": "Тема / architecture",
+        "to": "1.3",
+        "id": "2041:3760",
+        "destination": "2041:3952"
+      },
+      {
+        "from": "1.2",
+        "action": "Карточка / museum",
+        "to": "2.1",
+        "id": "2041:3802",
+        "destination": "2041:4662"
+      },
+      {
+        "from": "1.2",
+        "action": "Показать всё",
+        "to": "1.4",
+        "id": "2041:3773",
+        "destination": "2041:4045"
+      },
+      {
+        "from": "1.5",
+        "action": "Показать всё",
+        "to": "1.4",
+        "id": "2041:4612",
+        "destination": "2041:4045"
+      },
+      {
+        "from": "1.7",
+        "action": "Повтор загрузки",
+        "to": "1.1",
+        "id": "2041:4660",
+        "destination": "2041:3557"
+      },
+      {
+        "from": "2.1",
+        "action": "К остановкам",
+        "to": "2.2",
+        "id": "2041:4715",
+        "destination": "2041:4718"
+      },
+      {
+        "from": "2.2",
+        "action": "Возврат",
+        "to": "2.1",
+        "id": "2041:4732",
+        "destination": "2041:4662"
+      },
+      {
+        "from": "2.1",
+        "action": "Возврат",
+        "to": "1.2",
+        "id": "2041:4680",
+        "destination": "2041:3744"
+      },
+      {
+        "from": "2.1",
+        "action": "Сохранение",
+        "to": "2.3",
+        "id": "2041:4711",
+        "destination": "2041:4794"
+      },
+      {
+        "from": "2.3",
+        "action": "Сохранение",
+        "to": "2.1",
+        "id": "2041:4839",
+        "destination": "2041:4662"
+      },
+      {
+        "from": "2.3",
+        "action": "Навигация / избранное",
+        "to": "3.1",
+        "id": "2041:4804",
+        "destination": "2041:5186"
+      },
+      {
+        "from": "3.1",
+        "action": "Карточка / museum",
+        "to": "2.4",
+        "id": "2041:5204",
+        "destination": "2041:4844"
+      },
+      {
+        "from": "2.4",
+        "action": "Возврат",
+        "to": "3.1",
+        "id": "2041:4858",
+        "destination": "2041:5186"
+      },
+      {
+        "from": "3.1",
+        "action": "Удаление",
+        "to": "3.2",
+        "id": "2041:5229",
+        "destination": "2041:5231"
+      },
+      {
+        "from": "3.2",
+        "action": "К выбору маршрута",
+        "to": "1.2",
+        "id": "2041:5250",
+        "destination": "2041:3744"
+      },
+      {
+        "from": "3.3",
+        "action": "Удаление",
+        "to": "3.4",
+        "id": "2041:5298",
+        "destination": "2041:5300"
+      },
+      {
+        "from": "3.4",
+        "action": "К выбору маршрута",
+        "to": "1.2",
+        "id": "2041:5322",
+        "destination": "2041:3744"
+      },
+      {
+        "from": "2.10",
+        "action": "Повтор открытия",
+        "to": "2.1",
+        "id": "2041:5161",
+        "destination": "2041:4662"
+      },
+      {
+        "from": "2.10",
+        "action": "Возврат",
+        "to": "1.2",
+        "id": "2041:5154",
+        "destination": "2041:3744"
+      },
+      {
+        "from": "2.11",
+        "action": "Повтор открытия",
+        "to": "2.4",
+        "id": "2041:5184",
+        "destination": "2041:4844"
+      },
+      {
+        "from": "2.11",
+        "action": "Возврат",
+        "to": "3.1",
+        "id": "2041:5177",
+        "destination": "2041:5186"
+      },
+      {
+        "from": "1.desktop",
+        "action": "Карточка / museum",
+        "to": "2.desktop",
+        "id": "2041:5465",
+        "destination": "2041:5515"
+      },
+      {
+        "from": "2.desktop",
+        "action": "Возврат",
+        "to": "1.desktop",
+        "id": "2041:5529",
+        "destination": "2041:5324"
+      },
+      {
+        "from": "2.desktop",
+        "action": "Навигация / избранное",
+        "to": "3.desktop",
+        "id": "2041:5525",
+        "destination": "2041:5629"
+      },
+      {
+        "from": "3.desktop",
+        "action": "Навигация / каталог",
+        "to": "1.desktop",
+        "id": "2041:5637",
+        "destination": "2041:5324"
+      },
+      {
+        "from": "3.desktop",
+        "action": "Карточка / museum",
+        "to": "2.desktop",
+        "id": "2041:5645",
+        "destination": "2041:5515"
+      }
+    ]
+  },
+  "contrast_pairs": {
+    "#222F2C / #F6F1E7": 12.35,
+    "#222F2C / #FFFCF6": 13.57,
+    "#4C6259 / #F6F1E7": 5.83,
+    "#4C6259 / #FFFCF6": 6.41,
+    "#4C6259 / #DDE8DD": 5.21,
+    "#193B35 / #FFFCF6": 11.93,
+    "#193B35 / #DDE8DD": 9.7,
+    "#193B35 / #F3E0D3": 9.55,
+    "#963C2F / #FFFCF6": 6.87,
+    "#963C2F / #F3E0D3": 5.5,
+    "#941E2C / #FAE5E5": 7.01,
+    "#941E2C / #FFFCF6": 8.26
+  },
+  "mcp_runs": [
+    {
+      "command": "build",
+      "beganAt": "2026-11-22T10:28:30.345Z",
+      "endedAt": "2026-11-22T10:28:39.281Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:28:30.860Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:28:32.573Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:32.577Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:32.620Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:33.148Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:33.534Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:33.755Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:34.613Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:36.369Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:37.305Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:28:39.158Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "build",
+      "beganAt": "2026-11-22T10:30:57.092Z",
+      "endedAt": "2026-11-22T10:31:15.478Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:30:57.629Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:30:59.351Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:30:59.353Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:30:59.361Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:30:59.386Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:00.717Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:02.211Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:02.923Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:06.402Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:06.704Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:06.878Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:07.066Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:07.462Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:08.160Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:08.535Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:08.891Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:09.333Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:09.784Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:10.217Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:10.663Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:10.847Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:11.018Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:11.185Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:11.508Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:11.680Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:12.030Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:12.226Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:13.746Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:14.931Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:31:15.387Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "build",
+      "beganAt": "2026-11-22T10:35:44.604Z",
+      "endedAt": "2026-11-22T10:35:51.945Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:35:45.102Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:35:46.824Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:35:46.828Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:35:46.834Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:35:46.858Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:35:48.301Z",
+          "name": "figma_execute",
+          "success": false
+        }
+      ],
+      "success": false
+    },
+    {
+      "command": "build",
+      "beganAt": "2026-11-22T10:36:38.662Z",
+      "endedAt": "2026-11-22T10:36:41.182Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:36:39.172Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:36:40.884Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:36:40.888Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:36:40.897Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:36:40.918Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:36:41.094Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "build",
+      "beganAt": "2026-11-22T10:38:20.721Z",
+      "endedAt": "2026-11-22T10:38:41.454Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:38:21.209Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:38:22.931Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:22.936Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:22.970Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:23.003Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:23.884Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:24.632Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:25.108Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:26.664Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:27.981Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:28.779Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:32.120Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:32.401Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:32.582Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:32.765Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:33.191Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:33.878Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:34.278Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:34.645Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:35.098Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:35.544Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:35.997Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:36.436Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:36.629Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:37.010Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:37.167Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:37.469Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:37.637Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:37.984Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:38.160Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:39.676Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:40.890Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:38:41.366Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "build",
+      "beganAt": "2026-11-22T10:41:40.999Z",
+      "endedAt": "2026-11-22T10:41:43.631Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:41:41.520Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:41:43.229Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:41:43.234Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:41:43.266Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:41:43.270Z",
+          "name": "figma_execute",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:41:43.545Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "layout-check",
+      "beganAt": "2026-11-22T10:34:19.155Z",
+      "endedAt": "2026-11-22T10:34:21.470Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:34:19.653Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:34:21.366Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:34:21.368Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "link",
+      "beganAt": "2026-11-22T10:39:06.620Z",
+      "endedAt": "2026-11-22T10:39:09.001Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:39:07.146Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:39:08.859Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:39:08.861Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    },
+    {
+      "command": "probe",
+      "beganAt": "2026-11-22T10:24:44.539Z",
+      "endedAt": "2026-11-22T10:24:47.092Z",
+      "log": [
+        {
+          "at": "2026-11-22T10:24:45.369Z",
+          "name": "figma_list_open_files",
+          "success": false
+        },
+        {
+          "at": "2026-11-22T10:24:47.079Z",
+          "name": "figma_list_open_files",
+          "success": true
+        },
+        {
+          "at": "2026-11-22T10:24:47.081Z",
+          "name": "figma_execute",
+          "success": true
+        }
+      ],
+      "success": true
+    }
+  ],
+  "shared_link_check": {
+    "result": "opened",
+    "confirmed_by": "user",
+    "quote": "все открывается"
+  }
+}
