@@ -1,0 +1,14 @@
+{
+  "scope": "Document structure and local source links; application tests not run.",
+  "functional_requirements": 25,
+  "requirements_with_sources": 25,
+  "nonfunctional_requirements": 12,
+  "stories": 8,
+  "business_rules": 10,
+  "system_review_received": false,
+  "review_input_sha256": {
+    "spec": "d09d044f74bad77da8d98891ff12e08a67e37d5eac9350851974439a876f5a67",
+    "vision": "06affbf48d3bf7de1cb29a75c1090e6ffe0ff4250e899c34d6c14be4018d12c8",
+    "product": "f9fb858fd8df101c85faf10aa492ef1b843febf336b3d1b5d58fb12687f7c54a"
+  }
+}

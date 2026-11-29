@@ -1,0 +1,44 @@
+{
+  "checkedBy": "Codex",
+  "method": "Viewed actual exported PNGs with image tool, not inferred from successful API",
+  "frames": [
+    {
+      "id": "2022:897",
+      "png": "images/figma-01-catalog.png",
+      "viewed": true
+    },
+    {
+      "id": "2022:1020",
+      "png": "images/figma-02-museums.png",
+      "viewed": true
+    },
+    {
+      "id": "2022:1149",
+      "png": "images/figma-03-overview.png",
+      "viewed": true
+    },
+    {
+      "id": "2022:1177",
+      "png": "images/figma-04-stops.png",
+      "viewed": true
+    },
+    {
+      "id": "2022:1233",
+      "png": "images/figma-05-saved.png",
+      "viewed": true
+    },
+    {
+      "id": "2022:1261",
+      "png": "images/figma-06-favorites.png",
+      "viewed": true
+    },
+    {
+      "id": "2022:1297",
+      "png": "images/figma-07-fromfavorites.png",
+      "viewed": true
+    }
+  ],
+  "structuralCheck": "codex-figma-qa.json",
+  "scope": "390x844 exported viewport, scrolling content verified structurally; no browser or full accessibility acceptance tests",
+  "cloudAccess": "Share: Anyone can view; user subsequently confirmed that the mockups open after request to check in a private window. Not independently tested by agent."
+}

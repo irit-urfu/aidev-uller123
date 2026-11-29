@@ -1,0 +1,31 @@
+2026-11-29T17:46:48+05:00
+> npm test -- --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+
+⎯⎯⎯⎯⎯⎯ Failed Suites 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/cost/summarize-costs.test.ts [ tests/cost/summarize-costs.test.ts ]
+Error: Cannot find module '../../src/cost/summarize-costs' imported from C:/Users/User/Documents/Codex/aidev-uller123/tests/cost/summarize-costs.test.ts
+ ❯ tests/cost/summarize-costs.test.ts:2:1
+      1| import { describe, expect, it } from 'vitest';
+      2| import { summarizeCosts } from '../../src/cost/summarize-costs';
+       | ^
+      3| import type { Price } from '../../src/shared/contracts/price';
+      4|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+Serialized Error: { code: 'ERR_MODULE_NOT_FOUND' }
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  no tests
+   Start at  17:46:50
+   Duration  727ms (worker 94%, environment 6%)
+Код выхода: 1. Длительность: 2.55 с.

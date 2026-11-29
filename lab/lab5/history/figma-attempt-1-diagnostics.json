@@ -1,0 +1,162 @@
+{
+  "source": "SourceCraft ui_messages.json; tool calls and results only",
+  "events": [
+    {
+      "ts": 1794168967169,
+      "tool": "figma_execute",
+      "codeCharacters": 345,
+      "codeSha256": "d3a148d46f7f3ffcdbc11c66ca7b72e13634af68096bec723205b79d489e3888",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794168979027,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'pages': [{'id': '0:1', 'name': 'Page 1', 'children': 0}], 'targetExists': False, 'targetId': None, 'targetChildCount': 0, 'pluginVersion': '1.0.0'}"
+    },
+    {
+      "ts": 1794169228153,
+      "tool": "figma_execute",
+      "codeCharacters": 611,
+      "codeSha256": "5547c6c368326e0ecbc1dbfd33b571dbe77fc55f2eaee94763b79acff81b1928",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794169323787,
+      "success": false,
+      "error": "Error: Execution timed out after 60000ms",
+      "resultExcerpt": ""
+    },
+    {
+      "ts": 1794169330888,
+      "tool": "figma_execute",
+      "codeCharacters": 257,
+      "codeSha256": "9daafd6ce2d0d0d67111db9d14cbc052730a4878dee5baa19b8f2e68b52b8ecc",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794169356146,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'pages': [{'id': '0:1', 'name': 'Page 1', 'children': 0}, {'id': '2004:2', 'name': 'ДЗ 5 — Макеты', 'children': 0}], 'targetExists': True, 'targetId': '2004:2'}"
+    },
+    {
+      "ts": 1794169364477,
+      "tool": "figma_execute",
+      "codeCharacters": 531,
+      "codeSha256": "7e906b9d03e60e0fe14358b2c5ca0149adceef669e31e7fe44173d3a142e9ec4",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794169433963,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'pageId': '2004:2', 'bg': 'set', 'found': {'Nunito': ['Black', 'Black Italic', 'Bold', 'Bold Italic', 'ExtraBold', 'ExtraBold Italic', 'ExtraLight', 'ExtraLight Italic', 'Italic', 'Light', 'Light Italic', 'Medium', 'Medium Italic', 'Regular', 'SemiBold', 'SemiBold Italic'], 'Inter': ['Black', 'Black Italic', 'Bold', 'Bold Italic', 'Extra Bold', 'E"
+    },
+    {
+      "ts": 1794170118203,
+      "tool": "figma_execute",
+      "codeCharacters": 1083,
+      "codeSha256": "e6c76b6b0c32d4fe40f8a67c10027b4369778f2fa2df315e500afb1e5f96e0ce",
+      "containsPlaceholder": true
+    },
+    {
+      "ts": 1794170177135,
+      "success": false,
+      "error": "Error: in createImage: Image type is unsupported",
+      "resultExcerpt": ""
+    },
+    {
+      "ts": 1794170199022,
+      "tool": "figma_execute",
+      "codeCharacters": 922,
+      "codeSha256": "0a2c5a6798d0b5727db05593ba87be44b8e68918b709add9b3de1fcc2d5a1527",
+      "containsPlaceholder": true
+    },
+    {
+      "ts": 1794170252977,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'hero': {'cleanLen': 8, 'byteLen': 5, 'first4': [7, 174, 7, 17], 'last2': [17, 19]}, 'palace': {'cleanLen': 10, 'byteLen': 6, 'first4': [7, 174, 15, 0], 'last2': [176, 2]}, 'house': {'cleanLen': 9, 'byteLen': 6, 'first4': [7, 174, 7, 57], 'last2': [68, 132]}, 'square1905': {'cleanLen': 8, 'byteLen': 5, 'first4': [7, 174, 53, 247], 'last2': [247, 7"
+    },
+    {
+      "ts": 1794170275340,
+      "tool": "figma_execute",
+      "codeCharacters": 331,
+      "codeSha256": "67632494819debc6f2b81dabe5550aea4d8d724b2473342cb1127004b905a9a7",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794170312300,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'len5k': 5000, 'ok5k': True, 'recv5k': 'AAAAAAAAAA', 'len10k': 10000, 'ok10k': True, 'len40k': 40000, 'ok40k': True}"
+    },
+    {
+      "ts": 1794170326474,
+      "tool": "figma_execute",
+      "codeCharacters": 832,
+      "codeSha256": "e9da131bd981cb65734b855f3a7eda246070653f0ccedf374d444f70b69c890d",
+      "containsPlaceholder": true
+    },
+    {
+      "ts": 1794170329173,
+      "success": false,
+      "error": "Error: in createImage: Image type is unsupported",
+      "resultExcerpt": ""
+    },
+    {
+      "ts": 1794170333833,
+      "tool": "figma_execute",
+      "codeCharacters": 108,
+      "codeSha256": "6d89b6a31a9cf5208c33c4e05cb90eee8e9477afdd6d2e4c9097b03ca3cc45d4",
+      "containsPlaceholder": true
+    },
+    {
+      "ts": 1794170479773,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'len': 17, 'head': 'B64_HOUSE_ON', 'tail': 'OUSE_ONELINE'}"
+    },
+    {
+      "ts": 1794170502179,
+      "tool": "figma_execute",
+      "codeCharacters": 966,
+      "codeSha256": "e4616ca74693bbd17308851306893b911fa329fc8ba3ebfcff83e1fcd20062b1",
+      "containsPlaceholder": true
+    },
+    {
+      "ts": 1794170514163,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'aborted': True, 'diag': {'receivedLen': 17, 'byteLen': 11, 'first4': [7, 174, 7, 57]}}"
+    },
+    {
+      "ts": 1794170530737,
+      "tool": "figma_execute",
+      "codeCharacters": 963,
+      "codeSha256": "d4357ac0712f4f7002f83beea050d237868358fa726bc58b942ec8e4dfc8a5d1",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794170532568,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'aborted': True, 'diag': {'receivedLen': 14, 'byteLen': 9, 'first4': [7, 174, 7, 57]}}"
+    },
+    {
+      "ts": 1794170580957,
+      "tool": "figma_execute",
+      "codeCharacters": 1107,
+      "codeSha256": "20af052d932484c718a169dd9746c47d3694f700837f08e5ec99dc15475bccfc",
+      "containsPlaceholder": false
+    },
+    {
+      "ts": 1794170586796,
+      "success": true,
+      "error": null,
+      "resultExcerpt": "{'len': 1016, 'head': '/9j/4AAQSk', 'tail': '8AKkJA9Kg3'}"
+    }
+  ],
+  "status": "SourceCraft cancelled and later provider terminated; seven frames completed separately by Codex"
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "tool": "figma_list_open_files",
+    "arguments": {},
+    "requestedAt": 1794167820246,
+    "respondedAt": 1794167821915,
+    "response": {
+      "_mcp": "figma-console-mcp",
+      "transport": "websocket",
+      "activeFileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+      "targetLocked": false,
+      "files": [
+        {
+          "fileName": "Заряд",
+          "fileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+          "currentPage": "Page 1",
+          "isActive": true,
+          "connectedAt": 1794167685027,
+          "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/%D0%97%D0%B0%D1%80%D1%8F%D0%B4"
+        }
+      ],
+      "totalFiles": 1,
+      "message": "Connected to 1 file: \"Заряд\""
+    }
+  },
+  {
+    "tool": "figma_get_status",
+    "arguments": {
+      "probe": true
+    },
+    "requestedAt": 1794167828484,
+    "respondedAt": 1794167831048,
+    "response": {
+      "_mcp": "figma-console-mcp",
+      "mode": "local",
+      "currentFileName": "Заряд",
+      "currentFileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+      "editorType": "figma",
+      "monitoredPageUrl": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/%D0%97%D0%B0%D1%80%D1%8F%D0%B4?node-id=0-1",
+      "monitorWorkerCount": 0,
+      "transport": {
+        "active": "websocket",
+        "websocket": {
+          "available": true,
+          "serverRunning": true,
+          "bundledPluginVersion": "1.41.5",
+          "port": "9223",
+          "preferredPort": "9223",
+          "portFallbackUsed": false,
+          "connectedFile": {
+            "fileName": "Заряд",
+            "fileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+            "currentPage": "Page 1",
+            "connectedAt": "2026-11-08T19:54:45.027Z",
+            "pluginVersion": "1.41.5"
+          },
+          "connectedFiles": [
+            {
+              "fileName": "Заряд",
+              "fileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+              "currentPage": "Page 1",
+              "editorType": "figma",
+              "isActive": true,
+              "connectedAt": "2026-11-08T19:54:45.027Z",
+              "pluginVersion": "1.41.5"
+            }
+          ],
+          "lastPongAt": "2026-11-08T19:56:44.026Z"
+        }
+      },
+      "setup": {
+        "valid": true,
+        "failureLayer": null,
+        "probeResult": {
+          "success": true,
+          "latencyMs": 3
+        },
+        "message": "✅ Connected to Figma Desktop via WebSocket Bridge"
+      },
+      "pluginPath": "C:\\Users\\User\\.figma-console-mcp\\plugin\\manifest.json",
+      "consoleMonitor": null,
+      "initialized": true,
+      "timestamp": 1794167831047
+    }
+  }
+]

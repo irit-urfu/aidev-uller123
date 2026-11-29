@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-11-09T06:58:51.250906+00:00",
+  "document_checks": "passed",
+  "functional_requirements": 25,
+  "requirements_with_sources": 25,
+  "nonfunctional_requirements": 12,
+  "frames": 7,
+  "pngs": [
+    {
+      "file": "lab/lab5/images/figma-01-catalog.png",
+      "bytes": 161550,
+      "sha256": "9ef017d185a4636757ee63fddf4a378ea9ec16cc6f2e730a4a220a50058e0f7a"
+    },
+    {
+      "file": "lab/lab5/images/figma-02-museums.png",
+      "bytes": 116029,
+      "sha256": "d13552a3cd3e036c9108e2578ed627f990070e494f8a8c975855f6b399f858a8"
+    },
+    {
+      "file": "lab/lab5/images/figma-03-overview.png",
+      "bytes": 154448,
+      "sha256": "136e26ee462650ec19699ff199c5a2082ac767c000d6885c8a0d3988db57a807"
+    },
+    {
+      "file": "lab/lab5/images/figma-04-stops.png",
+      "bytes": 158403,
+      "sha256": "28cecdc46391d25e6b69a3592799f42038abeafcfabc39f17e1c1a2bbe2749a1"
+    },
+    {
+      "file": "lab/lab5/images/figma-05-saved.png",
+      "bytes": 154102,
+      "sha256": "0b074426e704f39a89c18e9238ca7c6baf59059de49f7c8daec4a275382fb1fe"
+    },
+    {
+      "file": "lab/lab5/images/figma-06-favorites.png",
+      "bytes": 142781,
+      "sha256": "406a8fcdcae2a143be2f537f69f114c1fb1c431233c17143bc0323def219d60c"
+    },
+    {
+      "file": "lab/lab5/images/figma-07-fromfavorites.png",
+      "bytes": 154122,
+      "sha256": "f2a5bbaea260a035ea2e852e8a57a1e44d5655a37f2620473a131b9fbc123f5d"
+    }
+  ],
+  "catalog_records": 20,
+  "recommended": 6,
+  "museum_matches": 7,
+  "local_links": "valid",
+  "historical_review_files": "unchanged; current spec/design add UI outcome",
+  "application_tests_run": false,
+  "external_cloud_opening_verified": true,
+  "pending": [],
+  "SourceCraft_completed_drawing": false,
+  "Codex_completed_drawing": true,
+  "personal_conclusion": "User supplied final assessment; wording edited without adding new claims.",
+  "external_cloud_opening_evidence": {
+    "source": "user confirmation after request to check link in private window",
+    "quote": "все открывается",
+    "independently_tested_by_agent": false
+  }
+}

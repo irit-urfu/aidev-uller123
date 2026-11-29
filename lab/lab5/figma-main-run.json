@@ -1,0 +1,275 @@
+{
+  "fileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+  "pageName": "ДЗ 5 — Макеты",
+  "catalogCount": 20,
+  "recommendationsCount": 6,
+  "museumMatchesCount": 7,
+  "note": "Только данные текущих шести фреймов. Полный каталог остаётся в figma-data.json; дополнительные режимы в этой попытке не рисуются.",
+  "cards": [
+    {
+      "id": "waterside",
+      "title": "Вдоль воды, без спешки",
+      "topics": [
+        "calm",
+        "architecture"
+      ],
+      "time": 90,
+      "distance": "2,8",
+      "recommended": true,
+      "coverPhoto": "assets/house-photo.jpg",
+      "budgetText": "Бесплатно",
+      "stopCount": 3
+    },
+    {
+      "id": "museum",
+      "title": "Город, который рассказывает",
+      "topics": [
+        "museums",
+        "architecture"
+      ],
+      "time": 150,
+      "distance": "2,1",
+      "recommended": true,
+      "coverPhoto": "assets/architecture-photo.jpg",
+      "budgetText": "400 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 4
+    },
+    {
+      "id": "garden",
+      "title": "Потеряться в зелени",
+      "topics": [
+        "calm",
+        "unusual"
+      ],
+      "time": 80,
+      "distance": "2,2",
+      "recommended": true,
+      "coverPhoto": "assets/palace-commons.jpg",
+      "budgetText": "Бесплатно",
+      "stopCount": 3
+    },
+    {
+      "id": "details",
+      "title": "За красивыми деталями",
+      "topics": [
+        "architecture",
+        "unusual"
+      ],
+      "time": 110,
+      "distance": "2,6",
+      "recommended": true,
+      "coverPhoto": "assets/house-photo.jpg",
+      "budgetText": "Бесплатно",
+      "stopCount": 4
+    },
+    {
+      "id": "taste",
+      "title": "Гулять со вкусом",
+      "topics": [
+        "food",
+        "calm"
+      ],
+      "time": 120,
+      "distance": "2,4",
+      "recommended": true,
+      "coverPhoto": "assets/1905-commons.jpg",
+      "budgetText": "0 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 4
+    },
+    {
+      "id": "new",
+      "title": "Екатеринбург по-новому",
+      "topics": [
+        "museums",
+        "unusual"
+      ],
+      "time": 180,
+      "distance": "4,1",
+      "recommended": true,
+      "coverPhoto": "assets/yeltsin-commons.jpg",
+      "budgetText": "0 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 3
+    },
+    {
+      "id": "art-day",
+      "title": "День архитектуры",
+      "topics": [
+        "museums",
+        "architecture"
+      ],
+      "time": 160,
+      "distance": "3,1",
+      "recommended": false,
+      "coverPhoto": "assets/architecture-photo.jpg",
+      "budgetText": "400 ₽ / человек",
+      "stopCount": 4
+    },
+    {
+      "id": "stone-city",
+      "title": "Каменный характер Урала",
+      "topics": [
+        "museums",
+        "architecture"
+      ],
+      "time": 140,
+      "distance": "1,9",
+      "recommended": false,
+      "coverPhoto": "assets/stone-commons.jpg",
+      "budgetText": "400 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 3
+    },
+    {
+      "id": "two-museums",
+      "title": "Музеи и городской ритм",
+      "topics": [
+        "museums"
+      ],
+      "time": 210,
+      "distance": "3,5",
+      "recommended": false,
+      "coverPhoto": "assets/yeltsin-commons.jpg",
+      "budgetText": "400 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 4
+    },
+    {
+      "id": "lunch-culture",
+      "title": "Культура с кофейной паузой",
+      "topics": [
+        "food",
+        "museums"
+      ],
+      "time": 155,
+      "distance": "2,4",
+      "recommended": false,
+      "coverPhoto": "assets/architecture-photo.jpg",
+      "budgetText": "400 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 4
+    },
+    {
+      "id": "height-history",
+      "title": "С высоты — к истории",
+      "topics": [
+        "museums",
+        "unusual"
+      ],
+      "time": 200,
+      "distance": "2,8",
+      "recommended": false,
+      "coverPhoto": "assets/vysotsky-commons.jpg",
+      "budgetText": "400 ₽ известных расходов; часть цен неизвестна",
+      "stopCount": 3
+    }
+  ],
+  "mainRoute": {
+    "id": "museum",
+    "title": "Город, который рассказывает",
+    "desc": "Два музея, уральский камень и архитектура исторического центра.",
+    "topics": [
+      "museums",
+      "architecture"
+    ],
+    "time": 150,
+    "distance": "2,1",
+    "art": "museum",
+    "tag": "Для любопытных",
+    "recommended": true,
+    "stops": [
+      "architecture",
+      "square",
+      "house",
+      "stone"
+    ],
+    "budgetText": "400 ₽ известных расходов; часть цен неизвестна",
+    "distanceMeters": 2100,
+    "coverPhoto": "assets/architecture-photo.jpg"
+  },
+  "mainStops": [
+    {
+      "id": "architecture",
+      "name": "Музей архитектуры и дизайна",
+      "address": "Екатеринбург, улица Горького, 4А",
+      "description": "Рассмотрите архитектуру города в музейных макетах и экспозициях. В расходы включён общий взрослый входной билет; отдельные выставки могут оплачиваться иначе.",
+      "art": "museum",
+      "lat": 56.8359067,
+      "lon": 60.6056522,
+      "map": "https://yandex.ru/maps/org/muzey_arkhitektury_i_dizayna/1053402153/",
+      "website": "https://museumarch.ru/",
+      "locationSource": "https://www.openstreetmap.org/node/3656636651",
+      "cost": 400,
+      "costLabel": "Входной билет",
+      "priceSource": "https://museumarch.ru/service",
+      "checked": "01.11.2026",
+      "photo": "assets/architecture-photo.jpg"
+    },
+    {
+      "id": "square",
+      "name": "Исторический сквер",
+      "address": "Екатеринбург, Исторический сквер, у Плотинки",
+      "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+      "art": "city",
+      "lat": 56.8380472,
+      "lon": 60.6045274,
+      "map": "https://yandex.ru/maps/org/istoricheskiy_skver/134255121230/",
+      "website": null,
+      "locationSource": "https://www.openstreetmap.org/node/3001797665",
+      "cost": 0,
+      "costLabel": "Осмотр снаружи / прогулка",
+      "priceSource": "https://www.openstreetmap.org/node/3001797665",
+      "checked": "01.11.2026",
+      "photo": "assets/architecture-photo.jpg"
+    },
+    {
+      "id": "house",
+      "name": "Дом Севастьянова",
+      "address": "Екатеринбург, проспект Ленина, 35",
+      "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+      "art": "house",
+      "lat": 56.839198,
+      "lon": 60.606096,
+      "map": "https://yandex.ru/maps/org/dom_n_i_sevastyanova/22482999115/",
+      "website": null,
+      "locationSource": "https://www.openstreetmap.org/way/51503505",
+      "cost": 0,
+      "costLabel": "Осмотр снаружи / прогулка",
+      "priceSource": "https://www.openstreetmap.org/way/51503505",
+      "checked": "01.11.2026",
+      "photo": "assets/house-photo.jpg"
+    },
+    {
+      "id": "stone",
+      "name": "Музей камнерезного и ювелирного искусства",
+      "address": "Екатеринбург, проспект Ленина, 37",
+      "description": "Остановка для знакомства с уральским камнем и работой мастеров. Перед посещением уточните билет и доступную экспозицию: подтверждённой цены в каталоге пока нет.",
+      "art": "museum",
+      "lat": 56.8390869,
+      "lon": 60.6069484,
+      "map": "https://yandex.ru/maps/?ll=60.6069484%2C56.8390869&z=18&pt=60.6069484%2C56.8390869%2Cpm2gnm",
+      "website": null,
+      "locationSource": "https://www.openstreetmap.org/node/474949912",
+      "cost": null,
+      "costLabel": "Входной билет",
+      "priceSource": null,
+      "checked": null,
+      "photo": "assets/stone-commons.jpg"
+    }
+  ],
+  "topics": {
+    "architecture": "Архитектура",
+    "unusual": "Необычные места",
+    "food": "Еда",
+    "calm": "Спокойная прогулка",
+    "museums": "Музеи"
+  },
+  "partialWarning": "Общая сумма может быть неполной: часть цен неизвестна",
+  "importedImageNames": [
+    "hero",
+    "palace-commons",
+    "house-photo",
+    "1905-commons",
+    "architecture-photo",
+    "stone-commons",
+    "vysotsky-commons",
+    "yeltsin-commons"
+  ],
+  "imageInstruction": "Изображения предварительно импортируются пользователем как прямоугольники с IMAGE fills. Сопоставить имена слоёв с importedImageNames, прочитать imageHash через figma_execute; не читать base64 и не загружать байты через модель."
+}

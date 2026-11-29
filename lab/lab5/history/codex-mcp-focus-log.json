@@ -1,0 +1,100 @@
+[
+  {
+    "at": "2026-11-09T06:48:00.257Z",
+    "tool": "figma_list_open_files",
+    "arguments": {},
+    "response": {
+      "_mcp": "figma-console-mcp",
+      "error": "No files connected. Open the Desktop Bridge plugin in Figma to connect files.",
+      "files": []
+    }
+  },
+  {
+    "at": "2026-11-09T06:48:02.782Z",
+    "tool": "figma_list_open_files",
+    "arguments": {},
+    "response": {
+      "_mcp": "figma-console-mcp",
+      "transport": "websocket",
+      "activeFileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+      "targetLocked": false,
+      "files": [
+        {
+          "fileName": "Заряд",
+          "fileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+          "currentPage": "ДЗ 5 — Макеты",
+          "isActive": true,
+          "connectedAt": 1794206880759,
+          "url": "https://www.figma.com/design/H0ryN5d8FYzxcSGcZNwsGY/%D0%97%D0%B0%D1%80%D1%8F%D0%B4"
+        }
+      ],
+      "totalFiles": 1,
+      "message": "Connected to 1 file: \"Заряд\"",
+      "ai_instruction": "Use figma_navigate with a file URL to switch the active file. All tools target the active file by default. To work in one file while the user works in another, call figma_navigate with lock: true to pin the target so it can't silently switch. "
+    }
+  },
+  {
+    "at": "2026-11-09T06:48:02.786Z",
+    "tool": "figma_execute",
+    "arguments": {
+      "fileKey": "H0ryN5d8FYzxcSGcZNwsGY",
+      "timeout": 120000,
+      "codeCharacters": 350
+    },
+    "response": {
+      "_mcp": "figma-console-mcp",
+      "success": true,
+      "result": {
+        "pageId": "2004:2",
+        "frames": [
+          {
+            "id": "2022:897",
+            "name": "Э-1.1 Каталог — рекомендации"
+          },
+          {
+            "id": "2022:1020",
+            "name": "Э-1.2 Каталог — музеи"
+          },
+          {
+            "id": "2022:1149",
+            "name": "Э-2.1 Маршрут — обзор"
+          },
+          {
+            "id": "2022:1177",
+            "name": "Э-2.2 Маршрут — остановки"
+          },
+          {
+            "id": "2022:1233",
+            "name": "Э-2.3 Маршрут — сохранён"
+          },
+          {
+            "id": "2022:1261",
+            "name": "Э-3.1 Избранное — один маршрут"
+          },
+          {
+            "id": "2022:1297",
+            "name": "Э-2.В Маршрут — из избранного"
+          }
+        ],
+        "viewport": {
+          "x": -160.7008760951189,
+          "y": -1213.2916145181478,
+          "width": 3531.401752190238,
+          "height": 3511.3141426783477
+        }
+      },
+      "resultAnalysis": {
+        "type": "object",
+        "isNull": false,
+        "isUndefined": false,
+        "isEmpty": false,
+        "warning": null
+      },
+      "fileContext": {
+        "fileName": "Заряд",
+        "fileKey": "H0ryN5d8FYzxcSGcZNwsGY"
+      },
+      "timestamp": 1794206883108
+    }
+  }
+]

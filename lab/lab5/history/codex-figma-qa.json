@@ -1,0 +1,92 @@
+{
+  "frameCount": 7,
+  "frames": [
+    {
+      "key": "catalog",
+      "id": "2022:897",
+      "name": "Э-1.1 Каталог — рекомендации",
+      "width": 390,
+      "height": 844,
+      "textLayers": 48,
+      "instances": 15,
+      "imageFills": 7,
+      "autoLayoutContainers": 34,
+      "wideText": []
+    },
+    {
+      "key": "museums",
+      "id": "2022:1020",
+      "name": "Э-1.2 Каталог — музеи",
+      "width": 390,
+      "height": 844,
+      "textLayers": 50,
+      "instances": 15,
+      "imageFills": 7,
+      "autoLayoutContainers": 34,
+      "wideText": []
+    },
+    {
+      "key": "overview",
+      "id": "2022:1149",
+      "name": "Э-2.1 Маршрут — обзор",
+      "width": 390,
+      "height": 844,
+      "textLayers": 14,
+      "instances": 4,
+      "imageFills": 1,
+      "autoLayoutContainers": 10,
+      "wideText": []
+    },
+    {
+      "key": "stops",
+      "id": "2022:1177",
+      "name": "Э-2.2 Маршрут — остановки",
+      "width": 390,
+      "height": 844,
+      "textLayers": 30,
+      "instances": 6,
+      "imageFills": 4,
+      "autoLayoutContainers": 15,
+      "wideText": []
+    },
+    {
+      "key": "saved",
+      "id": "2022:1233",
+      "name": "Э-2.3 Маршрут — сохранён",
+      "width": 390,
+      "height": 844,
+      "textLayers": 14,
+      "instances": 4,
+      "imageFills": 1,
+      "autoLayoutContainers": 10,
+      "wideText": []
+    },
+    {
+      "key": "favorites",
+      "id": "2022:1261",
+      "name": "Э-3.1 Избранное — один маршрут",
+      "width": 390,
+      "height": 844,
+      "textLayers": 15,
+      "instances": 3,
+      "imageFills": 1,
+      "autoLayoutContainers": 12,
+      "wideText": []
+    },
+    {
+      "key": "fromfavorites",
+      "id": "2022:1297",
+      "name": "Э-2.В Маршрут — из избранного",
+      "width": 390,
+      "height": 844,
+      "textLayers": 14,
+      "instances": 4,
+      "imageFills": 1,
+      "autoLayoutContainers": 10,
+      "wideText": []
+    }
+  ],
+  "prototypeErrors": [],
+  "page1Children": 0,
+  "note": "Structural checks only. PNG exports must be visually inspected separately."
+}
