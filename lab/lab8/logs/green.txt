@@ -1,0 +1,97 @@
+2026-11-29T18:56:59+05:00
+> npm run typecheck
+
+> ekaterinburg-walk@0.1.0 typecheck
+> tsc --noEmit
+Код выхода: 0. Длительность: 1.18 с.
+
+2026-11-29T18:57:00+05:00
+> npm test -- --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P01 · все цены известны 7ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P02 · все остановки бесплатны 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P03 · известна только часть 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P04 · известная часть равна нулю 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P05 · все цены неизвестны 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P06 · нулевые цены не скрывают положительную сумму 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-07 · считает стоимость десяти остановок 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-11 · неизвестная цена в середине 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-11 · неизвестная цена в начале 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · пустой массив 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · одна остановка 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · одиннадцать остановок 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · null вместо массива 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · пропуск элемента 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · унаследованный индекс не заполняет пропуск 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · переопределённый итератор не заполняет пропуск 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · отрицательное значение 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · дробное число 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · NaN 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · бесконечность 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · строка вместо числа 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · вне диапазона точных чисел 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · недопустимый вид цены 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-10 · принимает максимально допустимую точную сумму 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-10 · возвращает ошибку при переполнении суммы 0ms
+ ✓ tests/catalog/catalog-flow.test.ts > П-ФТ-3-01/02 · полный каталог сохраняет тему и сортировку, новый выбор включает фильтр 8ms
+ ✓ tests/catalog/catalog-flow.test.ts > П-ФТ-4-01 и П-ФТ-5-01 · две темы дают объединение без дублей, одну тему можно снять 1ms
+ ✓ tests/catalog/catalog-flow.test.ts > П-ФТ-6-01/02 · снятие последней темы возвращает рекомендации в обоих режимах 1ms
+ ✓ tests/catalog/catalog-flow.test.ts > П-ФТ-7-01 · из пустой выдачи можно перейти к совпадениям и ко всем маршрутам 2ms
+ ✓ tests/catalog/catalog.test.ts > Рекомендации > П-ФТ-2-01 и П-ФТ-8-01 · первое открытие показывает рекомендации от коротких к длинным 8ms
+ ✓ tests/catalog/catalog.test.ts > Рекомендации > П-ФТ-2-02 · шесть ручных рекомендаций 1ms
+ ✓ tests/catalog/catalog.test.ts > Рекомендации > ФТ-2 · одна ручная рекомендация 1ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · recommended / ascending 1ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · recommended / descending 1ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · all / ascending 0ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · all / descending 0ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · filtered / ascending 0ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · filtered / descending 0ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-02 · равные минуты, русское название и ID в ascending 1ms
+ ✓ tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-02 · равные минуты, русское название и ID в descending 1ms
+
+ Test Files  3 passed (3)
+      Tests  40 passed (40)
+   Start at  18:57:02
+   Duration  625ms (import 49%, transform 28%, tests 14%, worker 9%)
+Код выхода: 0. Длительность: 2.40 с.
+
+2026-11-29T18:57:02+05:00
+> npm run build
+
+> ekaterinburg-walk@0.1.0 build
+> vite build --base=./
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                0.71 kB │ gzip: 0.41 kB
+dist/assets/stone-commons-DyGqfYCp.jpg       107.15 kB
+dist/assets/pond-commons-B8a7DCEK.jpg        131.95 kB
+dist/assets/keyboard-commons-Bt_u0gdQ.jpg    138.17 kB
+dist/assets/yeltsin-commons-DomrafM9.jpg     147.37 kB
+dist/assets/palace-commons-DKjCToQ0.jpg      160.69 kB
+dist/assets/weiner-commons-Dqfo-QvT.jpg      183.71 kB
+dist/assets/business-commons-BunUGZV_.jpg    186.50 kB
+dist/assets/opera-commons-DYZ5Ht_a.jpg       187.84 kB
+dist/assets/garden-commons-CnmD7PSf.jpg      226.53 kB
+dist/assets/vysotsky-commons-DT_lV-Sk.jpg    233.78 kB
+dist/assets/literary-commons-Dap-tlXV.jpg    239.75 kB
+dist/assets/house-photo-rKMfMHFH.jpg         242.27 kB
+dist/assets/1905-commons-0_IJwn0B.jpg        246.01 kB
+dist/assets/dendro-commons-B5v0clmb.jpg      252.15 kB
+dist/assets/bridge-commons-B2oo_ypH.jpg      270.75 kB
+dist/assets/architecture-photo-D8LXrUdS.jpg  496.31 kB
+dist/assets/hero-Dw4E4rIx.jpg                537.47 kB
+dist/assets/index-Xsl1wjXA.css                 4.16 kB │ gzip: 1.54 kB
+dist/assets/index-Dhno9pKp.js                 32.37 kB │ gzip: 8.83 kB
+
+✓ built in 227ms
+Код выхода: 0. Длительность: 1.68 с.
