@@ -1,0 +1,146 @@
+{
+  "skill": "test-cases",
+  "upstream": "https://github.com/stellarlinkco/myclaude/tree/master/skills/test-cases",
+  "installed_skill_sha256": "2d811d47337fae5fd282adddfe34182da69d7e717f44a82e340de7f1d8c9f10e",
+  "instructions_modified": false,
+  "spec_sha256": "0282b5432f9108b503408e66f5bea79317248d19ebe8da6f922257239aa02806",
+  "same_input_as_own_testing_run": true,
+  "test_cases": 48,
+  "categories": {
+    "TC-F": 32,
+    "TC-PERF": 3,
+    "TC-ST": 4,
+    "TC-ERR": 1,
+    "TC-E": 8
+  },
+  "coverage": {
+    "ФТ-1": [
+      "TC-F-001"
+    ],
+    "ФТ-2": [
+      "TC-F-002",
+      "TC-E-001"
+    ],
+    "ФТ-3": [
+      "TC-F-003",
+      "TC-ST-002",
+      "TC-ST-003"
+    ],
+    "ФТ-4": [
+      "TC-F-004"
+    ],
+    "ФТ-5": [
+      "TC-F-005",
+      "TC-E-003",
+      "TC-ST-002"
+    ],
+    "ФТ-6": [
+      "TC-F-006",
+      "TC-ST-003"
+    ],
+    "ФТ-7": [
+      "TC-F-007"
+    ],
+    "ФТ-8": [
+      "TC-F-008",
+      "TC-E-002"
+    ],
+    "ФТ-9": [
+      "TC-F-009"
+    ],
+    "ФТ-10": [
+      "TC-F-010"
+    ],
+    "ФТ-11": [
+      "TC-F-011"
+    ],
+    "ФТ-12": [
+      "TC-F-012"
+    ],
+    "ФТ-13": [
+      "TC-F-013",
+      "TC-E-004"
+    ],
+    "ФТ-14": [
+      "TC-F-014"
+    ],
+    "ФТ-15": [
+      "TC-F-015",
+      "TC-E-005"
+    ],
+    "ФТ-16": [
+      "TC-F-016"
+    ],
+    "ФТ-17": [
+      "TC-F-017"
+    ],
+    "ФТ-18": [
+      "TC-F-018"
+    ],
+    "ФТ-19": [
+      "TC-F-019"
+    ],
+    "ФТ-20": [
+      "TC-F-020",
+      "TC-E-006"
+    ],
+    "ФТ-21": [
+      "TC-F-021",
+      "TC-E-007"
+    ],
+    "ФТ-22": [
+      "TC-F-022"
+    ],
+    "ФТ-23": [
+      "TC-F-023",
+      "TC-E-008"
+    ],
+    "ФТ-24": [
+      "TC-F-024",
+      "TC-ST-004"
+    ],
+    "ФТ-25": [
+      "TC-F-025"
+    ],
+    "НФТ-1": [
+      "TC-F-026"
+    ],
+    "НФТ-2": [
+      "TC-F-027"
+    ],
+    "НФТ-3": [
+      "TC-F-028"
+    ],
+    "НФТ-4": [
+      "TC-PERF-001"
+    ],
+    "НФТ-5": [
+      "TC-PERF-002"
+    ],
+    "НФТ-6": [
+      "TC-PERF-003"
+    ],
+    "НФТ-7": [
+      "TC-ST-001"
+    ],
+    "НФТ-8": [
+      "TC-ERR-001"
+    ],
+    "НФТ-9": [
+      "TC-F-029"
+    ],
+    "НФТ-10": [
+      "TC-F-030"
+    ],
+    "НФТ-11": [
+      "TC-F-031"
+    ],
+    "НФТ-12": [
+      "TC-F-032"
+    ]
+  },
+  "run_workspace": "C:\\Users\\User\\Documents\\ChatGPT\\Разработка с ии\\outputs\\lab3\\comparison-run",
+  "native_output": "C:\\Users\\User\\Documents\\ChatGPT\\Разработка с ии\\outputs\\lab3\\comparison-run\\tests\\yekaterinburg-walks-test-cases.md",
+  "result_copy": "lab/lab3/history/foreign-testing.md",
+  "app_tests_executed": false
+}

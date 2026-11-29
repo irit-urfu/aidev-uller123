@@ -1,0 +1,22 @@
+{
+  "requirement_ids_preserved": true,
+  "changed_requirements": [
+    "ФТ-3",
+    "ФТ-6",
+    "ФТ-17"
+  ],
+  "nft_text_unchanged": true,
+  "exclusions_unchanged": true,
+  "own_checks": 46,
+  "foreign_checks": 48,
+  "requirements_with_checks_in_each_output": 37,
+  "same_input_bytes": true,
+  "local_links_resolve": true,
+  "app_tests_executed": false,
+  "screenshots_present": true,
+  "connection_screenshots": [
+    "skill-format-connected.png",
+    "skill-requirements-connected.png",
+    "skill-test-cases-connected.png"
+  ]
+}

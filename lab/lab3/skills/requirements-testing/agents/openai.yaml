@@ -1,0 +1,4 @@
+interface:
+  display_name: "Проверки к требованиям"
+  short_description: "Проверки ФТ и НФТ с условиями и результатом"
+  default_prompt: "Используй $requirements-testing для подготовки проверок к каждому требованию спецификации."
