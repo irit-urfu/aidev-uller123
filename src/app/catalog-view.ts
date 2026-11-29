@@ -86,6 +86,7 @@ export function mountCatalog(root: HTMLElement, catalog: { readonly routes: read
     button.className = 'topic';
     button.type = 'button';
     button.textContent = label;
+    button.setAttribute('aria-label', label);
     button.addEventListener('click', () => dispatch({ type: 'toggleTopic', topic: choice }));
     topicList.append(button);
     return { topic: choice, button };

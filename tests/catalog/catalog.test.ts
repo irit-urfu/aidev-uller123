@@ -56,4 +56,17 @@ describe('Сортировка', () => {
       expect(equalDuration.map(({ id }) => id)).toEqual(['R01', 'R05']);
     }
   });
+
+  it.each(['ascending', 'descending'] as const)('ФТ-8 · название и ID задают разные порядки в %s', (sort) => {
+    const context: CatalogContext = { mode: 'all', sort, topics: [] };
+    const routes = [
+      { id: 'R03', title: 'АРКА', topics: ['architecture'] as const, durationMinutes: 60, recommended: false },
+      { id: 'R01', title: 'Дворы', topics: ['architecture'] as const, durationMinutes: 60, recommended: false },
+      { id: 'R02', title: 'арка', topics: ['architecture'] as const, durationMinutes: 60, recommended: false },
+    ];
+
+    expect(selectRoutes({ routes }, context).map(({ id }) => id)).toEqual(['R02', 'R03', 'R01']);
+    expect(selectRoutes({ routes: [...routes].reverse() }, context).map(({ id }) => id))
+      .toEqual(['R02', 'R03', 'R01']);
+  });
 });
