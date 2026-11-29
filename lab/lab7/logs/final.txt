@@ -1,0 +1,47 @@
+2026-11-29T17:50:23+05:00
+> npm test -- --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P01 · все цены известны 7ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P02 · все остановки бесплатны 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P03 · известна только часть 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P04 · известная часть равна нулю 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P05 · все цены неизвестны 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P06 · нулевые цены не скрывают положительную сумму 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-07 · считает стоимость десяти остановок 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-11 · неизвестная цена в середине 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-11 · неизвестная цена в начале 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · пустой массив 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · одна остановка 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · одиннадцать остановок 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · null вместо массива 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · пропуск элемента 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · унаследованный индекс не заполняет пропуск 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · переопределённый итератор не заполняет пропуск 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · отрицательное значение 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · дробное число 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · NaN 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · бесконечность 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · строка вместо числа 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · вне диапазона точных чисел 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · недопустимый вид цены 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-10 · принимает максимально допустимую точную сумму 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-10 · возвращает ошибку при переполнении суммы 0ms
+
+ Test Files  1 passed (1)
+      Tests  25 passed (25)
+   Start at  17:50:24
+   Duration  587ms (transform 41%, import 41%, tests 11%, worker 6%)
+Код выхода: 0. Длительность: 2.23 с.
+
+2026-11-29T17:50:25+05:00
+> npm run typecheck
+
+> ekaterinburg-walk@0.1.0 typecheck
+> tsc --noEmit
+Код выхода: 0. Длительность: 1.17 с.

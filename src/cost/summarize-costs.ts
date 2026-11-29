@@ -22,7 +22,11 @@ export function summarizeCosts(prices: readonly Price[]): CostResult {
   let knownCount = 0;
   let rub = 0;
 
-  for (const price of prices as readonly Price[]) {
+  for (let index = 0; index < prices.length; index += 1) {
+    if (!Object.hasOwn(prices, index)) {
+      return invalidPrices();
+    }
+    const price: Price | undefined = prices[index];
     if (price == null || typeof price !== 'object') {
       return invalidPrices();
     }

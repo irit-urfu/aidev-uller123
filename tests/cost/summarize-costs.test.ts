@@ -30,10 +30,13 @@ describe('Расходы на одного посетителя', () => {
     expect(summarizeCosts(prices)).toStrictEqual({ ok: true, value: { kind: 'known', rub: 10 } });
   });
 
-  it('частичный итог не зависит от порядка и вход остаётся неизменным', () => {
-    const prices = Object.freeze([unknownPrice, Object.freeze(knownPrice(400)), unknownPrice, knownPrice(0)]);
-    expect(summarizeCosts(prices)).toStrictEqual({ ok: true, value: { kind: 'partial', rub: 400 } });
-    expect(prices).toStrictEqual([unknownPrice, knownPrice(400), unknownPrice, knownPrice(0)]);
+  it.each([
+    ['неизвестная цена в середине', [knownPrice(400), unknownPrice, knownPrice(250), knownPrice(0)]],
+    ['неизвестная цена в начале', [unknownPrice, knownPrice(250), knownPrice(0), knownPrice(400)]],
+  ] as const)('РАС-11 · %s', (_name, original) => {
+    const prices = Object.freeze(original.map((price) => Object.freeze({ ...price })));
+    expect(summarizeCosts(prices)).toStrictEqual({ ok: true, value: { kind: 'partial', rub: 650 } });
+    expect(prices).toStrictEqual(original);
   });
 });
 
@@ -48,6 +51,20 @@ describe('Некорректные данные расчёта', () => {
     { name: 'пропуск элемента', input: [, knownPrice(20)] },
   ])('РАС-08 · $name', ({ input }) => {
     expect(summarizeCosts(input as unknown as readonly Price[])).toStrictEqual(invalid);
+  });
+
+  it('РАС-08 · унаследованный индекс не заполняет пропуск', () => {
+    const prices = [, knownPrice(20)];
+    const prototype = Object.create(Array.prototype);
+    Object.defineProperty(prototype, 0, { value: knownPrice(20) });
+    Object.setPrototypeOf(prices, prototype);
+    expect(summarizeCosts(prices as readonly Price[])).toStrictEqual(invalid);
+  });
+
+  it('РАС-08 · переопределённый итератор не заполняет пропуск', () => {
+    const prices = [, knownPrice(20)];
+    prices[Symbol.iterator] = () => [knownPrice(20), knownPrice(20)].values();
+    expect(summarizeCosts(prices as readonly Price[])).toStrictEqual(invalid);
   });
 
   it.each([
