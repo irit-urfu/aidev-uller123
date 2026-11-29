@@ -1,0 +1,450 @@
+2026-11-29T18:52:38+05:00
+> npm test -- --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ × tests/catalog/catalog-flow.test.ts > П-ФТ-3-01/02 · полный каталог сохраняет тему и сортировку, новый выбор включает фильтр 17ms
+   → expected [] to deeply equal [ 'R06', 'R01' ]
+ × tests/catalog/catalog-flow.test.ts > П-ФТ-4-01 и П-ФТ-5-01 · две темы дают объединение без дублей, одну тему можно снять 2ms
+   → expected [] to deeply equal [ 'museums', 'architecture' ]
+ × tests/catalog/catalog-flow.test.ts > П-ФТ-6-01/02 · снятие последней темы возвращает рекомендации в обоих режимах 4ms
+   → expected 'recommended' to be 'filtered' // Object.is equality
+ × tests/catalog/catalog-flow.test.ts > П-ФТ-7-01 · из пустой выдачи можно перейти к совпадениям и ко всем маршрутам 3ms
+   → expected { topics: [], sort: 'ascending', …(1) } to deeply equal { mode: 'filtered', …(2) }
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P01 · все цены известны 6ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P02 · все остановки бесплатны 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P03 · известна только часть 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P04 · известная часть равна нулю 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P05 · все цены неизвестны 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > P06 · нулевые цены не скрывают положительную сумму 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-07 · считает стоимость десяти остановок 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-11 · неизвестная цена в середине 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Расходы на одного посетителя > РАС-11 · неизвестная цена в начале 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · пустой массив 1ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · одна остановка 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · одиннадцать остановок 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · null вместо массива 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · пропуск элемента 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · унаследованный индекс не заполняет пропуск 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-08 · переопределённый итератор не заполняет пропуск 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · отрицательное значение 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · дробное число 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · NaN 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · бесконечность 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · строка вместо числа 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · вне диапазона точных чисел 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-09 · недопустимый вид цены 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-10 · принимает максимально допустимую точную сумму 0ms
+ ✓ tests/cost/summarize-costs.test.ts > Некорректные данные расчёта > РАС-10 · возвращает ошибку при переполнении суммы 2ms
+ × tests/catalog/catalog.test.ts > Рекомендации > П-ФТ-2-01 и П-ФТ-8-01 · первое открытие показывает рекомендации от коротких к длинным 17ms
+   → expected [] to deeply equal [ 'R02', 'R01', 'R05', 'R03', 'R06' ]
+ × tests/catalog/catalog.test.ts > Рекомендации > П-ФТ-2-02 · шесть ручных рекомендаций 2ms
+   → expected [] to deeply equal [ 'R02', 'R04', 'R01', 'R05', …(2) ]
+ × tests/catalog/catalog.test.ts > Рекомендации > ФТ-2 · одна ручная рекомендация 1ms
+   → expected [] to deeply equal [ 'R04' ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · recommended / ascending 1ms
+   → expected [] to deeply equal [ 'R02', 'R01', 'R05', 'R03', 'R06' ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · recommended / descending 1ms
+   → expected [] to deeply equal [ 'R06', 'R03', 'R01', 'R05', 'R02' ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · all / ascending 1ms
+   → expected [] to deeply equal [ 'R02', 'R04', 'R01', 'R05', …(26) ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · all / descending 1ms
+   → expected [] to deeply equal [ 'R30', 'R29', 'R28', 'R27', …(26) ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · filtered / ascending 1ms
+   → expected [] to deeply equal [ 'R01', 'R05', 'R06' ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · filtered / descending 3ms
+   → expected [] to deeply equal [ 'R06', 'R01', 'R05' ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-02 · равные минуты, русское название и ID в ascending 1ms
+   → expected [] to deeply equal [ 'R01', 'R05' ]
+ × tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-02 · равные минуты, русское название и ID в descending 1ms
+   → expected [] to deeply equal [ 'R01', 'R05' ]
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 15 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/catalog/catalog-flow.test.ts > П-ФТ-3-01/02 · полный каталог сохраняет тему и сортировку, новый выбор включает фильтр
+AssertionError: expected [] to deeply equal [ 'R06', 'R01' ]
+
+- Expected
++ Received
+
+- [
+-   "R06",
+-   "R01",
+- ]
++ []
+
+ ❯ tests/catalog/catalog-flow.test.ts:12:63
+     10|   const picked = updateCatalogContext(all, { type: 'toggleTopic', topi…
+     11|
+     12|   expect(selectRoutes(syn30, descending).map(({ id }) => id)).toEqual(…
+       |                                                               ^
+     13|   expect(all).toEqual({ mode: 'all', topics: ['museums'], sort: 'desce…
+     14|   expect(selectRoutes(syn30, all)).toHaveLength(30);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/14]⎯
+
+ FAIL  tests/catalog/catalog-flow.test.ts > П-ФТ-4-01 и П-ФТ-5-01 · две темы дают объединение без дублей, одну тему можно снять
+AssertionError: expected [] to deeply equal [ 'museums', 'architecture' ]
+
+- Expected
++ Received
+
+- [
+-   "museums",
+-   "architecture",
+- ]
++ []
+
+ ❯ tests/catalog/catalog-flow.test.ts:25:23
+     23|   const againMuseums = updateCatalogContext(both, { type: 'toggleTopic…
+     24|
+     25|   expect(both.topics).toEqual(['museums', 'architecture']);
+       |                       ^
+     26|   expect(selectRoutes(syn30, both).map(({ id }) => id)).toEqual(['R01'…
+     27|   expect(againMuseums.topics).toEqual(['museums']);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/14]⎯
+
+ FAIL  tests/catalog/catalog-flow.test.ts > П-ФТ-6-01/02 · снятие последней темы возвращает рекомендации в обоих режимах
+AssertionError: expected 'recommended' to be 'filtered' // Object.is equality
+
+Expected: "filtered"
+Received: "recommended"
+
+ ❯ tests/catalog/catalog-flow.test.ts:36:27
+     34|   const all = updateCatalogContext(descending, { type: 'showAll' });
+     35|
+     36|   expect(descending.mode).toBe('filtered');
+       |                           ^
+     37|   expect(all.mode).toBe('all');
+     38|   for (const context of [descending, all]) {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/14]⎯
+
+ FAIL  tests/catalog/catalog-flow.test.ts > П-ФТ-7-01 · из пустой выдачи можно перейти к совпадениям и ко всем маршрутам
+AssertionError: expected { topics: [], sort: 'ascending', …(1) } to deeply equal { mode: 'filtered', …(2) }
+
+- Expected
++ Received
+
+  {
+-   "mode": "filtered",
++   "mode": "recommended",
+    "sort": "ascending",
+-   "topics": [
+-     "museums",
+-   ],
++   "topics": [],
+  }
+
+ ❯ tests/catalog/catalog-flow.test.ts:50:19
+     48|   const all = updateCatalogContext(museums, { type: 'showAll' });
+     49|
+     50|   expect(museums).toEqual({ mode: 'filtered', topics: ['museums'], sor…
+       |                   ^
+     51|   expect(selectRoutes(synEmpty, museums)).toEqual([]);
+     52|   const matches = selectRoutes(synEmpty, withFood);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Рекомендации > П-ФТ-2-01 и П-ФТ-8-01 · первое открытие показывает рекомендации от коротких к длинным
+AssertionError: expected [] to deeply equal [ 'R02', 'R01', 'R05', 'R03', 'R06' ]
+
+- Expected
++ Received
+
+- [
+-   "R02",
+-   "R01",
+-   "R05",
+-   "R03",
+-   "R06",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:17:40
+     15|
+     16|     expect(initial).toEqual({ mode: 'recommended', topics: [], sort: '…
+     17|     expect(result.map(({ id }) => id)).toEqual(['R02', 'R01', 'R05', '…
+       |                                        ^
+     18|   });
+     19|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Рекомендации > П-ФТ-2-02 · шесть ручных рекомендаций
+AssertionError: expected [] to deeply equal [ 'R02', 'R04', 'R01', 'R05', …(2) ]
+
+- Expected
++ Received
+
+- [
+-   "R02",
+-   "R04",
+-   "R01",
+-   "R05",
+-   "R03",
+-   "R06",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:25:40
+     23|     };
+     24|     const result = selectRoutes(catalog, initialCatalogContext());
+     25|     expect(result.map(({ id }) => id)).toEqual(['R02', 'R04', 'R01', '…
+       |                                        ^
+     26|   });
+     27|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Рекомендации > ФТ-2 · одна ручная рекомендация
+AssertionError: expected [] to deeply equal [ 'R04' ]
+
+- Expected
++ Received
+
+- [
+-   "R04",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:32:80
+     30|       routes: syn30.routes.map((route) => ({ ...route, recommended: ro…
+     31|     };
+     32|     expect(selectRoutes(catalog, initialCatalogContext()).map(({ id })…
+       |                                                                                ^
+     33|   });
+     34| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · recommended / ascending
+AssertionError: expected [] to deeply equal [ 'R02', 'R01', 'R05', 'R03', 'R06' ]
+
+- Expected
++ Received
+
+- [
+-   "R02",
+-   "R01",
+-   "R05",
+-   "R03",
+-   "R06",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:48:62
+     46|
+     47|   it.each(data)('П-ФТ-8-01 · $context.mode / $context.sort', ({ contex…
+     48|     expect(selectRoutes(syn30, context).map(({ id }) => id)).toEqual(i…
+       |                                                              ^
+     49|   });
+     50|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · recommended / descending
+AssertionError: expected [] to deeply equal [ 'R06', 'R03', 'R01', 'R05', 'R02' ]
+
+- Expected
++ Received
+
+- [
+-   "R06",
+-   "R03",
+-   "R01",
+-   "R05",
+-   "R02",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:48:62
+     46|
+     47|   it.each(data)('П-ФТ-8-01 · $context.mode / $context.sort', ({ contex…
+     48|     expect(selectRoutes(syn30, context).map(({ id }) => id)).toEqual(i…
+       |                                                              ^
+     49|   });
+     50|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · all / ascending
+AssertionError: expected [] to deeply equal [ 'R02', 'R04', 'R01', 'R05', …(26) ]
+
+- Expected
++ Received
+
+- [
+-   "R02",
+-   "R04",
+-   "R01",
+-   "R05",
+-   "R03",
+-   "R06",
+-   "R07",
+-   "R08",
+-   "R09",
+-   "R10",
+-   "R11",
+-   "R12",
+-   "R13",
+-   "R14",
+-   "R15",
+-   "R16",
+-   "R17",
+-   "R18",
+-   "R19",
+-   "R20",
+-   "R21",
+-   "R22",
+-   "R23",
+-   "R24",
+-   "R25",
+-   "R26",
+-   "R27",
+-   "R28",
+-   "R29",
+-   "R30",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:48:62
+     46|
+     47|   it.each(data)('П-ФТ-8-01 · $context.mode / $context.sort', ({ contex…
+     48|     expect(selectRoutes(syn30, context).map(({ id }) => id)).toEqual(i…
+       |                                                              ^
+     49|   });
+     50|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · all / descending
+AssertionError: expected [] to deeply equal [ 'R30', 'R29', 'R28', 'R27', …(26) ]
+
+- Expected
++ Received
+
+- [
+-   "R30",
+-   "R29",
+-   "R28",
+-   "R27",
+-   "R26",
+-   "R25",
+-   "R24",
+-   "R23",
+-   "R22",
+-   "R21",
+-   "R20",
+-   "R19",
+-   "R18",
+-   "R17",
+-   "R16",
+-   "R15",
+-   "R14",
+-   "R13",
+-   "R12",
+-   "R11",
+-   "R10",
+-   "R09",
+-   "R08",
+-   "R07",
+-   "R06",
+-   "R03",
+-   "R01",
+-   "R05",
+-   "R04",
+-   "R02",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:48:62
+     46|
+     47|   it.each(data)('П-ФТ-8-01 · $context.mode / $context.sort', ({ contex…
+     48|     expect(selectRoutes(syn30, context).map(({ id }) => id)).toEqual(i…
+       |                                                              ^
+     49|   });
+     50|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · filtered / ascending
+AssertionError: expected [] to deeply equal [ 'R01', 'R05', 'R06' ]
+
+- Expected
++ Received
+
+- [
+-   "R01",
+-   "R05",
+-   "R06",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:48:62
+     46|
+     47|   it.each(data)('П-ФТ-8-01 · $context.mode / $context.sort', ({ contex…
+     48|     expect(selectRoutes(syn30, context).map(({ id }) => id)).toEqual(i…
+       |                                                              ^
+     49|   });
+     50|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-01 · filtered / descending
+AssertionError: expected [] to deeply equal [ 'R06', 'R01', 'R05' ]
+
+- Expected
++ Received
+
+- [
+-   "R06",
+-   "R01",
+-   "R05",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:48:62
+     46|
+     47|   it.each(data)('П-ФТ-8-01 · $context.mode / $context.sort', ({ contex…
+     48|     expect(selectRoutes(syn30, context).map(({ id }) => id)).toEqual(i…
+       |                                                              ^
+     49|   });
+     50|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/14]⎯
+
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-02 · равные минуты, русское название и ID в ascending
+ FAIL  tests/catalog/catalog.test.ts > Сортировка > П-ФТ-8-02 · равные минуты, русское название и ID в descending
+AssertionError: expected [] to deeply equal [ 'R01', 'R05' ]
+
+- Expected
++ Received
+
+- [
+-   "R01",
+-   "R05",
+- ]
++ []
+
+ ❯ tests/catalog/catalog.test.ts:56:49
+     54|       const catalog = { routes: [...dataset.routes].reverse() };
+     55|       const equalDuration = selectRoutes(catalog, context).filter(({ d…
+     56|       expect(equalDuration.map(({ id }) => id)).toEqual(['R01', 'R05']…
+       |                                                 ^
+     57|     }
+     58|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/14]⎯
+
+
+ Test Files  2 failed | 1 passed (3)
+      Tests  15 failed | 25 passed (40)
+   Start at  18:52:40
+   Duration  575ms (transform 34%, import 32%, tests 24%, worker 10%)
+Код выхода: 1. Длительность: 2.23 с.

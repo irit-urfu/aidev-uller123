@@ -1,0 +1,38 @@
+2026-11-29T18:41:39+05:00
+> node --version
+v24.21.0
+Код выхода: 0. Длительность: 0.08 с.
+
+2026-11-29T18:41:39+05:00
+> npm --version
+11.19.0
+Код выхода: 0. Длительность: 0.80 с.
+
+2026-11-29T18:41:40+05:00
+> npm ci --no-audit --no-fund
+
+added 40 packages in 4s
+Код выхода: 0. Длительность: 5.13 с.
+
+2026-11-29T18:41:45+05:00
+> npm test
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+
+ Test Files  1 passed (1)
+      Tests  25 passed (25)
+   Start at  18:41:48
+   Duration  994ms (transform 39%, import 33%, worker 18%, tests 9%)
+Код выхода: 0. Длительность: 4.43 с.
+
+2026-11-29T18:41:49+05:00
+> npm run typecheck
+
+> ekaterinburg-walk@0.1.0 typecheck
+> tsc --noEmit
+Код выхода: 0. Длительность: 1.43 с.
