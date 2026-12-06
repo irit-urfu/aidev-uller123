@@ -1,0 +1,42 @@
+2026-11-29T18:50:26+05:00
+> npm test -- tests/catalog/catalog-flow.test.ts --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/catalog-flow.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ × tests/catalog/catalog-flow.test.ts > П-ФТ-3-01/02 · полный каталог сохраняет тему и сортировку, новый выбор включает фильтр 17ms
+   → expected [] to deeply equal [ 'R06', 'R01' ]
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/catalog/catalog-flow.test.ts > П-ФТ-3-01/02 · полный каталог сохраняет тему и сортировку, новый выбор включает фильтр
+AssertionError: expected [] to deeply equal [ 'R06', 'R01' ]
+
+- Expected
++ Received
+
+- [
+-   "R06",
+-   "R01",
+- ]
++ []
+
+ ❯ tests/catalog/catalog-flow.test.ts:12:63
+     10|   const picked = updateCatalogContext(all, { type: 'toggleTopic', topi…
+     11|
+     12|   expect(selectRoutes(syn30, descending).map(({ id }) => id)).toEqual(…
+       |                                                               ^
+     13|   expect(all).toEqual({ mode: 'all', topics: ['museums'], sort: 'desce…
+     14|   expect(selectRoutes(syn30, all)).toHaveLength(30);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  18:50:28
+   Duration  659ms (transform 44%, import 42%, tests 9%, worker 6%)
+Код выхода: 1. Длительность: 2.56 с.
