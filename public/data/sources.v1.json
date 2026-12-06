@@ -1,4 +1,435 @@
 {
-  "places": {},
-  "photos": {}
+  "places": {
+    "pond": {
+      "locationSource": "https://www.openstreetmap.org/relation/2277566",
+      "lat": 56.844578,
+      "lon": 60.5967991
+    },
+    "house": {
+      "locationSource": "https://www.openstreetmap.org/way/51503505",
+      "lat": 56.839198,
+      "lon": 60.606096
+    },
+    "square": {
+      "locationSource": "https://www.openstreetmap.org/node/3001797665",
+      "lat": 56.8380472,
+      "lon": 60.6045274
+    },
+    "garden": {
+      "locationSource": "https://www.openstreetmap.org/way/35090291",
+      "lat": 56.8465299,
+      "lon": 60.613254
+    },
+    "palace": {
+      "locationSource": "https://www.openstreetmap.org/way/46990846",
+      "lat": 56.8454568,
+      "lon": 60.6115586
+    },
+    "architecture": {
+      "locationSource": "https://museumarch.ru/contacts",
+      "lat": 56.8359067,
+      "lon": 60.6056522
+    },
+    "stone": {
+      "locationSource": "https://www.openstreetmap.org/node/474949912",
+      "lat": 56.8390869,
+      "lon": 60.6069484
+    },
+    "yeltsin": {
+      "locationSource": "https://www.openstreetmap.org/way/97946956",
+      "lat": 56.8448759,
+      "lon": 60.5911672
+    },
+    "vysotsky": {
+      "locationSource": "https://www.openstreetmap.org/way/41109482",
+      "lat": 56.8361062,
+      "lon": 60.6146045
+    },
+    "keyboard": {
+      "locationSource": "https://www.openstreetmap.org/node/3002726098",
+      "lat": 56.8324282,
+      "lon": 60.6075184
+    },
+    "literary": {
+      "locationSource": "https://www.openstreetmap.org/relation/3784156",
+      "lat": 56.8428939,
+      "lon": 60.6072249
+    },
+    "weiner": {
+      "locationSource": "https://www.openstreetmap.org/way/251166994",
+      "lat": 56.8355186,
+      "lon": 60.5951377
+    },
+    "dendro": {
+      "locationSource": "https://www.openstreetmap.org/node/8787955917",
+      "lat": 56.8282908,
+      "lon": 60.6036634
+    },
+    "opera": {
+      "locationSource": "https://www.openstreetmap.org/way/18077882",
+      "lat": 56.8387992,
+      "lon": 60.6166294
+    },
+    "1905": {
+      "locationSource": "https://www.openstreetmap.org/way/47807305",
+      "lat": 56.8378624,
+      "lon": 60.5972222
+    },
+    "bridge": {
+      "locationSource": "https://www.openstreetmap.org/way/922392676",
+      "lat": 56.8235172,
+      "lon": 60.6131639
+    },
+    "business": {
+      "locationSource": "https://www.openstreetmap.org/node/5205926335",
+      "lat": 56.8402756,
+      "lon": 60.6141162
+    },
+    "greenwich": {
+      "locationSource": "https://grinvich.com/contacts/",
+      "lat": 56.829029,
+      "lon": 60.599397,
+      "mapReference": "https://yandex.com/maps/54/yekaterinburg/house/ulitsa_8_marta_46/YkkYcw5pSkwAQFtsfXRzeHxhbQ%3D%3D/inside/"
+    }
+  },
+  "photos": {
+    "images/1905-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%BE%D1%89%D0%B0%D0%B4%D1%8C_1905_%D0%B3%D0%BE%D0%B4%D0%B0_%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3.jpg",
+      "author": "Митрохина Марина",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/architecture-verified.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Architecture_and_Design,_Yekaterinburg_30.jpg",
+      "author": "MBH",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+    },
+    "images/bridge-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Tsarsky_Bridge,_Yekaterinburg-2021_-_1.jpeg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/business-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:House_of_Printing_(Yekaterinburg).jpg",
+      "author": "Andrij Bulba",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/dendro-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D1%8F_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE,_%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%B0%D1%80%D0%BA_3.JPG",
+      "author": "Митрохина Марина",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/garden-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kharitonov_Garden,_Yekaterinburg,_2024_28.jpg",
+      "author": "MBH",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/greenwich-verified.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Greenwich_Mall_in_Yekaterinburg_(June_2023)_-_7.jpg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+    },
+    "images/house-verified.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Sevastyanov%27s_Mansion_(May_2016).jpg",
+      "author": "Vaiz Ha",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+    },
+    "images/keyboard-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Keyboard_monument.jpg",
+      "author": "Тара-Амингу at Russian Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Keyboard_monument.jpg#Licensing",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/literary-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9B%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D1%81%D0%BE_%D1%81%D1%82%D1%83%D0%BF%D0%B5%D0%BD%D0%B5%D0%B9_%D0%A5%D1%80%D0%B0%D0%BC%D0%B0-%D0%BD%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8._%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3.jpg",
+      "author": "Moneycantbuy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/opera-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Thetre_of_opera_and_ballet_Yekaterinburg.jpg",
+      "author": "Der.metzger2009",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/palace-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Yekaterinburg_Rastorguyev-Kharitonov_Palace_2024-06_1719778976.jpg",
+      "author": "Artyom Svetlov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/pond-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3_-_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%BF%D1%80%D1%83%D0%B4_-_panoramio.jpg",
+      "author": "Сергей Наруков",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/square-verified.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Plotinka_(Yekaterinburg)_-_1.jpg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+    },
+    "images/stone-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D1%83%D0%BC%D1%80%D1%83%D0%B4_%D0%B2_%D0%BF%D0%BE%D1%80%D0%BE%D0%B4%D0%B5._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%BA%D0%B0%D0%BC%D0%BD%D0%B5%D1%80%D0%B5%D0%B7%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8_%D1%8E%D0%B2%D0%B5%D0%BB%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0._%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2014_-_panoramio.jpg",
+      "author": "Vadim Indeikin",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/vysotsky-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Vysotsky_skyscraper_(August_2022)_01.jpg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/weiner-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Vainera_street_(Yekaterinburg)_03.jpg",
+      "author": "Андрей Романенко",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/yeltsin-commons.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Yeltsin-center-day.JPG",
+      "author": "Knutulhu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    }
+  },
+  "distances": {
+    "waterside": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6060960,56.8391980;60.6045274,56.8380472;60.6075184,56.8324282?overview=false&steps=false",
+      "legsMeters": [
+        361.6,
+        778.6
+      ],
+      "totalMeters": 1140,
+      "checkedOn": "2026-12-06"
+    },
+    "museum": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6056522,56.8359067;60.6045274,56.8380472;60.6060960,56.8391980;60.6069484,56.8390869?overview=false&steps=false",
+      "legsMeters": [
+        260,
+        361.6,
+        24.9
+      ],
+      "totalMeters": 647,
+      "checkedOn": "2026-12-06"
+    },
+    "garden": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6115586,56.8454568;60.6132540,56.8465299;60.6072249,56.8428939?overview=false&steps=false",
+      "legsMeters": [
+        184.1,
+        909.3
+      ],
+      "totalMeters": 1093,
+      "checkedOn": "2026-12-06"
+    },
+    "details": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6060960,56.8391980;60.6072249,56.8428939;60.6115586,56.8454568;60.6141162,56.8402756?overview=false&steps=false",
+      "legsMeters": [
+        583,
+        775.5,
+        772.4
+      ],
+      "totalMeters": 2131,
+      "checkedOn": "2026-12-06"
+    },
+    "taste": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5972222,56.8378624;60.5951377,56.8355186;60.5993970,56.8290290;60.6045274,56.8380472?overview=false&steps=false",
+      "legsMeters": [
+        568.5,
+        1087.7,
+        1327
+      ],
+      "totalMeters": 2983,
+      "checkedOn": "2026-12-06"
+    },
+    "new": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5911672,56.8448759;60.5967991,56.8445780;60.6146045,56.8361062?overview=false&steps=false",
+      "legsMeters": [
+        339.9,
+        2112.9
+      ],
+      "totalMeters": 2453,
+      "checkedOn": "2026-12-06"
+    },
+    "first": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5972222,56.8378624;60.6060960,56.8391980;60.6045274,56.8380472?overview=false&steps=false",
+      "legsMeters": [
+        826.7,
+        361.6
+      ],
+      "totalMeters": 1188,
+      "checkedOn": "2026-12-06"
+    },
+    "art-day": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6056522,56.8359067;60.6060960,56.8391980;60.6166294,56.8387992;60.6141162,56.8402756?overview=false&steps=false",
+      "legsMeters": [
+        576.1,
+        707.2,
+        735.2
+      ],
+      "totalMeters": 2019,
+      "checkedOn": "2026-12-06"
+    },
+    "small-wonders": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5951377,56.8355186;60.6075184,56.8324282;60.6131639,56.8235172?overview=false&steps=false",
+      "legsMeters": [
+        1120.6,
+        1311.1
+      ],
+      "totalMeters": 2432,
+      "checkedOn": "2026-12-06"
+    },
+    "green-centre": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6045274,56.8380472;60.6075184,56.8324282;60.6036634,56.8282908?overview=false&steps=false",
+      "legsMeters": [
+        778.6,
+        608.3
+      ],
+      "totalMeters": 1387,
+      "checkedOn": "2026-12-06"
+    },
+    "stone-city": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6069484,56.8390869;60.6060960,56.8391980;60.6056522,56.8359067?overview=false&steps=false",
+      "legsMeters": [
+        24.9,
+        576.2
+      ],
+      "totalMeters": 601,
+      "checkedOn": "2026-12-06"
+    },
+    "coffee-river": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5993970,56.8290290;60.5951377,56.8355186;60.6045274,56.8380472;60.6075184,56.8324282?overview=false&steps=false",
+      "legsMeters": [
+        1087.7,
+        838.1,
+        778.6
+      ],
+      "totalMeters": 2704,
+      "checkedOn": "2026-12-06"
+    },
+    "old-houses": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6166294,56.8387992;60.6141162,56.8402756;60.6115586,56.8454568;60.6072249,56.8428939?overview=false&steps=false",
+      "legsMeters": [
+        735.2,
+        772.4,
+        775.5
+      ],
+      "totalMeters": 2283,
+      "checkedOn": "2026-12-06"
+    },
+    "river-south": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6060960,56.8391980;60.6045274,56.8380472;60.6075184,56.8324282;60.6131639,56.8235172?overview=false&steps=false",
+      "legsMeters": [
+        361.6,
+        778.6,
+        1311.1
+      ],
+      "totalMeters": 2451,
+      "checkedOn": "2026-12-06"
+    },
+    "two-museums": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5911672,56.8448759;60.5967991,56.8445780;60.6060960,56.8391980;60.6056522,56.8359067?overview=false&steps=false",
+      "legsMeters": [
+        339.9,
+        1303.6,
+        576.2
+      ],
+      "totalMeters": 2220,
+      "checkedOn": "2026-12-06"
+    },
+    "lunch-culture": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6056522,56.8359067;60.6045274,56.8380472;60.5993970,56.8290290;60.5972222,56.8378624?overview=false&steps=false",
+      "legsMeters": [
+        260,
+        1327,
+        1273.4
+      ],
+      "totalMeters": 2860,
+      "checkedOn": "2026-12-06"
+    },
+    "sunset": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5911672,56.8448759;60.5967991,56.8445780;60.6060960,56.8391980?overview=false&steps=false",
+      "legsMeters": [
+        339.9,
+        1303.6
+      ],
+      "totalMeters": 1644,
+      "checkedOn": "2026-12-06"
+    },
+    "literary-morning": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6072249,56.8428939;60.6115586,56.8454568;60.6132540,56.8465299?overview=false&steps=false",
+      "legsMeters": [
+        775.5,
+        184.1
+      ],
+      "totalMeters": 960,
+      "checkedOn": "2026-12-06"
+    },
+    "facades-coffee": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6141162,56.8402756;60.6166294,56.8387992;60.6060960,56.8391980;60.5993970,56.8290290?overview=false&steps=false",
+      "legsMeters": [
+        735.2,
+        707.2,
+        1669.6
+      ],
+      "totalMeters": 3112,
+      "checkedOn": "2026-12-06"
+    },
+    "height-history": {
+      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6146045,56.8361062;60.6056522,56.8359067;60.6069484,56.8390869?overview=false&steps=false",
+      "legsMeters": [
+        851.9,
+        551.3
+      ],
+      "totalMeters": 1403,
+      "checkedOn": "2026-12-06"
+    }
+  }
 }
