@@ -1,4 +1,6 @@
-export type Topic = 'architecture' | 'unusual' | 'food' | 'calm' | 'museums';
+import type { Topic } from '../shared/contracts/catalog';
+
+export type { Topic } from '../shared/contracts/catalog';
 
 export interface CatalogRoute {
   readonly id: string;
