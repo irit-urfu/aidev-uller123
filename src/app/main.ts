@@ -9,6 +9,7 @@ const photographs = import.meta.glob<string>('../../lab/lab5/assets/*.jpg', {
   import: 'default',
 });
 
+// Исходный демовход остаётся заглушкой загрузки до браузерного красного прогона T-009.
 const routes: WalkCard[] = mockupCatalog.tours.map((walk) => ({
   id: walk.id,
   title: walk.title,
