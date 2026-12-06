@@ -12,7 +12,7 @@ export type CatalogRequest = (
 
 export function createCatalogLoader(url: string, request: CatalogRequest = fetch) {
   let cached: CatalogV1 | undefined;
-  let pending: Promise<CatalogResult> | undefined;
+  let pending: { readonly forced: boolean; readonly result: Promise<CatalogResult> } | undefined;
 
   async function fetchDocument(force: boolean): Promise<CatalogResult> {
     try {
@@ -30,11 +30,15 @@ export function createCatalogLoader(url: string, request: CatalogRequest = fetch
     return { ok: false, error: 'CATALOG_LOAD_FAILED' };
   }
 
-  return ({ force }: { readonly force: boolean }): Promise<CatalogResult> => {
+  return function loadCatalog({ force }: { readonly force: boolean }): Promise<CatalogResult> {
     if (!force && cached) return Promise.resolve({ ok: true, value: cached });
-    if (pending) return pending;
+    if (pending) {
+      if (force && !pending.forced) return pending.result.then(() => loadCatalog({ force: true }));
+      return pending.result;
+    }
 
-    pending = fetchDocument(force).finally(() => { pending = undefined; });
-    return pending;
+    const result = fetchDocument(force).finally(() => { pending = undefined; });
+    pending = { forced: force, result };
+    return result;
   };
 }

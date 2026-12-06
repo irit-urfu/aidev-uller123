@@ -108,6 +108,26 @@ describe('ФТ-1 · HTTP-загрузка и кеш', () => {
     ]);
     expect(request).toHaveBeenCalledTimes(1);
   });
+
+  it('после обычного запроса выполняет запрошенный принудительный повтор с no-store', async () => {
+    const updated = { ...catalog, routes: [route('route-2')] };
+    let finish!: (value: ReturnType<typeof response>) => void;
+    const first = new Promise<ReturnType<typeof response>>((resolve) => { finish = resolve; });
+    const request = vi.fn()
+      .mockReturnValueOnce(first)
+      .mockResolvedValueOnce(response(updated));
+    const load = createCatalogLoader(endpoint, request);
+
+    const ordinary = load({ force: false });
+    const forced = load({ force: true });
+    expect(request).toHaveBeenCalledTimes(1);
+    finish(response(catalog));
+
+    expect(await ordinary).toStrictEqual({ ok: true, value: catalog });
+    expect(await forced).toStrictEqual({ ok: true, value: updated });
+    expect(request).toHaveBeenCalledTimes(2);
+    expect(request).toHaveBeenNthCalledWith(2, endpoint, { cache: 'no-store' });
+  });
 });
 
 describe('CatalogV1 · форма и границы', () => {

@@ -232,15 +232,36 @@
       "checkedOn": "2026-12-06"
     },
     "museum": {
-      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к двум привязанным точкам",
       "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6056522,56.8359067;60.6045274,56.8380472;60.6060960,56.8391980;60.6069484,56.8390869?overview=false&steps=false",
       "legsMeters": [
         260,
         361.6,
         24.9
       ],
-      "totalMeters": 647,
-      "checkedOn": "2026-12-06"
+      "totalMeters": 696,
+      "checkedOn": "2026-12-06",
+      "endpointAccessMeters": [
+        0.0,
+        0.0,
+        49.5
+      ],
+      "endpointSnap": {
+        "house": {
+          "coordinates": [
+            60.606636,
+            56.838998
+          ],
+          "snapMeters": 39.78807285
+        },
+        "stone": {
+          "coordinates": [
+            60.606981,
+            56.839002
+          ],
+          "snapMeters": 9.677401387
+        }
+      }
     },
     "garden": {
       "method": "Пешеходный профиль OSRM по OpenStreetMap",
@@ -326,14 +347,34 @@
       "checkedOn": "2026-12-06"
     },
     "stone-city": {
-      "method": "Пешеходный профиль OSRM по OpenStreetMap",
+      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к двум привязанным точкам",
       "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6069484,56.8390869;60.6060960,56.8391980;60.6056522,56.8359067?overview=false&steps=false",
       "legsMeters": [
         24.9,
         576.2
       ],
-      "totalMeters": 601,
-      "checkedOn": "2026-12-06"
+      "totalMeters": 651,
+      "checkedOn": "2026-12-06",
+      "endpointAccessMeters": [
+        49.5,
+        0.0
+      ],
+      "endpointSnap": {
+        "house": {
+          "coordinates": [
+            60.606636,
+            56.838998
+          ],
+          "snapMeters": 39.78807285
+        },
+        "stone": {
+          "coordinates": [
+            60.606981,
+            56.839002
+          ],
+          "snapMeters": 9.677401387
+        }
+      }
     },
     "coffee-river": {
       "method": "Пешеходный профиль OSRM по OpenStreetMap",
@@ -430,6 +471,91 @@
       ],
       "totalMeters": 1403,
       "checkedOn": "2026-12-06"
+    }
+  },
+  "durationSanityCheck": {
+    "method": "При 4 км/ч длительность пеших переходов округляется вверх. Остаток — ориентир времени посещения и пауз, полученный из вручную заданной длительности.",
+    "routes": {
+      "waterside": {
+        "walkingMinutesAt4Kmh": 18,
+        "minutesAvailableForVisits": 72
+      },
+      "museum": {
+        "walkingMinutesAt4Kmh": 11,
+        "minutesAvailableForVisits": 139
+      },
+      "garden": {
+        "walkingMinutesAt4Kmh": 17,
+        "minutesAvailableForVisits": 63
+      },
+      "details": {
+        "walkingMinutesAt4Kmh": 32,
+        "minutesAvailableForVisits": 78
+      },
+      "taste": {
+        "walkingMinutesAt4Kmh": 45,
+        "minutesAvailableForVisits": 75
+      },
+      "new": {
+        "walkingMinutesAt4Kmh": 37,
+        "minutesAvailableForVisits": 143
+      },
+      "first": {
+        "walkingMinutesAt4Kmh": 18,
+        "minutesAvailableForVisits": 57
+      },
+      "art-day": {
+        "walkingMinutesAt4Kmh": 31,
+        "minutesAvailableForVisits": 129
+      },
+      "small-wonders": {
+        "walkingMinutesAt4Kmh": 37,
+        "minutesAvailableForVisits": 63
+      },
+      "green-centre": {
+        "walkingMinutesAt4Kmh": 21,
+        "minutesAvailableForVisits": 74
+      },
+      "stone-city": {
+        "walkingMinutesAt4Kmh": 10,
+        "minutesAvailableForVisits": 130
+      },
+      "coffee-river": {
+        "walkingMinutesAt4Kmh": 41,
+        "minutesAvailableForVisits": 44
+      },
+      "old-houses": {
+        "walkingMinutesAt4Kmh": 35,
+        "minutesAvailableForVisits": 90
+      },
+      "river-south": {
+        "walkingMinutesAt4Kmh": 37,
+        "minutesAvailableForVisits": 93
+      },
+      "two-museums": {
+        "walkingMinutesAt4Kmh": 34,
+        "minutesAvailableForVisits": 176
+      },
+      "lunch-culture": {
+        "walkingMinutesAt4Kmh": 43,
+        "minutesAvailableForVisits": 112
+      },
+      "sunset": {
+        "walkingMinutesAt4Kmh": 25,
+        "minutesAvailableForVisits": 75
+      },
+      "literary-morning": {
+        "walkingMinutesAt4Kmh": 15,
+        "minutesAvailableForVisits": 50
+      },
+      "facades-coffee": {
+        "walkingMinutesAt4Kmh": 47,
+        "minutesAvailableForVisits": 98
+      },
+      "height-history": {
+        "walkingMinutesAt4Kmh": 22,
+        "minutesAvailableForVisits": 178
+      }
     }
   }
 }

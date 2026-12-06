@@ -84,7 +84,11 @@ function isSorted(numbers, descending) {
 async function initialAndBuilt(page) {
   const received = new Map();
   page.on('response', (response) => received.set(new URL(response.url()).pathname, response.status()));
-  await page.goto(production, { waitUntil: 'networkidle' });
+  const started = performance.now();
+  await page.goto(production, { waitUntil: 'domcontentloaded' });
+  await cards(page).first().waitFor();
+  console.log(`Локально, от начала навигации до первой карточки: ${Math.round(performance.now() - started)} мс.`);
+  await page.waitForLoadState('networkidle');
   assert.equal(received.get(`${builtPrefix}data/${documentName}`), 200, 'В сборке загружается статический JSON в подпапке');
   assert.equal(await page.locator('#results-title').textContent(), 'Рекомендации');
   assert.equal(await cards(page).count(), 6);
@@ -96,6 +100,16 @@ async function initialAndBuilt(page) {
   assert.equal(await page.locator('.hero-image').evaluate((image) => image.naturalWidth > 0), true);
   await showAll(page).click();
   assert.equal(await cards(page).count(), 20);
+  const covers = page.locator('.route-photo');
+  assert.equal(await covers.count(), 20);
+  for (const cover of await covers.all()) {
+    await cover.scrollIntoViewIfNeeded();
+    assert(await cover.evaluate(async (image) => {
+      await image.decode();
+      return image.naturalWidth > 0;
+    }));
+  }
+  console.log('Декодированы обложки всех 20 маршрутов из сборки.');
 }
 
 async function retryScenario(page, channel) {
@@ -166,6 +180,73 @@ async function noMatchingRoutes(page) {
   assert.equal(await museum(page).getAttribute('aria-pressed'), 'true');
 }
 
+function synthesizeCatalog(fixture) {
+  const places = Array.from({ length: 10 }, (_, index) => {
+    const id = `place-${index + 1}`;
+    return {
+      id, name: `Синтетическое место ${index + 1}`, address: 'Тестовый адрес',
+      mapUrl: `https://test.example/${id}`, websiteUrl: null,
+    };
+  });
+  return {
+    version: 1,
+    places,
+    routes: [...fixture.routes].reverse().map((route) => {
+      const count = route.id === 'R03' ? 10 : route.id === 'R05' ? 3 : 2;
+      return {
+        ...route,
+        description: 'Маршрут только для синтетической проверки',
+        coverUrl: 'images/square-verified.jpg',
+        distanceMeters: 1000,
+        stops: places.slice(0, count).map((place) => ({
+          placeId: place.id,
+          description: 'Синтетическая остановка',
+          photoUrl: 'images/square-verified.jpg',
+          price: { kind: 'unknown' },
+        })),
+      };
+    }),
+  };
+}
+
+async function catalogRegression(page) {
+  const { syn30, synTie } = await import('../../tests/catalog/fixtures.ts');
+  let servedCatalog = synthesizeCatalog(syn30);
+  await page.route(endpointGlob, (intercepted) => intercepted.fulfill({ status: 200, json: servedCatalog }));
+  const ids = () => cards(page).evaluateAll((items) => items.map((item) => item.dataset.routeId));
+  const architecture = page.getByRole('button', { name: 'Архитектура', exact: true });
+
+  await page.goto(dev, { waitUntil: 'networkidle' });
+  assert.deepEqual(await ids(), ['R02', 'R01', 'R05', 'R03', 'R06']);
+  await sorter(page).selectOption('descending');
+  assert.deepEqual(await ids(), ['R06', 'R03', 'R01', 'R05', 'R02']);
+  await museum(page).click();
+  await architecture.click();
+  assert.deepEqual(await ids(), ['R06', 'R01', 'R05']);
+  assert.equal(await architecture.getAttribute('aria-pressed'), 'true');
+  assert.equal(await museum(page).getAttribute('aria-pressed'), 'true');
+  await sorter(page).selectOption('ascending');
+  assert.deepEqual(await ids(), ['R01', 'R05', 'R06']);
+  await architecture.click();
+  assert.deepEqual(await ids(), ['R01', 'R06']);
+  await showAll(page).click();
+  assert.equal(await cards(page).count(), 30);
+  assert(isSorted(await durations(page), false));
+  await sorter(page).selectOption('descending');
+  assert(isSorted(await durations(page), true));
+  assert((await ids()).indexOf('R01') < (await ids()).indexOf('R05'));
+  await museum(page).click();
+  assert.deepEqual(await ids(), ['R06', 'R03', 'R01', 'R05', 'R02']);
+
+  servedCatalog = synthesizeCatalog(synTie);
+  await page.reload({ waitUntil: 'networkidle' });
+  await showAll(page).click();
+  assert((await ids()).indexOf('R01') < (await ids()).indexOf('R05'));
+  await sorter(page).selectOption('descending');
+  assert((await ids()).indexOf('R01') < (await ids()).indexOf('R05'));
+}
+
+
 async function mobileLayout(page) {
   await page.route(endpointGlob, (intercepted) => intercepted.fulfill({ status: 503, body: 'test outage' }));
   await page.goto(dev, { waitUntil: 'networkidle' });
@@ -201,6 +282,7 @@ const activeChecks = [
   ['Штатный запуск из подпапки и полный каталог', initialAndBuilt],
   ['Две ошибки и успешный повтор с сохранённым контекстом', retryScenario],
   ['Успешная загрузка SYN-EMPTY и восстановление выдачи на 30 маршрутах', noMatchingRoutes],
+  ['SYN-30 и SYN-TIE через HTTP: мультивыбор и сортировка во всех режимах', catalogRegression],
 ];
 const activeFailures = [];
 try {
