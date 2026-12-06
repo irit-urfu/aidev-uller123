@@ -1,0 +1,60 @@
+2026-12-06T17:47:58+05:00
+> npm test -- tests/catalog/release-data.test.ts --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/release-data.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ × tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > П-ФТ-1-01 · не менее 20 разных содержательных прогулок со связанными остановками 5ms
+   → expected 0 to be greater than or equal to 20
+ × tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > сохраняет 1–6 рекомендаций и подтверждённые места Екатеринбурга 1ms
+   → expected 0 to be greater than or equal to 1
+ × tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > для каждой обложки и фотографии остановки есть файл и атрибуция 0ms
+   → expected 0 to be greater than 0
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > П-ФТ-1-01 · не менее 20 разных содержательных прогулок со связанными остановками
+AssertionError: expected 0 to be greater than or equal to 20
+ ❯ tests/catalog/release-data.test.ts:25:35
+     23|   it('П-ФТ-1-01 · не менее 20 разных содержательных прогулок со связан…
+     24|     expect(catalog.version).toBe(1);
+     25|     expect(catalog.routes.length).toBeGreaterThanOrEqual(20);
+       |                                   ^
+     26|     expect(new Set(catalog.routes.map(({ id }) => id)).size).toBe(cata…
+     27|     expect(new Set(catalog.routes.map(({ stops }) => stops.map(({ plac…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > сохраняет 1–6 рекомендаций и подтверждённые места Екатеринбурга
+AssertionError: expected 0 to be greater than or equal to 1
+ ❯ tests/catalog/release-data.test.ts:48:36
+     46|   it('сохраняет 1–6 рекомендаций и подтверждённые места Екатеринбурга'…
+     47|     const recommendations = catalog.routes.filter(({ recommended }) =>…
+     48|     expect(recommendations.length).toBeGreaterThanOrEqual(1);
+       |                                    ^
+     49|     expect(recommendations.length).toBeLessThanOrEqual(6);
+     50|     for (const place of catalog.places) {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > для каждой обложки и фотографии остановки есть файл и атрибуция
+AssertionError: expected 0 to be greater than 0
+ ❯ tests/catalog/release-data.test.ts:66:25
+     64|       ...route.stops.map(({ photoUrl }) => photoUrl),
+     65|     ]));
+     66|     expect(photos.size).toBeGreaterThan(0);
+       |                         ^
+     67|     for (const photo of photos) {
+     68|       expect(photo).toMatch(/^images\/[\w.-]+\.jpg$/);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed (3)
+   Start at  17:47:59
+   Duration  243ms (transform 49%, import 36%, tests 8%, worker 6%)
+Код выхода: 1. Длительность: 1.03 с.
