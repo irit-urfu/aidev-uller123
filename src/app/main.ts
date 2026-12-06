@@ -1,26 +1,24 @@
-import type { Topic } from '../catalog/catalog';
-import { mountCatalog, type WalkCard } from './catalog-view';
-import mockupCatalog from '../../lab/lab5/figma-data.json';
+import { createCatalogLoader } from '../catalog/catalog-loader';
+import { mountCatalog } from './catalog-view';
 import './styles.css';
 
-const photographs = import.meta.glob<string>('../../lab/lab5/assets/*.jpg', {
-  eager: true,
-  query: '?url',
-  import: 'default',
-});
-
-// Исходный демовход остаётся заглушкой загрузки до браузерного красного прогона T-009.
-const routes: WalkCard[] = mockupCatalog.tours.map((walk) => ({
-  id: walk.id,
-  title: walk.title,
-  topics: walk.topics as Topic[],
-  durationMinutes: walk.time,
-  recommended: walk.recommended,
-  description: walk.desc,
-  photo: photographs[`../../lab/lab5/${walk.coverPhoto}`],
-  distanceMeters: walk.distanceMeters,
-  stopCount: walk.stops.length,
-}));
-
 const root = document.querySelector<HTMLElement>('#catalog');
-if (root) mountCatalog(root, { routes });
+if (root) {
+  const base = new URL('./', document.baseURI);
+  const loadCatalog = createCatalogLoader(new URL('data/routes.v1.json', base).href);
+
+  mountCatalog(root, {
+    async load(force) {
+      const result = await loadCatalog({ force });
+      if (!result.ok) return null;
+
+      return {
+        routes: result.value.routes.map((route) => ({
+          ...route,
+          photo: new URL(route.coverUrl, base).href,
+          stopCount: route.stops.length,
+        })),
+      };
+    },
+  });
+}
