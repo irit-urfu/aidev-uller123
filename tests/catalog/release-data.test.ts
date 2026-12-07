@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import type { CatalogV1 } from '../../src/shared/contracts/catalog';
@@ -56,6 +57,16 @@ describe('ФТ-1 · выпускной набор REAL', () => {
       expect(sources.places[place.id]?.lon).toBeGreaterThan(60.4);
       expect(sources.places[place.id]?.lon).toBeLessThan(60.9);
     }
+  });
+
+  it('у каждой карточки своя обложка', () => {
+    const covers = catalog.routes.map(({ coverUrl }) => coverUrl);
+    expect(new Set(covers).size).toBe(covers.length);
+
+    const checksums = covers.map((photo) => createHash('sha256')
+      .update(readFileSync(new URL(`../../public/${photo}`, import.meta.url)))
+      .digest('hex'));
+    expect(new Set(checksums).size).toBe(covers.length);
   });
 
   it('для каждой обложки и фотографии остановки есть файл и атрибуция', () => {

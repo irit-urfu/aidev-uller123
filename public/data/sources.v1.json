@@ -218,6 +218,30 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+    },
+    "images/historical-square-cover.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Historical_square_(June_2025)_-_0_2.jpg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "square"
+    },
+    "images/press-facades-cover.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:House_of_Printing,_Yekaterinburg_(September_2022)_-_1.jpg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "business"
+    },
+    "images/vysotsky-panorama-cover.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Views_of_Yekaterinburg_from_Vysotsky_viewpoint_-_42.jpg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "vysotsky"
     }
   },
   "distances": {

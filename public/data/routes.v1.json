@@ -172,7 +172,7 @@
       "id": "museum",
       "title": "Город, который рассказывает",
       "description": "Два музея, уральский камень и архитектура исторического центра.",
-      "coverUrl": "images/architecture-verified.jpg",
+      "coverUrl": "images/historical-square-cover.jpg",
       "topics": [
         "museums",
         "architecture"
@@ -222,7 +222,7 @@
       "id": "garden",
       "title": "Потеряться в зелени",
       "description": "Усадьба, сад и тихие дорожки Литературного квартала.",
-      "coverUrl": "images/palace-commons.jpg",
+      "coverUrl": "images/garden-commons.jpg",
       "topics": [
         "calm",
         "unusual"
@@ -261,7 +261,7 @@
       "id": "details",
       "title": "За красивыми деталями",
       "description": "Рассмотреть разные эпохи на фасадах городских зданий.",
-      "coverUrl": "images/house-verified.jpg",
+      "coverUrl": "images/palace-commons.jpg",
       "topics": [
         "architecture",
         "unusual"
@@ -308,7 +308,7 @@
       "id": "taste",
       "title": "Гулять со вкусом",
       "description": "Начните у площади 1905 года, пройдите по Вайнера и сделайте паузу на кофе в «Гринвиче». Финиш — у Плотинки.",
-      "coverUrl": "images/1905-commons.jpg",
+      "coverUrl": "images/weiner-commons.jpg",
       "topics": [
         "food",
         "calm"
@@ -355,7 +355,7 @@
       "id": "new",
       "title": "Екатеринбург по-новому",
       "description": "Музей, набережная и вид на город с высоты.",
-      "coverUrl": "images/yeltsin-commons.jpg",
+      "coverUrl": "images/vysotsky-commons.jpg",
       "topics": [
         "museums",
         "unusual"
@@ -433,7 +433,7 @@
       "id": "art-day",
       "title": "День архитектуры",
       "description": "От музейных макетов к зданиям, которые можно увидеть рядом.",
-      "coverUrl": "images/architecture-verified.jpg",
+      "coverUrl": "images/opera-commons.jpg",
       "topics": [
         "museums",
         "architecture"
@@ -483,7 +483,7 @@
       "id": "small-wonders",
       "title": "Маленькие городские странности",
       "description": "Большая клавиатура, пешеходная улица и знакомые детали в новом масштабе.",
-      "coverUrl": "images/weiner-commons.jpg",
+      "coverUrl": "images/bridge-commons.jpg",
       "topics": [
         "unusual"
       ],
@@ -521,7 +521,7 @@
       "id": "green-centre",
       "title": "Зелёные островки центра",
       "description": "Открытые пространства у реки и пауза среди деревьев.",
-      "coverUrl": "images/square-verified.jpg",
+      "coverUrl": "images/dendro-commons.jpg",
       "topics": [
         "calm"
       ],
@@ -601,7 +601,7 @@
       "id": "coffee-river",
       "title": "Кофе и набережная",
       "description": "От «Гринвича» пройдите по пешеходной Вайнера к Плотинке и дальше вдоль Исети до памятника клавиатуре.",
-      "coverUrl": "images/weiner-commons.jpg",
+      "coverUrl": "images/greenwich-verified.jpg",
       "topics": [
         "food",
         "calm"
@@ -648,7 +648,7 @@
       "id": "old-houses",
       "title": "Истории старых домов",
       "description": "Театр, усадьба и зелёный квартал без спешки и билетов.",
-      "coverUrl": "images/opera-commons.jpg",
+      "coverUrl": "images/business-commons.jpg",
       "topics": [
         "architecture",
         "calm"
@@ -695,7 +695,7 @@
       "id": "river-south",
       "title": "По течению Исети",
       "description": "Более длинная прогулка вдоль исторического центра и реки.",
-      "coverUrl": "images/house-verified.jpg",
+      "coverUrl": "images/keyboard-commons.jpg",
       "topics": [
         "calm",
         "unusual"
@@ -841,7 +841,7 @@
       "id": "sunset",
       "title": "Вечер у воды",
       "description": "Широкое небо над прудом и красивый фасад в центре.",
-      "coverUrl": "images/yeltsin-commons.jpg",
+      "coverUrl": "images/pond-commons.jpg",
       "topics": [
         "calm",
         "architecture"
@@ -919,7 +919,7 @@
       "id": "facades-coffee",
       "title": "Фасады и кофе",
       "description": "Дом печати и оперный театр, затем Дом Севастьянова и кофейная пауза в «Гринвиче».",
-      "coverUrl": "images/business-commons.jpg",
+      "coverUrl": "images/press-facades-cover.jpg",
       "topics": [
         "food",
         "architecture"
@@ -966,7 +966,7 @@
       "id": "height-history",
       "title": "С высоты — к истории",
       "description": "Посмотреть на город сверху, затем изучить архитектуру и камень.",
-      "coverUrl": "images/vysotsky-commons.jpg",
+      "coverUrl": "images/vysotsky-panorama-cover.jpg",
       "topics": [
         "museums",
         "unusual"
