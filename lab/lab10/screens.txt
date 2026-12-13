@@ -1,0 +1,6 @@
+PASS chrome priceFixtures
+Widths 360–1920, CSS zoom 200%, min touch px 44 min text contrast 5.83
+PASS chrome accessibility
+PASS msedge priceFixtures
+Widths 360–1920, CSS zoom 200%, min touch px 44 min text contrast 5.83
+PASS msedge accessibility
