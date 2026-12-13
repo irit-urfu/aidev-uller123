@@ -46,7 +46,7 @@ type ViewState =
   | { readonly kind: 'loading' }
   | { readonly kind: 'error' };
 
-export function mountCatalog(root: HTMLElement, source: CatalogSource): void {
+export function mountCatalog(root: HTMLElement, source: CatalogSource, decorate?: (item: HTMLLIElement, walk: WalkCard) => void): void {
   root.innerHTML = `
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
@@ -163,14 +163,18 @@ export function mountCatalog(root: HTMLElement, source: CatalogSource): void {
       status.textContent = 'Показаны все маршруты, фильтр по интересам выключен';
     }
 
-    grid.replaceChildren(...matches.map(createCard));
+    grid.replaceChildren(...matches.map(walk => {
+      const item = createCard(walk);
+      decorate?.(item, walk);
+      return item;
+    }));
   }
 
   if ('load' in source) void refresh(false);
   else render();
 }
 
-function createCard(walk: WalkCard): HTMLLIElement {
+export function createCard(walk: WalkCard): HTMLLIElement {
   const item = document.createElement('li');
   item.className = 'route-card';
   item.dataset.routeId = walk.id;

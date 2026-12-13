@@ -1,0 +1,61 @@
+FAIL chrome route locator.isVisible: Error: strict mode violation: getByText('≈ 210 мин', { exact: true }) resolved to 2 elements:
+    1) <span>≈ 210 мин</span> aka locator('#catalog').getByText('≈ 210 мин')
+    2) <span>≈ 210 мин</span> aka locator('#walk-screen').getByText('≈ 210 мин')
+
+Call log:
+    - checking visibility of getByText('≈ 210 мин', { exact: true })
+
+FAIL chrome costs locator.click: Error: strict mode violation: getByRole('link', { name: 'Первое знакомство', exact: true }) resolved to 11 elements:
+    1) <a href="#route/TEST-20">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).first()
+    2) <a href="#route/TEST-21">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(1)
+    3) <a href="#route/TEST-22">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(2)
+    4) <a href="#route/TEST-23">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(3)
+    5) <a href="#route/TEST-24">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(4)
+    6) <a href="#route/TEST-25">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(5)
+    7) <a href="#route/TEST-26">Первое знакомство</a> aka locator('li:nth-child(8) > h3 > a')
+    8) <a href="#route/TEST-27">Первое знакомство</a> aka locator('li:nth-child(9) > h3 > a')
+    9) <a href="#route/TEST-28">Первое знакомство</a> aka locator('li:nth-child(10) > h3 > a')
+    10) <a href="#route/TEST-29">Первое знакомство</a> aka locator('li:nth-child(11) > h3 > a')
+    ...
+
+Call log:
+  - waiting for getByRole('link', { name: 'Первое знакомство', exact: true })
+
+PASS chrome 158.0.8127.108 retry
+FAIL chrome favorites Expected values to be strictly equal:
+
+0 !== 6
+
+FAIL chrome temporary Expected values to be strictly equal:
+
+0 !== 6
+
+FAIL msedge route locator.isVisible: Error: strict mode violation: getByText('≈ 210 мин', { exact: true }) resolved to 2 elements:
+    1) <span>≈ 210 мин</span> aka locator('#catalog').getByText('≈ 210 мин')
+    2) <span>≈ 210 мин</span> aka locator('#walk-screen').getByText('≈ 210 мин')
+
+Call log:
+    - checking visibility of getByText('≈ 210 мин', { exact: true })
+
+FAIL msedge costs locator.click: Error: strict mode violation: getByRole('link', { name: 'Первое знакомство', exact: true }) resolved to 11 elements:
+    1) <a href="#route/TEST-20">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).first()
+    2) <a href="#route/TEST-21">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(1)
+    3) <a href="#route/TEST-22">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(2)
+    4) <a href="#route/TEST-23">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(3)
+    5) <a href="#route/TEST-24">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(4)
+    6) <a href="#route/TEST-25">Первое знакомство</a> aka getByRole('link', { name: 'Первое знакомство' }).nth(5)
+    7) <a href="#route/TEST-26">Первое знакомство</a> aka locator('li:nth-child(8) > h3 > a')
+    8) <a href="#route/TEST-27">Первое знакомство</a> aka locator('li:nth-child(9) > h3 > a')
+    9) <a href="#route/TEST-28">Первое знакомство</a> aka locator('li:nth-child(10) > h3 > a')
+    10) <a href="#route/TEST-29">Первое знакомство</a> aka locator('li:nth-child(11) > h3 > a')
+    ...
+
+Call log:
+  - waiting for getByRole('link', { name: 'Первое знакомство', exact: true })
+
+PASS msedge 158.0.4370.61 retry
+PASS msedge 158.0.4370.61 favorites
+FAIL msedge temporary Expected values to be strictly equal:
+
+0 !== 6
+

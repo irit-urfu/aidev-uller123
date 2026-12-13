@@ -10,9 +10,14 @@
     <header class="site-header">
       <div class="page-width header-inner">
         <span class="brand"><span class="brand-mark" aria-hidden="true"></span>Екатеринбург пешком</span>
+        <nav aria-label="Разделы"><a href="#catalog">Каталог</a><a href="#favorites">Избранное</a></nav>
       </div>
     </header>
-    <main id="catalog" class="page-width"></main>
+    <main class="page-width">
+      <p id="storage-warning" role="status" hidden></p>
+      <div id="catalog"></div>
+      <div id="walk-screen" hidden></div>
+    </main>
     <footer class="page-width site-footer">
       <a href="./data/sources.v1.json" target="_blank" rel="noopener noreferrer">Источники и авторы фото</a>
     </footer>

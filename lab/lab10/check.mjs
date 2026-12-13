@@ -29,7 +29,7 @@ async function route(page) {
   const id = await card(page).first().getAttribute('data-route-id');
   const chosen = release.routes.find(r => r.id === id);
   await openCard(page);
-  assert(await page.getByText('≈ ' + chosen.durationMinutes + ' мин', { exact: true }).isVisible());
+  assert(await page.locator('article').getByText('≈ ' + chosen.durationMinutes + ' мин', { exact: true }).isVisible());
   const stops = page.locator('ol > li:visible');
   assert.equal(await stops.count(), chosen.stops.length);
   for (const [i, stop] of chosen.stops.entries()) {
@@ -62,7 +62,7 @@ async function costs(page) {
   }
   const long = doc.routes[6];
   long.stops = Array.from({ length: 10 }, (_, i) => structuredClone(long.stops[i % long.stops.length]));
-  while (doc.routes.length < 30) doc.routes.push({ ...long, recommended: false, id: 'TEST-' + doc.routes.length });
+  while (doc.routes.length < 30) doc.routes.push({ ...long, recommended: false, id: 'TEST-' + doc.routes.length, title: 'Тестовая прогулка ' + doc.routes.length });
   await page.route('**/data/routes.v1.json', req => req.fulfill({ json: doc }));
   await page.goto(url);
   await full(page);
@@ -134,6 +134,7 @@ async function favorites(page, blocked) {
   }
   await page.getByText('Здесь пока нет сохранённых прогулок', { exact: true }).waitFor();
   await page.getByRole('link', { name: 'Выбрать маршрут' }).click();
+  await card(page).first().waitFor();
   assert.equal(await card(page).count(), 6);
 }
 
