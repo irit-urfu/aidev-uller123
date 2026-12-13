@@ -1,4 +1,5 @@
-import type { CatalogV1, Route } from '../shared/contracts/catalog';
+import type { Place, Route } from '../shared/contracts/catalog';
+import { formatDistance, formatStops } from '../app/walk-labels';
 import type { CostSummary } from '../cost/summarize-costs';
 import { summarizeCosts } from '../cost/summarize-costs';
 
@@ -31,7 +32,7 @@ function totalLabel(total: CostSummary) {
   }
 }
 
-export function routeView(route: Route, catalog: CatalogV1, favorite: HTMLButtonElement): HTMLElement | null {
+export function routeView(route: Route, places: readonly Place[], favorite: HTMLButtonElement): HTMLElement | null {
   const sum = summarizeCosts(route.stops.map(stop => stop.price));
   if (!sum.ok) return null;
   const article = element('article');
@@ -41,20 +42,20 @@ export function routeView(route: Route, catalog: CatalogV1, favorite: HTMLButton
   const metrics = element('p');
   metrics.className = 'route-metrics';
   metrics.append(element('span', '≈ ' + route.durationMinutes + ' мин'),
-    element('span', (route.distanceMeters / 1000).toLocaleString('ru-RU', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + ' км'));
+    element('span', formatDistance(route.distanceMeters)), element('span', formatStops(route.stops.length)));
   const overview = element('div');
   overview.className = 'walk-overview';
   const info = element('div');
   const cost = element('section');
   cost.setAttribute('aria-label', 'Расходы на одного человека');
   cost.append(element('h2', 'Расходы на одного человека'), element('p', totalLabel(sum.value)));
+  cost.append(element('p', 'Оценка для типичного посещения остановок этой прогулки.'));
   if (sum.value.kind === 'partial') cost.append(element('p', 'Общая сумма может быть неполной: часть цен неизвестна'));
   info.append(metrics, element('p', route.description), cost, favorite);
   overview.append(image(route.coverUrl, route.title), info);
   const list = element('ol');
-  const places = new Map(catalog.places.map(place => [place.id, place]));
-  for (const stop of route.stops) {
-    const place = places.get(stop.placeId);
+  for (const [index, stop] of route.stops.entries()) {
+    const place = places[index];
     if (!place) return null;
     const li = element('li');
     const photo = image(stop.photoUrl, place.name);

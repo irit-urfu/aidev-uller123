@@ -7,6 +7,7 @@ import {
   type SortDirection,
   type Topic,
 } from '../catalog/catalog';
+import { formatDistance, formatStops } from './walk-labels';
 
 export interface WalkCard extends CatalogRoute {
   readonly description?: string;
@@ -28,16 +29,6 @@ const headings = {
   recommended: 'Рекомендации',
   filtered: 'Маршруты по интересам',
 };
-const distance = new Intl.NumberFormat('ru-RU', {
-  minimumFractionDigits: 1,
-  maximumFractionDigits: 1,
-});
-const countForm = new Intl.PluralRules('ru-RU');
-const stopLabels: Partial<Record<Intl.LDMLPluralRule, string>> = {
-  one: 'остановка',
-  few: 'остановки',
-  many: 'остановок',
-};
 
 type CatalogCards = { readonly routes: readonly WalkCard[] };
 type CatalogSource = CatalogCards | { readonly load: (force: boolean) => Promise<CatalogCards | null> };
@@ -46,7 +37,7 @@ type ViewState =
   | { readonly kind: 'loading' }
   | { readonly kind: 'error' };
 
-export function mountCatalog(root: HTMLElement, source: CatalogSource, decorate?: (item: HTMLLIElement, walk: WalkCard) => void): void {
+export function mountCatalog(root: HTMLElement, source: CatalogSource, decorate?: (item: HTMLLIElement, walk: WalkCard) => void) {
   root.innerHTML = `
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
@@ -172,6 +163,7 @@ export function mountCatalog(root: HTMLElement, source: CatalogSource, decorate?
 
   if ('load' in source) void refresh(false);
   else render();
+  return () => context;
 }
 
 export function createCard(walk: WalkCard): HTMLLIElement {
@@ -210,11 +202,10 @@ export function createCard(walk: WalkCard): HTMLLIElement {
   metrics.className = 'route-metrics';
   metrics.append(metric(`≈ ${walk.durationMinutes} мин`));
   if (walk.distanceMeters !== undefined) {
-    metrics.append(metric(`${distance.format(walk.distanceMeters / 1000)} км`));
+    metrics.append(metric(formatDistance(walk.distanceMeters)));
   }
   if (walk.stopCount !== undefined) {
-    const unit = stopLabels[countForm.select(walk.stopCount)] ?? 'остановок';
-    metrics.append(metric(`${walk.stopCount} ${unit}`));
+    metrics.append(metric(formatStops(walk.stopCount)));
   }
   item.append(metrics);
   return item;

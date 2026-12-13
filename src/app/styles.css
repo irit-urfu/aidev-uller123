@@ -257,6 +257,8 @@ nav a, #walk-screen > a, .place-links a, .save-walk {
 nav a[aria-current="page"] { font-weight: 750; background: var(--sage); border-radius: .5rem; }
 .save-walk { align-self: flex-start; font: inherit; color: var(--pine); background: var(--card); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
 .save-walk[aria-pressed="true"] { background: var(--sage); }
+.save-walk::before { content: '♡' / ''; margin-inline-end: .38em; }
+.save-walk[aria-pressed="true"]::before { content: '♥' / ''; color: var(--brick); }
 #storage-warning:not([hidden]) { margin-bottom: 1rem; padding: .85rem; background: #fae5e5; color: #78172a; }
 #walk-screen { overflow-wrap: anywhere; }
 #walk-screen h1 { font-size: clamp(2rem,4vw,3rem); color: var(--pine); margin-block: .6rem 1rem; }

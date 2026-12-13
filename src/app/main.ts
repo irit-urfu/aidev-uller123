@@ -1,6 +1,8 @@
 import { createCatalogLoader } from '../catalog/catalog-loader';
 import { createFavorites } from '../favorites/favorites';
 import { routeView } from '../route/route-view';
+import { openRoute, type Origin } from '../route/open-route';
+import { initialCatalogContext } from '../catalog/catalog';
 import type { Route } from '../shared/contracts/catalog';
 import { createCard, mountCatalog, type WalkCard } from './catalog-view';
 import './styles.css';
@@ -10,7 +12,7 @@ const screen = document.querySelector<HTMLElement>('#walk-screen')!;
 const warning = document.querySelector<HTMLElement>('#storage-warning')!;
 const load = createCatalogLoader(new URL('data/routes.v1.json', document.baseURI).href);
 const favorites = createFavorites(() => window.localStorage);
-type Origin = 'catalog' | 'favorites';
+let catalogContext = initialCatalogContext;
 let mounted = false;
 let generation = 0;
 
@@ -27,10 +29,14 @@ function favoriteLabel(button: HTMLButtonElement, saved: boolean) {
   button.textContent = saved ? 'Убрать из избранного' : 'Добавить в избранное';
   button.setAttribute('aria-pressed', String(saved));
 }
-function syncFavorites() {
+function favoriteState() {
   const state = favorites.readFavorites();
   warning.hidden = state.mode === 'persistent';
   warning.textContent = warning.hidden ? '' : 'Избранное работает временно и не сохранится после перезагрузки или закрытия вкладки';
+  return state;
+}
+function syncFavorites() {
+  const state = favoriteState();
   for (const button of document.querySelectorAll<HTMLButtonElement>('button[data-favorite]')) {
     favoriteLabel(button, state.routeIds.includes(button.dataset.favorite!));
   }
@@ -40,7 +46,7 @@ function favoriteButton(id: string) {
   button.type = 'button';
   button.className = 'save-walk';
   button.dataset.favorite = id;
-  favoriteLabel(button, favorites.readFavorites().routeIds.includes(id));
+  favoriteLabel(button, favoriteState().routeIds.includes(id));
   button.addEventListener('click', () => {
     if (favorites.readFavorites().routeIds.includes(id)) favorites.removeFavorite(id);
     else favorites.addFavorite(id);
@@ -90,7 +96,7 @@ async function navigate(force = false, focusFirst = false) {
     screen.replaceChildren();
     if (!mounted) {
       mounted = true;
-      mountCatalog(catalog, { async load(force) {
+      catalogContext = mountCatalog(catalog, { async load(force) {
         const result = await load({ force });
         return result.ok ? { routes: result.value.routes.map(asCard) } : null;
       } }, (item, walk) => decorate(item, walk, 'catalog'));
@@ -103,18 +109,26 @@ async function navigate(force = false, focusFirst = false) {
   busy.setAttribute('role', 'status');
   busy.textContent = 'Загрузка…';
   screen.replaceChildren(busy);
-  const loaded = await load({ force });
-  if (generation !== sequence) return;
-  if (!loaded.ok) { showFailure(isRoute, origin); return; }
-  const data = loaded.value;
   if (isRoute) {
+    screen.prepend(back(origin));
+    for (let i = 0; i < 3; i++) {
+      const skeleton = document.createElement('div');
+      skeleton.className = 'route-skeleton';
+      skeleton.setAttribute('aria-hidden', 'true');
+      screen.append(skeleton);
+    }
     let id: string | undefined;
     try { id = decodeURIComponent(rawId ?? ''); } catch { /* Invalid fragment shows the same recovery screen. */ }
-    const route = data.routes.find(walk => walk.id === id);
-    const article = route && routeView(route, data, favoriteButton(route.id));
+    const opened = await openRoute(id ?? '', origin, catalogContext(), () => load({ force }));
+    if (generation !== sequence) return;
+    const article = opened.ok && routeView(opened.route, opened.places, favoriteButton(opened.id));
     if (!article) { showFailure(true, origin); return; }
     screen.replaceChildren(back(origin), article);
   } else {
+    const loaded = await load({ force });
+    if (generation !== sequence) return;
+    if (!loaded.ok) { showFailure(false, 'catalog'); return; }
+    const data = loaded.value;
     const title = heading('Избранное');
     const byId = new Map(data.routes.map(walk => [walk.id, walk]));
     const ids = favorites.readFavorites(new Set(byId.keys())).routeIds;
