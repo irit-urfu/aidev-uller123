@@ -12,4 +12,3 @@ export async function openRoute(id: string, from: Origin, context: CatalogContex
   // The catalog loader validates every stop's reference before publishing the document.
   return { ...request, ok: true, route, places: route.stops.map(stop => places.get(stop.placeId)!) } as const;
 }
-

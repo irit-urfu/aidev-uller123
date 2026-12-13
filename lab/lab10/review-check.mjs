@@ -96,4 +96,3 @@ try {
     if (!process.argv.includes('--short')) {await persistence(channel);console.log('PASS',channel,'5 persistent browser cycles');}
   }
 } finally {await server.close();}
-

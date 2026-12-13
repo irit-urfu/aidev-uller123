@@ -58,4 +58,3 @@ PASS msedge 158.0.4370.61 favorites
 FAIL msedge temporary Expected values to be strictly equal:
 
 0 !== 6
-

@@ -17,4 +17,3 @@ Call log:
 FAIL chrome temporary locator.click: Timeout 3500ms exceeded.
 Call log:
   - waiting for locator('.route-card:visible').first().getByRole('button', { name: /избранное/i })
-

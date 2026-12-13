@@ -39,4 +39,3 @@ export function createFavorites(disk: () => Disk) {
   }
   return { readFavorites, addFavorite: (id: string) => change(id, true), removeFavorite: (id: string) => change(id, false) };
 }
-

@@ -81,4 +81,3 @@ export function routeView(route: Route, places: readonly Place[], favorite: HTML
   article.append(heading, overview, element('h2', 'Остановки'), list);
   return article;
 }
-

@@ -8,4 +8,3 @@ export function formatDistance(meters: number) {
 export function formatStops(count: number) {
   return count + ' ' + (units[form.select(count)] ?? 'остановок');
 }
-

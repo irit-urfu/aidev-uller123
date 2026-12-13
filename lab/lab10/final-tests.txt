@@ -10,4 +10,3 @@
       Tests  81 passed (81)
    Start at  15:04:44
    Duration  882ms (transform 77%, import 16%, tests 4%, worker 2%)
-

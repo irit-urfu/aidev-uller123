@@ -157,4 +157,3 @@ window.addEventListener('storage', () => {
   if (location.hash === '#favorites') void navigate();
 });
 void navigate();
-

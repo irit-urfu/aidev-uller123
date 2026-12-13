@@ -25,4 +25,3 @@ Error: Cannot find module '../../src/route/open-route' imported from C:/Users/Us
       Tests  79 passed (79)
    Start at  15:03:39
    Duration  422ms (import 33%, transform 33%, tests 22%, worker 12%, environment 1%)
-
