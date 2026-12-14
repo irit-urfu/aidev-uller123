@@ -126,6 +126,34 @@
       "address": "Екатеринбург, улица 8 Марта, 46",
       "mapUrl": "https://yandex.com/maps/org/grinvich/1196007194/?lang=ru",
       "websiteUrl": "https://grinvich.com/kafe/"
+    },
+    {
+      "id": "city-history",
+      "name": "Музей истории Екатеринбурга",
+      "address": "Екатеринбург, улица Карла Либкнехта, 26",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6115083%2C56.8406278&z=18&pt=60.6115083%2C56.8406278%2Cpm2gnm",
+      "websiteUrl": "https://m-i-e.ru/postoyannaya"
+    },
+    {
+      "id": "fine-arts",
+      "name": "Екатеринбургский музей изобразительных искусств",
+      "address": "Екатеринбург, улица Воеводина, 5",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6033800%2C56.8352130&z=18&pt=60.6033800%2C56.8352130%2Cpm2gnm",
+      "websiteUrl": "https://i-z-o.art/muzei-na-plotinke/"
+    },
+    {
+      "id": "geology",
+      "name": "Уральский геологический музей",
+      "address": "Екатеринбург, улица Куйбышева, 39",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.5954500%2C56.8265056&z=18&pt=60.5954500%2C56.8265056%2Cpm2gnm",
+      "websiteUrl": "https://www.ursmu.ru/geologiceskii-muzei-uggu"
+    },
+    {
+      "id": "hermitage-ural",
+      "name": "Центр «Эрмитаж-Урал»",
+      "address": "Екатеринбург, улица Вайнера, 11",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.5963694%2C56.8329806&z=18&pt=60.5963694%2C56.8329806%2Cpm2gnm",
+      "websiteUrl": "https://i-z-o.art/centr-ermitazh-ural/"
     }
   ],
   "routes": [
@@ -183,7 +211,7 @@
       "stops": [
         {
           "placeId": "architecture",
-          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "description": "Посмотрите архитектурные макеты и выставки Музея архитектуры и дизайна. В расчёте общий взрослый билет на выставки.",
           "photoUrl": "images/architecture-verified.jpg",
           "price": {
             "kind": "known",
@@ -444,7 +472,7 @@
       "stops": [
         {
           "placeId": "architecture",
-          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "description": "Посмотрите архитектурные макеты и выставки Музея архитектуры и дизайна. В расчёте общий взрослый билет на выставки.",
           "photoUrl": "images/architecture-verified.jpg",
           "price": {
             "kind": "known",
@@ -558,15 +586,15 @@
     {
       "id": "stone-city",
       "title": "Каменный характер Урала",
-      "description": "От уральских самоцветов к архитектурным деталям города.",
+      "description": "От украшений и самоцветов к коллекции минералов Урала с остановкой у Дома Севастьянова.",
       "coverUrl": "images/stone-commons.jpg",
       "topics": [
         "museums",
         "architecture"
       ],
       "recommended": false,
-      "durationMinutes": 140,
-      "distanceMeters": 651,
+      "durationMinutes": 170,
+      "distanceMeters": 2365,
       "stops": [
         {
           "placeId": "stone",
@@ -585,14 +613,14 @@
           }
         },
         {
-          "placeId": "architecture",
-          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
-          "photoUrl": "images/architecture-verified.jpg",
+          "placeId": "geology",
+          "description": "Посмотрите коллекцию минералов и изделий из уральского камня. В расчёте обычный взрослый билет.",
+          "photoUrl": "images/geology-museum.jpg",
           "price": {
             "kind": "known",
             "rub": 400,
-            "checkedOn": "2026-12-06",
-            "sourceUrl": "https://museumarch.ru/ekspos"
+            "checkedOn": "2026-12-14",
+            "sourceUrl": "https://www.ursmu.ru/geologiceskii-muzei-uggu"
           }
         }
       ]
@@ -741,14 +769,14 @@
     {
       "id": "two-museums",
       "title": "Музеи и городской ритм",
-      "description": "Один день между современной культурой и архитектурными макетами.",
-      "coverUrl": "images/yeltsin-commons.jpg",
+      "description": "От Ельцин Центра по набережной к старым картам и городским историям в Доме Качки.",
+      "coverUrl": "images/city-history.jpg",
       "topics": [
         "museums"
       ],
       "recommended": false,
       "durationMinutes": 210,
-      "distanceMeters": 2220,
+      "distanceMeters": 2219,
       "stops": [
         {
           "placeId": "yeltsin",
@@ -775,14 +803,11 @@
           }
         },
         {
-          "placeId": "architecture",
-          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
-          "photoUrl": "images/architecture-verified.jpg",
+          "placeId": "city-history",
+          "description": "Зайдите в Дом Качки и проследите историю Екатеринбурга по картам, чертежам и городским предметам.",
+          "photoUrl": "images/city-history.jpg",
           "price": {
-            "kind": "known",
-            "rub": 400,
-            "checkedOn": "2026-12-06",
-            "sourceUrl": "https://museumarch.ru/ekspos"
+            "kind": "unknown"
           }
         }
       ]
@@ -790,33 +815,33 @@
     {
       "id": "lunch-culture",
       "title": "Культура с кофейной паузой",
-      "description": "После Музея архитектуры и Исторического сквера запланируйте паузу в «Гринвиче». Завершите прогулку на площади 1905 года.",
-      "coverUrl": "images/architecture-verified.jpg",
+      "description": "Исторический сквер и Каслинский павильон, затем кофе в «Гринвиче» и прогулка до площади 1905 года.",
+      "coverUrl": "images/art-museum.jpg",
       "topics": [
         "food",
         "museums"
       ],
       "recommended": false,
       "durationMinutes": 155,
-      "distanceMeters": 2860,
+      "distanceMeters": 2795,
       "stops": [
-        {
-          "placeId": "architecture",
-          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
-          "photoUrl": "images/architecture-verified.jpg",
-          "price": {
-            "kind": "known",
-            "rub": 400,
-            "checkedOn": "2026-12-06",
-            "sourceUrl": "https://museumarch.ru/ekspos"
-          }
-        },
         {
           "placeId": "square",
           "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
           "photoUrl": "images/square-verified.jpg",
           "price": {
             "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "fine-arts",
+          "description": "Посмотрите Каслинский чугунный павильон и экспозицию уральского литья. В расчёте полный билет.",
+          "photoUrl": "images/art-museum.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 500,
+            "checkedOn": "2026-12-14",
+            "sourceUrl": "https://i-z-o.art/muzei-na-plotinke/"
           }
         },
         {
@@ -965,15 +990,15 @@
     {
       "id": "height-history",
       "title": "С высоты — к истории",
-      "description": "Посмотреть на город сверху, затем изучить архитектуру и камень.",
-      "coverUrl": "images/vysotsky-panorama-cover.jpg",
+      "description": "Город с высоты, искусство уральских ювелиров и история эвакуации Эрмитажа.",
+      "coverUrl": "images/hermitage-ural.jpg",
       "topics": [
         "museums",
         "unusual"
       ],
       "recommended": false,
-      "durationMinutes": 200,
-      "distanceMeters": 1403,
+      "durationMinutes": 215,
+      "distanceMeters": 2321,
       "stops": [
         {
           "placeId": "vysotsky",
@@ -984,22 +1009,22 @@
           }
         },
         {
-          "placeId": "architecture",
-          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
-          "photoUrl": "images/architecture-verified.jpg",
-          "price": {
-            "kind": "known",
-            "rub": 400,
-            "checkedOn": "2026-12-06",
-            "sourceUrl": "https://museumarch.ru/ekspos"
-          }
-        },
-        {
           "placeId": "stone",
           "description": "Остановка для знакомства с уральским камнем и работой мастеров. Перед посещением уточните билет и доступную экспозицию: подтверждённой цены в каталоге пока нет.",
           "photoUrl": "images/stone-commons.jpg",
           "price": {
             "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "hermitage-ural",
+          "description": "В Доме купца Бардыгина посетите залы западноевропейского искусства и узнайте, как здесь хранили коллекции Эрмитажа в годы войны. В расчёте полный билет.",
+          "photoUrl": "images/hermitage-ural.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 500,
+            "checkedOn": "2026-12-14",
+            "sourceUrl": "https://i-z-o.art/centr-ermitazh-ural/"
           }
         }
       ]

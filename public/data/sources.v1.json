@@ -90,6 +90,26 @@
       "lat": 56.829029,
       "lon": 60.599397,
       "mapReference": "https://yandex.com/maps/54/yekaterinburg/house/ulitsa_8_marta_46/YkkYcw5pSkwAQFtsfXRzeHxhbQ%3D%3D/inside/"
+    },
+    "city-history": {
+      "locationSource": "https://m-i-e.ru/contacts2",
+      "lat": 56.8406278,
+      "lon": 60.6115083
+    },
+    "fine-arts": {
+      "locationSource": "https://i-z-o.art/muzei-na-plotinke/",
+      "lat": 56.835213,
+      "lon": 60.60338
+    },
+    "geology": {
+      "locationSource": "https://www.ursmu.ru/geologiceskii-muzei-uggu",
+      "lat": 56.8265056,
+      "lon": 60.59545
+    },
+    "hermitage-ural": {
+      "locationSource": "https://i-z-o.art/centr-ermitazh-ural/",
+      "lat": 56.8329806,
+      "lon": 60.5963694
     }
   },
   "photos": {
@@ -98,126 +118,144 @@
       "author": "Митрохина Марина",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "1905"
     },
     "images/architecture-verified.jpg": {
-      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Architecture_and_Design,_Yekaterinburg_30.jpg",
-      "author": "MBH",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+      "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Architecture_and_Design-4.JPG",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "architecture"
     },
     "images/bridge-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Tsarsky_Bridge,_Yekaterinburg-2021_-_1.jpeg",
       "author": "Vyacheslav Bukharov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "bridge"
     },
     "images/business-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:House_of_Printing_(Yekaterinburg).jpg",
       "author": "Andrij Bulba",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "business"
     },
     "images/dendro-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D1%81%D0%BE%D0%B2%D0%BD%D1%8F_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE,_%D0%B4%D0%B5%D0%BD%D0%B4%D1%80%D0%BE%D0%BF%D0%B0%D1%80%D0%BA_3.JPG",
       "author": "Митрохина Марина",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "dendro"
     },
     "images/garden-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Kharitonov_Garden,_Yekaterinburg,_2024_28.jpg",
       "author": "MBH",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "garden"
     },
     "images/greenwich-verified.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Greenwich_Mall_in_Yekaterinburg_(June_2023)_-_7.jpg",
       "author": "Vyacheslav Bukharov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "greenwich"
     },
     "images/house-verified.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Sevastyanov%27s_Mansion_(May_2016).jpg",
       "author": "Vaiz Ha",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "house"
     },
     "images/keyboard-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Keyboard_monument.jpg",
       "author": "Тара-Амингу at Russian Wikipedia",
       "license": "Public domain",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Keyboard_monument.jpg#Licensing",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "keyboard"
     },
     "images/literary-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9B%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D1%81%D0%BE_%D1%81%D1%82%D1%83%D0%BF%D0%B5%D0%BD%D0%B5%D0%B9_%D0%A5%D1%80%D0%B0%D0%BC%D0%B0-%D0%BD%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D0%B8._%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3.jpg",
       "author": "Moneycantbuy",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "literary"
     },
     "images/opera-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Thetre_of_opera_and_ballet_Yekaterinburg.jpg",
       "author": "Der.metzger2009",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "opera"
     },
     "images/palace-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Yekaterinburg_Rastorguyev-Kharitonov_Palace_2024-06_1719778976.jpg",
       "author": "Artyom Svetlov",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "palace"
     },
     "images/pond-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3_-_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9_%D0%BF%D1%80%D1%83%D0%B4_-_panoramio.jpg",
       "author": "Сергей Наруков",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "pond"
     },
     "images/square-verified.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Plotinka_(Yekaterinburg)_-_1.jpg",
       "author": "Vyacheslav Bukharov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей."
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "square"
     },
     "images/stone-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B7%D1%83%D0%BC%D1%80%D1%83%D0%B4_%D0%B2_%D0%BF%D0%BE%D1%80%D0%BE%D0%B4%D0%B5._%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%BA%D0%B0%D0%BC%D0%BD%D0%B5%D1%80%D0%B5%D0%B7%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8_%D1%8E%D0%B2%D0%B5%D0%BB%D0%B8%D1%80%D0%BD%D0%BE%D0%B3%D0%BE_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B0._%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3._%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C_2014_-_panoramio.jpg",
       "author": "Vadim Indeikin",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "stone"
     },
     "images/vysotsky-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Vysotsky_skyscraper_(August_2022)_01.jpg",
       "author": "Vyacheslav Bukharov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "vysotsky"
     },
     "images/weiner-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Vainera_street_(Yekaterinburg)_03.jpg",
       "author": "Андрей Романенко",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "weiner"
     },
     "images/yeltsin-commons.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Yeltsin-center-day.JPG",
       "author": "Knutulhu",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5."
+      "change": "Миниатюра Wikimedia Commons из материалов ДЗ 5.",
+      "placeId": "yeltsin"
     },
     "images/historical-square-cover.jpg": {
       "source": "https://commons.wikimedia.org/wiki/File:Historical_square_(June_2025)_-_0_2.jpg",
@@ -242,6 +280,38 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
       "placeId": "vysotsky"
+    },
+    "images/geology-museum.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Collections_of_the_Ural_Geological_Museum_-_10.jpeg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "geology"
+    },
+    "images/art-museum.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:Kasli_Cast_Iron_Pavilion_-_1.jpeg",
+      "author": "Vyacheslav Bukharov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "fine-arts"
+    },
+    "images/city-history.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D0%B7%D0%B5%D0%B9_%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D0%B8_%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D0%B0.JPG",
+      "author": "А.Кудрявцева",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "city-history"
+    },
+    "images/hermitage-ural.jpg": {
+      "source": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BA%D1%83%D0%BB%D1%8C%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D0%BF%D1%80%D0%BE%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0_%C2%AB%D0%AD%D1%80%D0%BC%D0%B8%D1%82%D0%B0%D0%B6-%D0%A3%D1%80%D0%B0%D0%BB%C2%BB.jpg",
+      "author": "Ingenua-ragazza",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "change": "Миниатюра Wikimedia Commons, ширина 960 пикселей.",
+      "placeId": "hermitage-ural"
     }
   },
   "distances": {
@@ -371,19 +441,26 @@
       "checkedOn": "2026-12-06"
     },
     "stone-city": {
-      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к двум привязанным точкам",
-      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6069484,56.8390869;60.6060960,56.8391980;60.6056522,56.8359067?overview=false&steps=false",
+      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к привязанным точкам",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6069484,56.8390869;60.6060960,56.8391980;60.5954500,56.8265056?overview=false&steps=false",
       "legsMeters": [
         24.9,
-        576.2
+        2240.8
       ],
-      "totalMeters": 651,
-      "checkedOn": "2026-12-06",
+      "totalMeters": 2365,
+      "checkedOn": "2026-12-14",
       "endpointAccessMeters": [
         49.5,
-        0.0
+        50.1
       ],
       "endpointSnap": {
+        "stone": {
+          "coordinates": [
+            60.606981,
+            56.839002
+          ],
+          "snapMeters": 9.677401387
+        },
         "house": {
           "coordinates": [
             60.606636,
@@ -391,12 +468,12 @@
           ],
           "snapMeters": 39.78807285
         },
-        "stone": {
+        "geology": {
           "coordinates": [
-            60.606981,
-            56.839002
+            60.595482,
+            56.826415
           ],
-          "snapMeters": 9.677401387
+          "snapMeters": 10.32010271
         }
       }
     },
@@ -434,26 +511,97 @@
       "checkedOn": "2026-12-06"
     },
     "two-museums": {
-      "method": "Пешеходный профиль OSRM по OpenStreetMap",
-      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5911672,56.8448759;60.5967991,56.8445780;60.6060960,56.8391980;60.6056522,56.8359067?overview=false&steps=false",
+      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к привязанным точкам",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.5911672,56.8448759;60.5947240,56.8442150;60.6060960,56.8391980;60.6115083,56.8406278?overview=false&steps=false",
       "legsMeters": [
         339.9,
         1303.6,
-        576.2
+        443.1
       ],
-      "totalMeters": 2220,
-      "checkedOn": "2026-12-06"
+      "totalMeters": 2219,
+      "checkedOn": "2026-12-14",
+      "endpointAccessMeters": [
+        35.2,
+        39.8,
+        57.0
+      ],
+      "endpointSnap": {
+        "yeltsin": {
+          "coordinates": [
+            60.591408,
+            56.845163
+          ],
+          "snapMeters": 35.18418341
+        },
+        "pond": {
+          "coordinates": [
+            60.594724,
+            56.844215
+          ],
+          "snapMeters": 0
+        },
+        "house": {
+          "coordinates": [
+            60.606636,
+            56.838998
+          ],
+          "snapMeters": 39.78807285
+        },
+        "city-history": {
+          "coordinates": [
+            60.61123,
+            56.840605
+          ],
+          "snapMeters": 17.16603262
+        }
+      },
+      "routingNote": "Для Городского пруда точка расчёта выбрана на пешеходной набережной."
     },
     "lunch-culture": {
-      "method": "Пешеходный профиль OSRM по OpenStreetMap",
-      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6056522,56.8359067;60.6045274,56.8380472;60.5993970,56.8290290;60.5972222,56.8378624?overview=false&steps=false",
+      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к привязанным точкам",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6045274,56.8380472;60.6033800,56.8352130;60.5993970,56.8290290;60.5972222,56.8378624?overview=false&steps=false",
       "legsMeters": [
-        260,
-        1327,
-        1273.4
+        382.5,
+        977.5,
+        1276.6
       ],
-      "totalMeters": 2860,
-      "checkedOn": "2026-12-06"
+      "totalMeters": 2795,
+      "checkedOn": "2026-12-14",
+      "endpointAccessMeters": [
+        21.3,
+        77.9,
+        58.9
+      ],
+      "endpointSnap": {
+        "square": {
+          "coordinates": [
+            60.604527,
+            56.838047
+          ],
+          "snapMeters": 0
+        },
+        "fine-arts": {
+          "coordinates": [
+            60.603722,
+            56.835249
+          ],
+          "snapMeters": 21.26287411
+        },
+        "greenwich": {
+          "coordinates": [
+            60.60029,
+            56.829168
+          ],
+          "snapMeters": 56.6785449
+        },
+        "1905": {
+          "coordinates": [
+            60.597229,
+            56.837842
+          ],
+          "snapMeters": 2.26777422
+        }
+      }
     },
     "sunset": {
       "method": "Пешеходный профиль OSRM по OpenStreetMap",
@@ -487,14 +635,41 @@
       "checkedOn": "2026-12-06"
     },
     "height-history": {
-      "method": "Пешеходный профиль OSRM по OpenStreetMap",
-      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6146045,56.8361062;60.6056522,56.8359067;60.6069484,56.8390869?overview=false&steps=false",
+      "method": "Пешеходный профиль OSRM по OpenStreetMap с приближённой поправкой на подход к привязанным точкам",
+      "source": "https://routing.openstreetmap.de/routed-foot/route/v1/driving/60.6146045,56.8361062;60.6069484,56.8390869;60.5963694,56.8329806?overview=false&steps=false",
       "legsMeters": [
-        851.9,
-        551.3
+        933.1,
+        1323.8
       ],
-      "totalMeters": 1403,
-      "checkedOn": "2026-12-06"
+      "totalMeters": 2321,
+      "checkedOn": "2026-12-14",
+      "endpointAccessMeters": [
+        37.3,
+        26.8
+      ],
+      "endpointSnap": {
+        "vysotsky": {
+          "coordinates": [
+            60.615057,
+            56.836101
+          ],
+          "snapMeters": 27.60344975
+        },
+        "stone": {
+          "coordinates": [
+            60.606981,
+            56.839002
+          ],
+          "snapMeters": 9.677401387
+        },
+        "hermitage-ural": {
+          "coordinates": [
+            60.596643,
+            56.833013
+          ],
+          "snapMeters": 17.10495439
+        }
+      }
     }
   },
   "durationSanityCheck": {
@@ -541,8 +716,8 @@
         "minutesAvailableForVisits": 74
       },
       "stone-city": {
-        "walkingMinutesAt4Kmh": 10,
-        "minutesAvailableForVisits": 130
+        "walkingMinutesAt4Kmh": 36,
+        "minutesAvailableForVisits": 134
       },
       "coffee-river": {
         "walkingMinutesAt4Kmh": 41,
@@ -561,8 +736,8 @@
         "minutesAvailableForVisits": 176
       },
       "lunch-culture": {
-        "walkingMinutesAt4Kmh": 43,
-        "minutesAvailableForVisits": 112
+        "walkingMinutesAt4Kmh": 42,
+        "minutesAvailableForVisits": 113
       },
       "sunset": {
         "walkingMinutesAt4Kmh": 25,
@@ -577,8 +752,8 @@
         "minutesAvailableForVisits": 98
       },
       "height-history": {
-        "walkingMinutesAt4Kmh": 22,
-        "minutesAvailableForVisits": 178
+        "walkingMinutesAt4Kmh": 35,
+        "minutesAvailableForVisits": 180
       }
     }
   }
