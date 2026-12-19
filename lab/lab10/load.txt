@@ -1,0 +1,2 @@
+v24.21.0 10.0.26200 AMD Ryzen 7 7730U with Radeon Graphics          Chrome 158.0.8127.108
+{"users":20,"openings":1200,"seconds":600.013,"responses":14153,"errors":102}

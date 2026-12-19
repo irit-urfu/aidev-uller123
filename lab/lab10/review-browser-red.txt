@@ -1,0 +1,9 @@
+FAIL chrome lateStorageFailure locator.waitFor: Timeout 2500ms exceeded.
+Call log:
+  - waiting for getByText('Избранное работает временно и не сохранится после перезагрузки или закрытия вкладки', { exact: true }) to be visible
+
+FAIL chrome loadingAndReturn locator.waitFor: Timeout 2500ms exceeded.
+Call log:
+  - waiting for getByRole('link', { name: 'Вернуться в избранное' }) to be visible
+
+PASS chrome recover

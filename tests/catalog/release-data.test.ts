@@ -6,6 +6,7 @@ import type { CatalogV1 } from '../../src/shared/contracts/catalog';
 interface SourceManifest {
   readonly places: Record<string, { readonly locationSource: string; readonly lat: number; readonly lon: number }>;
   readonly photos: Record<string, {
+    readonly placeId: string;
     readonly source: string;
     readonly author: string;
     readonly license: string;
@@ -83,5 +84,25 @@ describe('ФТ-1 · выпускной набор REAL', () => {
       expect(sources.photos[photo]?.license).toBeTruthy();
       expect(sources.photos[photo]?.licenseUrl).toMatch(/^https:\/\//);
     }
+  });
+
+  it('фотография остановки и обложка относятся к местам маршрута', () => {
+    for (const route of catalog.routes) {
+      expect(route.stops.map(stop => stop.placeId), route.title)
+        .toContain(sources.photos[route.coverUrl]?.placeId);
+      for (const stop of route.stops) {
+        expect(sources.photos[stop.photoUrl]?.placeId, stop.photoUrl).toBe(stop.placeId);
+      }
+    }
+  });
+
+  it('музейная подборка включает отдельные площадки истории, искусства и геологии', () => {
+    const museumRoutes = catalog.routes.filter(route => route.topics.includes('museums'));
+    const stops = new Set(museumRoutes.flatMap(route => route.stops.map(stop => stop.placeId)));
+    for (const placeId of ['city-history', 'fine-arts', 'geology', 'hermitage-ural']) {
+      expect(stops.has(placeId), placeId).toBe(true);
+    }
+    const architectureVisits = museumRoutes.filter(route => route.stops.some(stop => stop.placeId === 'architecture'));
+    expect(architectureVisits.length).toBeLessThanOrEqual(2);
   });
 });

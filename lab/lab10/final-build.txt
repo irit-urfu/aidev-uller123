@@ -1,0 +1,14 @@
+
+> ekaterinburg-walk@0.1.0 build
+> vite build --base=./
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 15 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  1.18 kB │ gzip: 0.64 kB
+dist/assets/index-CxCL0Fcx.css   6.66 kB │ gzip: 2.10 kB
+dist/assets/index-DLeT1pZG.js   16.13 kB │ gzip: 6.23 kB
+
+✓ built in 189ms

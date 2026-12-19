@@ -1,0 +1,19 @@
+FAIL chrome route locator.click: Timeout 3500ms exceeded.
+Call log:
+  - waiting for locator('.route-card:visible').first().getByRole('link', { name: 'Музеи и городской ритм', exact: true })
+
+FAIL chrome costs locator.click: Timeout 3500ms exceeded.
+Call log:
+  - waiting for getByRole('link', { name: 'Вдоль воды, без спешки', exact: true })
+
+FAIL chrome retry locator.waitFor: Timeout 3500ms exceeded.
+Call log:
+  - waiting for getByText('Не удалось открыть маршрут', { exact: true }) to be visible
+
+FAIL chrome favorites locator.click: Timeout 3500ms exceeded.
+Call log:
+  - waiting for locator('.route-card:visible').first().getByRole('button', { name: /избранное/i })
+
+FAIL chrome temporary locator.click: Timeout 3500ms exceeded.
+Call log:
+  - waiting for locator('.route-card:visible').first().getByRole('button', { name: /избранное/i })

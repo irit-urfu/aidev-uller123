@@ -1,0 +1,149 @@
+[
+  {
+    "path": "images/1905-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 199348,
+    "sha256": "7546a63a7bdc177e282fdb0efda3beeb339697cca6a5aff7fe6b51a8789bdca4"
+  },
+  {
+    "path": "images/architecture-verified.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 159274,
+    "sha256": "a8df3c204a3f6886c286d25a7802ef8218446fde6f949d95aa5977fda341f6f1"
+  },
+  {
+    "path": "images/bridge-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 194574,
+    "sha256": "364eaf1988a072db1c6c8bab97b01110719a156e4ebd82ae63b33033f7632c35"
+  },
+  {
+    "path": "images/business-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 188563,
+    "sha256": "9dd2aa696085db7664e2878c09569e6c7dab27c61d1c6a773a894e81412fa8a6"
+  },
+  {
+    "path": "images/dendro-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 191916,
+    "sha256": "8e3d50ff71dd7d4717540b688bbd84aaa0550d89dc8613330115339d08ec782a"
+  },
+  {
+    "path": "images/garden-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 196968,
+    "sha256": "027756c63d3ed97daf65a0362290accf81e77d9595182f1304e555bb79a2bdb6"
+  },
+  {
+    "path": "images/greenwich-verified.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 191575,
+    "sha256": "bf5453285fbe26d40d4f3c36eb4f3c9c0b94b9567099ae6de13617f6d569df5a"
+  },
+  {
+    "path": "images/historical-square-cover.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 201050,
+    "sha256": "da2a1aafce9be581b6b3fdf8bc87924c110f4f86df3acaa6621b361174cc476e"
+  },
+  {
+    "path": "images/house-verified.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 188798,
+    "sha256": "f64e9a442868d0fa4a90e0c358d8bcfae583ead158ec917a5620430599efbd6d"
+  },
+  {
+    "path": "images/keyboard-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 201181,
+    "sha256": "648990837b374ce317b324a047e1ef78aed47478914dc97a90d3e72b7e296fd2"
+  },
+  {
+    "path": "images/literary-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 197481,
+    "sha256": "b0e2c2f37bf5a9874891ae30b89147c8919edfff767ebb50a8cb9014d2425336"
+  },
+  {
+    "path": "images/opera-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 189017,
+    "sha256": "11689e2be8dc850e02af08d109a1a5e4d55b238222d2e1d0c656d9d7ae2e54af"
+  },
+  {
+    "path": "images/palace-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 203066,
+    "sha256": "8e54646ff97ecf6723551254ed11fb2c774407cd6a8c5a49ef782f2f221d25e5"
+  },
+  {
+    "path": "images/pond-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 143831,
+    "sha256": "ecfdac6b3151551bb5cfd2c7ece6de0c0853659ce802f4996b95882908710f11"
+  },
+  {
+    "path": "images/press-facades-cover.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 194262,
+    "sha256": "263d9c4c679fb9f200636839bd8c11d2c253818e6ff1ecef8c9fa00ecb30b12e"
+  },
+  {
+    "path": "images/square-verified.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 180770,
+    "sha256": "8cd9ec25f9433ffe3fe86a6b910248d1ff15ca0c908a2a03210fa5f3317a38fd"
+  },
+  {
+    "path": "images/stone-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 124981,
+    "sha256": "b8d84bc8e3ec752b20e9e0b548bdfaff9ef490eadff8fa313ead8a100fc5086c"
+  },
+  {
+    "path": "images/vysotsky-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 191875,
+    "sha256": "ccc591daa8fdefe4940fb5117f9f24bcb5ea14f286e6b4cee1b875ab7336034c"
+  },
+  {
+    "path": "images/vysotsky-panorama-cover.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 193385,
+    "sha256": "20c026046f95beaa31b68212470237c4372bc5902aa4e1d5fc4f431a0e438b37"
+  },
+  {
+    "path": "images/weiner-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 199422,
+    "sha256": "0e4c43bf8fa9ee3ea9c1896bd4c5c7179ee591a61092ef25a89321ffadb84f2e"
+  },
+  {
+    "path": "images/yeltsin-commons.jpg",
+    "width": 1200,
+    "height": 800,
+    "bytes": 159856,
+    "sha256": "e7f54be42220642e67b993342cbd9b7c5a3f2af2bdc909605538345b3c9317c6"
+  }
+]

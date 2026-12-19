@@ -247,3 +247,28 @@ main { padding-block: clamp(1.2rem, 3.5vw, 3rem) 3rem; }
 }
 
 .site-footer a { color: inherit; }
+
+.header-inner, nav, .place-links { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem 1rem; }
+.header-inner { justify-content: space-between; }
+nav a, #walk-screen a, .route-card a { color: var(--pine); text-underline-offset: .2em; }
+nav a, #walk-screen > a, .place-links a, .save-walk {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: .5rem .85rem;
+}
+nav a[aria-current="page"] { font-weight: 750; background: var(--sage); border-radius: .5rem; }
+.save-walk { align-self: flex-start; font: inherit; color: var(--pine); background: var(--card); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
+.save-walk[aria-pressed="true"] { background: var(--sage); }
+.save-walk::before { content: '♡' / ''; margin-inline-end: .38em; }
+.save-walk[aria-pressed="true"]::before { content: '♥' / ''; color: var(--brick); }
+#storage-warning:not([hidden]) { margin-bottom: 1rem; padding: .85rem; background: #fae5e5; color: #78172a; }
+#walk-screen { overflow-wrap: anywhere; }
+#walk-screen h1 { font-size: clamp(2rem,4vw,3rem); color: var(--pine); margin-block: .6rem 1rem; }
+.walk-overview, .walk-detail ol li { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 1.25rem; }
+.walk-overview, .walk-detail ol li { padding: 1rem; border: 1px solid var(--border); border-radius: .8rem; background: var(--card); }
+.walk-detail img { display: block; width: 100%; aspect-ratio: 1.7; object-fit: cover; border-radius: .5rem; }
+.walk-detail p { line-height: 1.6; margin-bottom: .65rem; }
+.walk-detail h2 { margin-block: 1rem .5rem; color: var(--pine); }
+.walk-detail ol { padding-left: 1.8rem; }
+.walk-detail ol li { display: list-item; padding: 1rem; margin-bottom: 1rem; }
+.walk-detail li img { max-width: 24rem; margin-bottom: .8rem; }
+.place-links a { background: var(--sage); border-radius: .4rem; }
+@media (max-width: 40rem) { .walk-overview { grid-template-columns: 1fr; } }

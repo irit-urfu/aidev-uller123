@@ -1,0 +1,12 @@
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/ChatGPT/Разработка с ии/outputs/lab10/baseline
+
+
+ Test Files  6 passed (6)
+      Tests  79 passed (79)
+   Start at  15:00:01
+   Duration  479ms (import 42%, transform 25%, tests 20%, worker 13%)

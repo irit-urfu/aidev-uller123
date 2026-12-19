@@ -1,0 +1,21 @@
+v24.21.0 10.0.26200 AMD Ryzen 7 7730U with Radeon Graphics          Chrome 158.0.8127.108
+{"users":20,"openings":1200,"seconds":600.002,"responses":14211,"errors":182}
+Failures: [["net::ERR_ABORTED /assets/index-CxCL0Fcx.css",182]]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(errors / responses <= .01)
+
+    at file:///C:/Users/User/Documents/ChatGPT/%D0%A0%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D1%81%20%D0%B8%D0%B8/outputs/lab10/baseline/lab/lab10/bench.mjs:37:5 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.21.0
