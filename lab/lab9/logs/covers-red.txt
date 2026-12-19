@@ -1,0 +1,42 @@
+2026-12-07T15:48:33+05:00
+> npm test -- tests/catalog/release-data.test.ts -t своя обложка --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/release-data.test.ts -t своя обложка --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ ↓ tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > П-ФТ-1-01 · не менее 20 разных содержательных прогулок со связанными остановками
+ ↓ tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > сохраняет 1–6 рекомендаций и подтверждённые места Екатеринбурга
+ × tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > у каждой карточки своя обложка 7ms
+   → expected 12 to be 20 // Object.is equality
+ ↓ tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > для каждой обложки и фотографии остановки есть файл и атрибуция
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > у каждой карточки своя обложка
+AssertionError: expected 12 to be 20 // Object.is equality
+
+- Expected
++ Received
+
+- 20
++ 12
+
+ ❯ tests/catalog/release-data.test.ts:64:34
+     62|   it('у каждой карточки своя обложка', () => {
+     63|     const covers = catalog.routes.map(({ coverUrl }) => coverUrl);
+     64|     expect(new Set(covers).size).toBe(covers.length);
+       |                                  ^
+     65|
+     66|     const checksums = covers.map((photo) => createHash('sha256')
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 3 skipped (4)
+   Start at  15:48:34
+   Duration  369ms (import 42%, transform 38%, tests 10%, worker 10%)
+Код выхода: 1. Длительность: 1.46 с.

@@ -199,3 +199,51 @@ main { padding-block: clamp(1.2rem, 3.5vw, 3rem) 3rem; }
   .route-grid { grid-template-columns: minmax(0, 1fr); }
   .route-photo { aspect-ratio: 2; }
 }
+
+.catalog-status.is-error {
+  background: #fae5e5;
+  color: #941e2c;
+  padding: 1rem 1.15rem;
+  border-radius: 0.7rem;
+}
+
+.retry {
+  min-width: 44px;
+  min-height: 48px;
+  padding: 0.65rem 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--pine);
+  border-radius: 0.5rem;
+  background: var(--pine);
+  color: var(--card);
+  font-weight: 680;
+  cursor: pointer;
+}
+
+.retry:hover { background: #254f45; }
+
+.route-skeleton {
+  min-height: 12rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  background: var(--card);
+}
+
+.route-skeleton::before, .route-skeleton::after {
+  content: '';
+  display: block;
+  border-radius: 0.55rem;
+  background: var(--sage);
+}
+
+.route-skeleton::before { aspect-ratio: 2.18; }
+.route-skeleton::after { width: 62%; height: 0.9rem; margin-block: 0.75rem; }
+
+.site-footer {
+  padding: 1rem 0 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.site-footer a { color: inherit; }

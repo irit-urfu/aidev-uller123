@@ -1,0 +1,91 @@
+2026-12-06T18:10:10+05:00
+> npm test -- tests/catalog/catalog-loader.test.ts -t после обычного запроса --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/catalog-loader.test.ts -t после обычного запроса --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ ↓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > кеширует проверенный каталог и принудительно запрашивает новое содержимое
+ ↓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > выдаёт одинаковую ошибку при сбоях и восстанавливается после повторов
+ ↓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > не заменяет проверенную копию невалидным ответом
+ ↓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > сводит параллельные чтения незагруженного каталога к одному запросу
+ × tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > после обычного запроса выполняет запрошенный принудительный повтор с no-store 12ms
+   → expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: две остановки и одна рекомендация
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: десять остановок
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: шесть рекомендаций
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: пустой документ
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неверная версия
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет списка мест
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID мест
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID маршрутов
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет рекомендаций
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: семь рекомендаций
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: тема вне справочника
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: повтор темы
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет тем
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нецелые минуты
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательные метры
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одна остановка
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одиннадцать остановок
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестное место
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: обложка вне каталога фото
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: адрес сайта с небезопасной схемой
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: день вне календаря
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательная цена
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет источника известной цены
+ ↓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестная цена с рублями
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > после обычного запроса выполняет запрошенный принудительный повтор с no-store
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+
+- Expected
++ Received
+
+@@ -21,11 +21,11 @@
+        {
+          "coverUrl": "images/test.jpg",
+          "description": "Данные только для проверок загрузки",
+          "distanceMeters": 1200,
+          "durationMinutes": 45,
+-         "id": "route-2",
++         "id": "route-1",
+          "recommended": true,
+          "stops": [
+            {
+              "description": "Синтетическое бесплатное посещение",
+              "photoUrl": "images/test.jpg",
+@@ -44,11 +44,11 @@
+              "price": {
+                "kind": "unknown",
+              },
+            },
+          ],
+-         "title": "Синтетический маршрут route-2",
++         "title": "Синтетический маршрут route-1",
+          "topics": [
+            "museums",
+          ],
+        },
+      ],
+
+ ❯ tests/catalog/catalog-loader.test.ts:127:26
+    125|
+    126|     expect(await ordinary).toStrictEqual({ ok: true, value: catalog });
+    127|     expect(await forced).toStrictEqual({ ok: true, value: updated });
+       |                          ^
+    128|     expect(request).toHaveBeenCalledTimes(2);
+    129|     expect(request).toHaveBeenNthCalledWith(2, endpoint, { cache: 'no-…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 28 skipped (29)
+   Start at  18:10:11
+   Duration  239ms (transform 44%, import 34%, tests 16%, worker 6%)
+Код выхода: 1. Длительность: 0.96 с.

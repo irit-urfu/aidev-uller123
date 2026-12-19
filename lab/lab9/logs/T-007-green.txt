@@ -1,0 +1,18 @@
+2026-12-06T17:52:14+05:00
+> npm test -- tests/catalog/release-data.test.ts --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/release-data.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ ✓ tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > П-ФТ-1-01 · не менее 20 разных содержательных прогулок со связанными остановками 6ms
+ ✓ tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > сохраняет 1–6 рекомендаций и подтверждённые места Екатеринбурга 2ms
+ ✓ tests/catalog/release-data.test.ts > ФТ-1 · выпускной набор REAL > для каждой обложки и фотографии остановки есть файл и атрибуция 3ms
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  17:52:14
+   Duration  200ms (import 51%, tests 26%, transform 12%, worker 11%)
+Код выхода: 0. Длительность: 0.90 с.

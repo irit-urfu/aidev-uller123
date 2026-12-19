@@ -1,0 +1,43 @@
+2026-12-06T17:54:57+05:00
+> npm test -- tests/catalog/catalog-loader.test.ts --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/catalog-loader.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ ✓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > кеширует проверенный каталог и принудительно запрашивает новое содержимое 7ms
+ ✓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > выдаёт одинаковую ошибку при сбоях и восстанавливается после повторов 1ms
+ ✓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > не заменяет проверенную копию невалидным ответом 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > сводит параллельные чтения незагруженного каталога к одному запросу 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: две остановки и одна рекомендация 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: десять остановок 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: шесть рекомендаций 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: пустой документ 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неверная версия 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет списка мест 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID мест 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID маршрутов 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет рекомендаций 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: семь рекомендаций 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: тема вне справочника 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: повтор темы 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет тем 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нецелые минуты 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательные метры 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одна остановка 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одиннадцать остановок 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестное место 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: обложка вне каталога фото 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: адрес сайта с небезопасной схемой 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: день вне календаря 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательная цена 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет источника известной цены 0ms
+ ✓ tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестная цена с рублями 0ms
+
+ Test Files  1 passed (1)
+      Tests  28 passed (28)
+   Start at  17:54:58
+   Duration  293ms (transform 45%, import 36%, tests 13%, worker 6%)
+Код выхода: 0. Длительность: 1.02 с.

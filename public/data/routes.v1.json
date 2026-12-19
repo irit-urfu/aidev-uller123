@@ -1,0 +1,1008 @@
+{
+  "version": 1,
+  "places": [
+    {
+      "id": "pond",
+      "name": "Городской пруд",
+      "address": "Екатеринбург, Набережная Городского пруда",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.5967991%2C56.8445780&z=18&pt=60.5967991%2C56.8445780%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "house",
+      "name": "Дом Севастьянова",
+      "address": "Екатеринбург, проспект Ленина, 35",
+      "mapUrl": "https://yandex.ru/maps/org/dom_n_i_sevastyanova/22482999115/",
+      "websiteUrl": null
+    },
+    {
+      "id": "square",
+      "name": "Исторический сквер",
+      "address": "Екатеринбург, Исторический сквер, у Плотинки",
+      "mapUrl": "https://yandex.ru/maps/org/istoricheskiy_skver/134255121230/",
+      "websiteUrl": null
+    },
+    {
+      "id": "garden",
+      "name": "Харитоновский сад",
+      "address": "Екатеринбург, Харитоновский сад, вход со стороны ул. Карла Либкнехта",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6132540%2C56.8465299&z=18&pt=60.6132540%2C56.8465299%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "palace",
+      "name": "Усадьба Расторгуевых — Харитоновых",
+      "address": "Екатеринбург, улица Карла Либкнехта, 44",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6115586%2C56.8454568&z=18&pt=60.6115586%2C56.8454568%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "architecture",
+      "name": "Музей архитектуры и дизайна",
+      "address": "Екатеринбург, улица Горького, 4А",
+      "mapUrl": "https://yandex.ru/maps/org/muzey_arkhitektury_i_dizayna/1053402153/",
+      "websiteUrl": "https://museumarch.ru/"
+    },
+    {
+      "id": "stone",
+      "name": "Музей камнерезного и ювелирного искусства",
+      "address": "Екатеринбург, проспект Ленина, 37",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6069484%2C56.8390869&z=18&pt=60.6069484%2C56.8390869%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "yeltsin",
+      "name": "Ельцин Центр",
+      "address": "Екатеринбург, улица Бориса Ельцина, 3",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.5911672%2C56.8448759&z=18&pt=60.5911672%2C56.8448759%2Cpm2gnm",
+      "websiteUrl": "https://yeltsin.ru/"
+    },
+    {
+      "id": "vysotsky",
+      "name": "Смотровая площадка «Высоцкий»",
+      "address": "Екатеринбург, улица Малышева, 51",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6146045%2C56.8361062&z=18&pt=60.6146045%2C56.8361062%2Cpm2gnm",
+      "websiteUrl": "https://visotsky-e.ru/"
+    },
+    {
+      "id": "keyboard",
+      "name": "Памятник клавиатуре",
+      "address": "Екатеринбург, Набережная Исети, у ул. Горького",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6075184%2C56.8324282&z=18&pt=60.6075184%2C56.8324282%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "literary",
+      "name": "Литературный квартал",
+      "address": "Екатеринбург, Литературный квартал, ул. Пролетарская",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6072249%2C56.8428939&z=18&pt=60.6072249%2C56.8428939%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "weiner",
+      "name": "Улица Вайнера",
+      "address": "Екатеринбург, улица Вайнера",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.5951377%2C56.8355186&z=18&pt=60.5951377%2C56.8355186%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "dendro",
+      "name": "Дендрологический парк",
+      "address": "Екатеринбург, улица 8 Марта, 37A",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6036634%2C56.8282908&z=18&pt=60.6036634%2C56.8282908%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "opera",
+      "name": "Театр оперы и балета",
+      "address": "Екатеринбург, проспект Ленина, 46А",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6166294%2C56.8387992&z=18&pt=60.6166294%2C56.8387992%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "1905",
+      "name": "Площадь 1905 года",
+      "address": "Екатеринбург, Площадь 1905 года",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.5972222%2C56.8378624&z=18&pt=60.5972222%2C56.8378624%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "bridge",
+      "name": "Царский мост",
+      "address": "Екатеринбург, улица Декабристов",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6131639%2C56.8235172&z=18&pt=60.6131639%2C56.8235172%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "business",
+      "name": "Дом печати",
+      "address": "Екатеринбург, проспект Ленина",
+      "mapUrl": "https://yandex.ru/maps/?ll=60.6141162%2C56.8402756&z=18&pt=60.6141162%2C56.8402756%2Cpm2gnm",
+      "websiteUrl": null
+    },
+    {
+      "id": "greenwich",
+      "name": "Кафе и фудкорт в ТРЦ «Гринвич»",
+      "address": "Екатеринбург, улица 8 Марта, 46",
+      "mapUrl": "https://yandex.com/maps/org/grinvich/1196007194/?lang=ru",
+      "websiteUrl": "https://grinvich.com/kafe/"
+    }
+  ],
+  "routes": [
+    {
+      "id": "waterside",
+      "title": "Вдоль воды, без спешки",
+      "description": "Набережная, красивые дома и маленькая пауза для себя.",
+      "coverUrl": "images/house-verified.jpg",
+      "topics": [
+        "calm",
+        "architecture"
+      ],
+      "recommended": true,
+      "durationMinutes": 90,
+      "distanceMeters": 1140,
+      "stops": [
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "keyboard",
+          "description": "Найдите большую клавиатуру на берегу Исети и сравните знакомые клавиши с их городским масштабом. Это наружная остановка, без входного билета.",
+          "photoUrl": "images/keyboard-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "museum",
+      "title": "Город, который рассказывает",
+      "description": "Два музея, уральский камень и архитектура исторического центра.",
+      "coverUrl": "images/historical-square-cover.jpg",
+      "topics": [
+        "museums",
+        "architecture"
+      ],
+      "recommended": true,
+      "durationMinutes": 150,
+      "distanceMeters": 696,
+      "stops": [
+        {
+          "placeId": "architecture",
+          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "photoUrl": "images/architecture-verified.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 400,
+            "checkedOn": "2026-12-06",
+            "sourceUrl": "https://museumarch.ru/ekspos"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "stone",
+          "description": "Остановка для знакомства с уральским камнем и работой мастеров. Перед посещением уточните билет и доступную экспозицию: подтверждённой цены в каталоге пока нет.",
+          "photoUrl": "images/stone-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "title": "Потеряться в зелени",
+      "description": "Усадьба, сад и тихие дорожки Литературного квартала.",
+      "coverUrl": "images/garden-commons.jpg",
+      "topics": [
+        "calm",
+        "unusual"
+      ],
+      "recommended": true,
+      "durationMinutes": 80,
+      "distanceMeters": 1093,
+      "stops": [
+        {
+          "placeId": "palace",
+          "description": "Посмотрите на усадебный ансамбль со стороны улицы и сравните его строгий фасад с зелёным садом рядом. Посещение внутренних помещений не предусмотрено.",
+          "photoUrl": "images/palace-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "garden",
+          "description": "Пройдите по аллеям сада и сделайте круг у пруда. Вместо плотного расписания здесь оставлена пауза для спокойной прогулки.",
+          "photoUrl": "images/garden-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "literary",
+          "description": "Пройдите между небольшими историческими зданиями и зелёными дорожками квартала. Здесь предусмотрен осмотр снаружи; билеты в отдельные музеи не включены.",
+          "photoUrl": "images/literary-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "title": "За красивыми деталями",
+      "description": "Рассмотреть разные эпохи на фасадах городских зданий.",
+      "coverUrl": "images/palace-commons.jpg",
+      "topics": [
+        "architecture",
+        "unusual"
+      ],
+      "recommended": true,
+      "durationMinutes": 110,
+      "distanceMeters": 2131,
+      "stops": [
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "literary",
+          "description": "Пройдите между небольшими историческими зданиями и зелёными дорожками квартала. Здесь предусмотрен осмотр снаружи; билеты в отдельные музеи не включены.",
+          "photoUrl": "images/literary-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "palace",
+          "description": "Посмотрите на усадебный ансамбль со стороны улицы и сравните его строгий фасад с зелёным садом рядом. Посещение внутренних помещений не предусмотрено.",
+          "photoUrl": "images/palace-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "business",
+          "description": "Рассмотрите здание с улицы и сравните его облик с дореволюционными домами центра. Посещение заведений внутри не включено в план.",
+          "photoUrl": "images/business-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "title": "Гулять со вкусом",
+      "description": "Начните у площади 1905 года, пройдите по Вайнера и сделайте паузу на кофе в «Гринвиче». Финиш — у Плотинки.",
+      "coverUrl": "images/weiner-commons.jpg",
+      "topics": [
+        "food",
+        "calm"
+      ],
+      "recommended": true,
+      "durationMinutes": 120,
+      "distanceMeters": 2983,
+      "stops": [
+        {
+          "placeId": "1905",
+          "description": "Посмотрите на площадь и здание администрации, затем продолжите прогулку в сторону пешеходного центра. Это наружная остановка.",
+          "photoUrl": "images/1905-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "weiner",
+          "description": "Пройдите по пешеходной улице Вайнера и обратите внимание на городские скульптуры и фасады.",
+          "photoUrl": "images/weiner-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "greenwich",
+          "description": "Сделайте паузу в одном из кафе «Гринвича» перед следующим пешим переходом. Стоимость зависит от выбранного заказа.",
+          "photoUrl": "images/greenwich-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "new",
+      "title": "Екатеринбург по-новому",
+      "description": "Музей, набережная и вид на город с высоты.",
+      "coverUrl": "images/vysotsky-commons.jpg",
+      "topics": [
+        "museums",
+        "unusual"
+      ],
+      "recommended": true,
+      "durationMinutes": 180,
+      "distanceMeters": 2453,
+      "stops": [
+        {
+          "placeId": "yeltsin",
+          "description": "Посмотрите на современное здание у воды и посетите музей, если он входит в ваши планы. Стоимость посещения музея пока не подтверждена в каталоге.",
+          "photoUrl": "images/yeltsin-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "pond",
+          "description": "Пройдите по набережной Городского пруда и остановитесь у воды, чтобы увидеть панораму центра.",
+          "photoUrl": "images/pond-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "vysotsky",
+          "description": "Поднимитесь на смотровую площадку, чтобы увидеть расположение улиц и Исеть сверху. Билет нужно уточнить на официальном сайте; покупка билетов в сервис не входит.",
+          "photoUrl": "images/vysotsky-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "title": "Первое знакомство",
+      "description": "Главные ориентиры центра в одной короткой прогулке.",
+      "coverUrl": "images/1905-commons.jpg",
+      "topics": [
+        "architecture",
+        "calm"
+      ],
+      "recommended": false,
+      "durationMinutes": 75,
+      "distanceMeters": 1188,
+      "stops": [
+        {
+          "placeId": "1905",
+          "description": "Посмотрите на площадь и здание администрации, затем продолжите прогулку в сторону пешеходного центра. Это наружная остановка.",
+          "photoUrl": "images/1905-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "art-day",
+      "title": "День архитектуры",
+      "description": "От музейных макетов к зданиям, которые можно увидеть рядом.",
+      "coverUrl": "images/opera-commons.jpg",
+      "topics": [
+        "museums",
+        "architecture"
+      ],
+      "recommended": false,
+      "durationMinutes": 160,
+      "distanceMeters": 2019,
+      "stops": [
+        {
+          "placeId": "architecture",
+          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "photoUrl": "images/architecture-verified.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 400,
+            "checkedOn": "2026-12-06",
+            "sourceUrl": "https://museumarch.ru/ekspos"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "opera",
+          "description": "Посмотрите на фасад театра со стороны проспекта Ленина. Спектакль и билет в театр в этот маршрут не входят.",
+          "photoUrl": "images/opera-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "business",
+          "description": "Рассмотрите здание с улицы и сравните его облик с дореволюционными домами центра. Посещение заведений внутри не включено в план.",
+          "photoUrl": "images/business-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "small-wonders",
+      "title": "Маленькие городские странности",
+      "description": "Большая клавиатура, пешеходная улица и знакомые детали в новом масштабе.",
+      "coverUrl": "images/bridge-commons.jpg",
+      "topics": [
+        "unusual"
+      ],
+      "recommended": false,
+      "durationMinutes": 100,
+      "distanceMeters": 2432,
+      "stops": [
+        {
+          "placeId": "weiner",
+          "description": "Пройдите по пешеходной улице Вайнера и обратите внимание на городские скульптуры и фасады.",
+          "photoUrl": "images/weiner-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "keyboard",
+          "description": "Найдите большую клавиатуру на берегу Исети и сравните знакомые клавиши с их городским масштабом. Это наружная остановка, без входного билета.",
+          "photoUrl": "images/keyboard-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "bridge",
+          "description": "Перейдите к мосту через Исеть и посмотрите на реку с другого участка набережной. Здесь можно завершить длинную прогулку вдоль воды.",
+          "photoUrl": "images/bridge-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-centre",
+      "title": "Зелёные островки центра",
+      "description": "Открытые пространства у реки и пауза среди деревьев.",
+      "coverUrl": "images/dendro-commons.jpg",
+      "topics": [
+        "calm"
+      ],
+      "recommended": false,
+      "durationMinutes": 95,
+      "distanceMeters": 1387,
+      "stops": [
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "keyboard",
+          "description": "Найдите большую клавиатуру на берегу Исети и сравните знакомые клавиши с их городским масштабом. Это наружная остановка, без входного билета.",
+          "photoUrl": "images/keyboard-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "dendro",
+          "description": "Переключитесь с городских улиц на аллеи и растения. Прогулка проходит по открытой части парка, без экскурсии и посещения оранжерей.",
+          "photoUrl": "images/dendro-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stone-city",
+      "title": "Каменный характер Урала",
+      "description": "От уральских самоцветов к архитектурным деталям города.",
+      "coverUrl": "images/stone-commons.jpg",
+      "topics": [
+        "museums",
+        "architecture"
+      ],
+      "recommended": false,
+      "durationMinutes": 140,
+      "distanceMeters": 651,
+      "stops": [
+        {
+          "placeId": "stone",
+          "description": "Остановка для знакомства с уральским камнем и работой мастеров. Перед посещением уточните билет и доступную экспозицию: подтверждённой цены в каталоге пока нет.",
+          "photoUrl": "images/stone-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "architecture",
+          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "photoUrl": "images/architecture-verified.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 400,
+            "checkedOn": "2026-12-06",
+            "sourceUrl": "https://museumarch.ru/ekspos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "coffee-river",
+      "title": "Кофе и набережная",
+      "description": "От «Гринвича» пройдите по пешеходной Вайнера к Плотинке и дальше вдоль Исети до памятника клавиатуре.",
+      "coverUrl": "images/greenwich-verified.jpg",
+      "topics": [
+        "food",
+        "calm"
+      ],
+      "recommended": false,
+      "durationMinutes": 85,
+      "distanceMeters": 2704,
+      "stops": [
+        {
+          "placeId": "greenwich",
+          "description": "Сделайте паузу в одном из кафе «Гринвича» перед следующим пешим переходом. Стоимость зависит от выбранного заказа.",
+          "photoUrl": "images/greenwich-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "weiner",
+          "description": "Пройдите по пешеходной улице Вайнера и обратите внимание на городские скульптуры и фасады.",
+          "photoUrl": "images/weiner-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "keyboard",
+          "description": "Найдите большую клавиатуру на берегу Исети и сравните знакомые клавиши с их городским масштабом. Это наружная остановка, без входного билета.",
+          "photoUrl": "images/keyboard-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "old-houses",
+      "title": "Истории старых домов",
+      "description": "Театр, усадьба и зелёный квартал без спешки и билетов.",
+      "coverUrl": "images/business-commons.jpg",
+      "topics": [
+        "architecture",
+        "calm"
+      ],
+      "recommended": false,
+      "durationMinutes": 125,
+      "distanceMeters": 2283,
+      "stops": [
+        {
+          "placeId": "opera",
+          "description": "Посмотрите на фасад театра со стороны проспекта Ленина. Спектакль и билет в театр в этот маршрут не входят.",
+          "photoUrl": "images/opera-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "business",
+          "description": "Рассмотрите здание с улицы и сравните его облик с дореволюционными домами центра. Посещение заведений внутри не включено в план.",
+          "photoUrl": "images/business-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "palace",
+          "description": "Посмотрите на усадебный ансамбль со стороны улицы и сравните его строгий фасад с зелёным садом рядом. Посещение внутренних помещений не предусмотрено.",
+          "photoUrl": "images/palace-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "literary",
+          "description": "Пройдите между небольшими историческими зданиями и зелёными дорожками квартала. Здесь предусмотрен осмотр снаружи; билеты в отдельные музеи не включены.",
+          "photoUrl": "images/literary-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "river-south",
+      "title": "По течению Исети",
+      "description": "Более длинная прогулка вдоль исторического центра и реки.",
+      "coverUrl": "images/keyboard-commons.jpg",
+      "topics": [
+        "calm",
+        "unusual"
+      ],
+      "recommended": false,
+      "durationMinutes": 130,
+      "distanceMeters": 2451,
+      "stops": [
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "keyboard",
+          "description": "Найдите большую клавиатуру на берегу Исети и сравните знакомые клавиши с их городским масштабом. Это наружная остановка, без входного билета.",
+          "photoUrl": "images/keyboard-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "bridge",
+          "description": "Перейдите к мосту через Исеть и посмотрите на реку с другого участка набережной. Здесь можно завершить длинную прогулку вдоль воды.",
+          "photoUrl": "images/bridge-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-museums",
+      "title": "Музеи и городской ритм",
+      "description": "Один день между современной культурой и архитектурными макетами.",
+      "coverUrl": "images/yeltsin-commons.jpg",
+      "topics": [
+        "museums"
+      ],
+      "recommended": false,
+      "durationMinutes": 210,
+      "distanceMeters": 2220,
+      "stops": [
+        {
+          "placeId": "yeltsin",
+          "description": "Посмотрите на современное здание у воды и посетите музей, если он входит в ваши планы. Стоимость посещения музея пока не подтверждена в каталоге.",
+          "photoUrl": "images/yeltsin-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "pond",
+          "description": "Пройдите по набережной Городского пруда и остановитесь у воды, чтобы увидеть панораму центра.",
+          "photoUrl": "images/pond-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "architecture",
+          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "photoUrl": "images/architecture-verified.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 400,
+            "checkedOn": "2026-12-06",
+            "sourceUrl": "https://museumarch.ru/ekspos"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lunch-culture",
+      "title": "Культура с кофейной паузой",
+      "description": "После Музея архитектуры и Исторического сквера запланируйте паузу в «Гринвиче». Завершите прогулку на площади 1905 года.",
+      "coverUrl": "images/architecture-verified.jpg",
+      "topics": [
+        "food",
+        "museums"
+      ],
+      "recommended": false,
+      "durationMinutes": 155,
+      "distanceMeters": 2860,
+      "stops": [
+        {
+          "placeId": "architecture",
+          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "photoUrl": "images/architecture-verified.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 400,
+            "checkedOn": "2026-12-06",
+            "sourceUrl": "https://museumarch.ru/ekspos"
+          }
+        },
+        {
+          "placeId": "square",
+          "description": "Спуститесь к Исети и посмотрите на пространство бывшего городского завода. Остановка посвящена прогулке по скверу, без входа в музеи.",
+          "photoUrl": "images/square-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "greenwich",
+          "description": "Сделайте паузу в одном из кафе «Гринвича» перед следующим пешим переходом. Стоимость зависит от выбранного заказа.",
+          "photoUrl": "images/greenwich-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "1905",
+          "description": "Посмотрите на площадь и здание администрации, затем продолжите прогулку в сторону пешеходного центра. Это наружная остановка.",
+          "photoUrl": "images/1905-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sunset",
+      "title": "Вечер у воды",
+      "description": "Широкое небо над прудом и красивый фасад в центре.",
+      "coverUrl": "images/pond-commons.jpg",
+      "topics": [
+        "calm",
+        "architecture"
+      ],
+      "recommended": false,
+      "durationMinutes": 100,
+      "distanceMeters": 1644,
+      "stops": [
+        {
+          "placeId": "yeltsin",
+          "description": "Посмотрите на современное здание у воды и посетите музей, если он входит в ваши планы. Стоимость посещения музея пока не подтверждена в каталоге.",
+          "photoUrl": "images/yeltsin-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "pond",
+          "description": "Пройдите по набережной Городского пруда и остановитесь у воды, чтобы увидеть панораму центра.",
+          "photoUrl": "images/pond-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literary-morning",
+      "title": "Утро в Литературном квартале",
+      "description": "Тихие дорожки, усадьба и прогулка по саду.",
+      "coverUrl": "images/literary-commons.jpg",
+      "topics": [
+        "calm",
+        "architecture"
+      ],
+      "recommended": false,
+      "durationMinutes": 65,
+      "distanceMeters": 960,
+      "stops": [
+        {
+          "placeId": "literary",
+          "description": "Пройдите между небольшими историческими зданиями и зелёными дорожками квартала. Здесь предусмотрен осмотр снаружи; билеты в отдельные музеи не включены.",
+          "photoUrl": "images/literary-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "palace",
+          "description": "Посмотрите на усадебный ансамбль со стороны улицы и сравните его строгий фасад с зелёным садом рядом. Посещение внутренних помещений не предусмотрено.",
+          "photoUrl": "images/palace-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "garden",
+          "description": "Пройдите по аллеям сада и сделайте круг у пруда. Вместо плотного расписания здесь оставлена пауза для спокойной прогулки.",
+          "photoUrl": "images/garden-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "facades-coffee",
+      "title": "Фасады и кофе",
+      "description": "Дом печати и оперный театр, затем Дом Севастьянова и кофейная пауза в «Гринвиче».",
+      "coverUrl": "images/press-facades-cover.jpg",
+      "topics": [
+        "food",
+        "architecture"
+      ],
+      "recommended": false,
+      "durationMinutes": 145,
+      "distanceMeters": 3112,
+      "stops": [
+        {
+          "placeId": "business",
+          "description": "Рассмотрите здание с улицы и сравните его облик с дореволюционными домами центра. Посещение заведений внутри не включено в план.",
+          "photoUrl": "images/business-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "opera",
+          "description": "Посмотрите на фасад театра со стороны проспекта Ленина. Спектакль и билет в театр в этот маршрут не входят.",
+          "photoUrl": "images/opera-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "house",
+          "description": "Рассмотрите зелёно-белый фасад с набережной. В этой прогулке предусмотрен только осмотр здания снаружи.",
+          "photoUrl": "images/house-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "greenwich",
+          "description": "Сделайте паузу в одном из кафе «Гринвича» перед следующим пешим переходом. Стоимость зависит от выбранного заказа.",
+          "photoUrl": "images/greenwich-verified.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "id": "height-history",
+      "title": "С высоты — к истории",
+      "description": "Посмотреть на город сверху, затем изучить архитектуру и камень.",
+      "coverUrl": "images/vysotsky-panorama-cover.jpg",
+      "topics": [
+        "museums",
+        "unusual"
+      ],
+      "recommended": false,
+      "durationMinutes": 200,
+      "distanceMeters": 1403,
+      "stops": [
+        {
+          "placeId": "vysotsky",
+          "description": "Поднимитесь на смотровую площадку, чтобы увидеть расположение улиц и Исеть сверху. Билет нужно уточнить на официальном сайте; покупка билетов в сервис не входит.",
+          "photoUrl": "images/vysotsky-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        },
+        {
+          "placeId": "architecture",
+          "description": "Посетите выставки Музея архитектуры и дизайна. В расчёт берётся общий взрослый билет на выставки.",
+          "photoUrl": "images/architecture-verified.jpg",
+          "price": {
+            "kind": "known",
+            "rub": 400,
+            "checkedOn": "2026-12-06",
+            "sourceUrl": "https://museumarch.ru/ekspos"
+          }
+        },
+        {
+          "placeId": "stone",
+          "description": "Остановка для знакомства с уральским камнем и работой мастеров. Перед посещением уточните билет и доступную экспозицию: подтверждённой цены в каталоге пока нет.",
+          "photoUrl": "images/stone-commons.jpg",
+          "price": {
+            "kind": "unknown"
+          }
+        }
+      ]
+    }
+  ]
+}

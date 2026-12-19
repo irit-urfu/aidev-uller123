@@ -1,4 +1,3 @@
-import cityPhoto from '../../lab/lab5/assets/palace-commons.jpg';
 import {
   initialCatalogContext,
   selectRoutes,
@@ -40,7 +39,14 @@ const stopLabels: Partial<Record<Intl.LDMLPluralRule, string>> = {
   many: 'остановок',
 };
 
-export function mountCatalog(root: HTMLElement, catalog: { readonly routes: readonly WalkCard[] }): void {
+type CatalogCards = { readonly routes: readonly WalkCard[] };
+type CatalogSource = CatalogCards | { readonly load: (force: boolean) => Promise<CatalogCards | null> };
+type ViewState =
+  | { readonly kind: 'ready'; readonly cards: CatalogCards }
+  | { readonly kind: 'loading' }
+  | { readonly kind: 'error' };
+
+export function mountCatalog(root: HTMLElement, source: CatalogSource): void {
   root.innerHTML = `
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-copy">
@@ -61,10 +67,11 @@ export function mountCatalog(root: HTMLElement, catalog: { readonly routes: read
         </div>
       </div>
       <div class="results-heading">
-        <h2 id="results-title"></h2>
+        <h2 id="results-title" tabindex="-1"></h2>
         <span class="results-count"></span>
       </div>
       <p class="catalog-status" role="status" aria-live="polite"></p>
+      <button type="button" class="retry" hidden>Повторить</button>
       <ul class="route-grid" aria-labelledby="results-title"></ul>
     </section>
   `;
@@ -77,8 +84,10 @@ export function mountCatalog(root: HTMLElement, catalog: { readonly routes: read
   const resultsCount = root.querySelector<HTMLSpanElement>('.results-count')!;
   const status = root.querySelector<HTMLParagraphElement>('.catalog-status')!;
   const grid = root.querySelector<HTMLUListElement>('.route-grid')!;
+  const retry = root.querySelector<HTMLButtonElement>('.retry')!;
   let context = initialCatalogContext();
-  hero.src = cityPhoto;
+  let state: ViewState = 'routes' in source ? { kind: 'ready', cards: source } : { kind: 'loading' };
+  hero.src = new URL('images/square-verified.jpg', document.baseURI).href;
 
   const topicButtons = Object.entries(topicLabels).map(([topic, label]) => {
     const button = document.createElement('button');
@@ -96,6 +105,20 @@ export function mountCatalog(root: HTMLElement, catalog: { readonly routes: read
     dispatch({ type: 'setSort', sort: sortControl.value as SortDirection });
   });
   showAll.addEventListener('click', () => dispatch({ type: 'showAll' }));
+  retry.addEventListener('click', () => { void refresh(true); });
+
+  async function refresh(force: boolean): Promise<void> {
+    if (!('load' in source) || (force && state.kind === 'loading')) return;
+    state = { kind: 'loading' };
+    render();
+
+    const cards = await source.load(force);
+    state = cards ? { kind: 'ready', cards } : { kind: 'error' };
+    render();
+    if (force && document.activeElement === document.body) {
+      (cards ? resultsTitle : retry).focus();
+    }
+  }
 
   function dispatch(action: CatalogAction): void {
     context = updateCatalogContext(context, action);
@@ -103,17 +126,38 @@ export function mountCatalog(root: HTMLElement, catalog: { readonly routes: read
   }
 
   function render(): void {
-    const matches = selectRoutes(catalog, context);
     for (const { topic, button } of topicButtons) {
       button.setAttribute('aria-pressed', String(context.topics.includes(topic)));
     }
     sortControl.value = context.sort;
-    resultsTitle.textContent = headings[context.mode];
+    resultsTitle.textContent = state.kind === 'ready' ? headings[context.mode] : 'Каталог прогулок';
+    resultsCount.hidden = state.kind !== 'ready';
+    retry.hidden = state.kind !== 'error';
+    grid.setAttribute('aria-busy', String(state.kind === 'loading'));
+    status.classList.toggle('is-error', state.kind === 'error');
+    status.classList.remove('is-empty');
+
+    if (state.kind === 'loading') {
+      status.textContent = 'Загружаем маршруты…';
+      grid.replaceChildren(...Array.from({ length: 3 }, () => {
+        const skeleton = document.createElement('li');
+        skeleton.className = 'route-skeleton';
+        skeleton.setAttribute('aria-hidden', 'true');
+        return skeleton;
+      }));
+      return;
+    }
+    if (state.kind === 'error') {
+      status.textContent = 'Не удалось загрузить маршруты';
+      grid.replaceChildren();
+      return;
+    }
+
+    const matches = selectRoutes(state.cards, context);
     resultsCount.textContent = String(matches.length);
     status.textContent = '';
-    status.classList.toggle('is-empty', matches.length === 0);
-
     if (context.mode === 'filtered' && matches.length === 0) {
+      status.classList.add('is-empty');
       status.textContent = 'По выбранным интересам маршрутов не найдено';
     } else if (context.mode === 'all' && context.topics.length > 0) {
       status.textContent = 'Показаны все маршруты, фильтр по интересам выключен';
@@ -122,7 +166,8 @@ export function mountCatalog(root: HTMLElement, catalog: { readonly routes: read
     grid.replaceChildren(...matches.map(createCard));
   }
 
-  render();
+  if ('load' in source) void refresh(false);
+  else render();
 }
 
 function createCard(walk: WalkCard): HTMLLIElement {

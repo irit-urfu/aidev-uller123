@@ -1,0 +1,894 @@
+2026-12-06T17:53:52+05:00
+> npm test -- tests/catalog/catalog-loader.test.ts --reporter=verbose
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run tests/catalog/catalog-loader.test.ts --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+ × tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > кеширует проверенный каталог и принудительно запрашивает новое содержимое 10ms
+   → expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+ × tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > выдаёт одинаковую ошибку при сбоях и восстанавливается после повторов 1ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > не заменяет проверенную копию невалидным ответом 2ms
+   → expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+ × tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > сводит параллельные чтения незагруженного каталога к одному запросу 2ms
+   → expected [ { ok: true, value: { …(3) } }, …(1) ] to strictly equal [ { ok: true, value: { …(3) } }, …(1) ]
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: две остановки и одна рекомендация 1ms
+   → expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: десять остановок 2ms
+   → expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: шесть рекомендаций 3ms
+   → expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: пустой документ 1ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неверная версия 1ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет списка мест 1ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID мест 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID маршрутов 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет рекомендаций 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: семь рекомендаций 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: тема вне справочника 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: повтор темы 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет тем 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нецелые минуты 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательные метры 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одна остановка 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одиннадцать остановок 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестное место 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: обложка вне каталога фото 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: адрес сайта с небезопасной схемой 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: день вне календаря 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательная цена 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет источника известной цены 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+ × tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестная цена с рублями 0ms
+   → expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 28 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > кеширует проверенный каталог и принудительно запрашивает новое содержимое
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+
+- Expected
++ Received
+
+  {
+    "ok": true,
+    "value": {
+-     "places": [
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-1",
+-         "mapUrl": "https://test.example/places/place-1",
+-         "name": "place-1",
+-         "websiteUrl": null,
+-       },
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-2",
+-         "mapUrl": "https://test.example/places/place-2",
+-         "name": "place-2",
+-         "websiteUrl": null,
+-       },
+-     ],
+-     "routes": [
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-1",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-1",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-     ],
++     "places": [],
++     "routes": [],
+      "version": 1,
+    },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:67:42
+     65|     const load = createCatalogLoader(endpoint, request);
+     66|
+     67|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+       |                                          ^
+     68|     expect(request).toHaveBeenCalledTimes(1);
+     69|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > выдаёт одинаковую ошибку при сбоях и восстанавливается после повторов
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+
+- Expected
++ Received
+
+  {
+-   "error": "CATALOG_LOAD_FAILED",
+-   "ok": false,
++   "ok": true,
++   "value": {
++     "places": [],
++     "routes": [],
++     "version": 1,
++   },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:85:42
+     83|     const load = createCatalogLoader(endpoint, request);
+     84|
+     85|     expect(await load({ force: false })).toStrictEqual(failure);
+       |                                          ^
+     86|     expect(await load({ force: true })).toStrictEqual(failure);
+     87|     expect(await load({ force: true })).toStrictEqual(failure);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > не заменяет проверенную копию невалидным ответом
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+
+- Expected
++ Received
+
+  {
+    "ok": true,
+    "value": {
+-     "places": [
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-1",
+-         "mapUrl": "https://test.example/places/place-1",
+-         "name": "place-1",
+-         "websiteUrl": null,
+-       },
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-2",
+-         "mapUrl": "https://test.example/places/place-2",
+-         "name": "place-2",
+-         "websiteUrl": null,
+-       },
+-     ],
+-     "routes": [
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-1",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-1",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-     ],
++     "places": [],
++     "routes": [],
+      "version": 1,
+    },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:96:42
+     94|     const load = createCatalogLoader(endpoint, request);
+     95|
+     96|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+       |                                          ^
+     97|     expect(await load({ force: true })).toStrictEqual(failure);
+     98|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > ФТ-1 · HTTP-загрузка и кеш > сводит параллельные чтения незагруженного каталога к одному запросу
+AssertionError: expected [ { ok: true, value: { …(3) } }, …(1) ] to strictly equal [ { ok: true, value: { …(3) } }, …(1) ]
+
+- Expected
++ Received
+
+  [
+    {
+      "ok": true,
+      "value": {
+-       "places": [
+-         {
+-           "address": "Тестовый адрес",
+-           "id": "place-1",
+-           "mapUrl": "https://test.example/places/place-1",
+-           "name": "place-1",
+-           "websiteUrl": null,
+-         },
+-         {
+-           "address": "Тестовый адрес",
+-           "id": "place-2",
+-           "mapUrl": "https://test.example/places/place-2",
+-           "name": "place-2",
+-           "websiteUrl": null,
+-         },
+-       ],
+-       "routes": [
+-         {
+-           "coverUrl": "images/test.jpg",
+-           "description": "Данные только для проверок загрузки",
+-           "distanceMeters": 1200,
+-           "durationMinutes": 45,
+-           "id": "route-1",
+-           "recommended": true,
+-           "stops": [
+-             {
+-               "description": "Синтетическое бесплатное посещение",
+-               "photoUrl": "images/test.jpg",
+-               "placeId": "place-1",
+-               "price": {
+-                 "checkedOn": "2024-02-29",
+-                 "kind": "known",
+-                 "rub": 0,
+-                 "sourceUrl": "https://test.example/free",
+-               },
+-             },
+-             {
+-               "description": "Синтетическая остановка",
+-               "photoUrl": "images/test.jpg",
+-               "placeId": "place-2",
+-               "price": {
+-                 "kind": "unknown",
+-               },
+-             },
+-           ],
+-           "title": "Синтетический маршрут route-1",
+-           "topics": [
+-             "museums",
+-           ],
+-         },
+-       ],
++       "places": [],
++       "routes": [],
+        "version": 1,
+      },
+    },
+    {
+      "ok": true,
+      "value": {
+-       "places": [
+-         {
+-           "address": "Тестовый адрес",
+-           "id": "place-1",
+-           "mapUrl": "https://test.example/places/place-1",
+-           "name": "place-1",
+-           "websiteUrl": null,
+-         },
+-         {
+-           "address": "Тестовый адрес",
+-           "id": "place-2",
+-           "mapUrl": "https://test.example/places/place-2",
+-           "name": "place-2",
+-           "websiteUrl": null,
+-         },
+-       ],
+-       "routes": [
+-         {
+-           "coverUrl": "images/test.jpg",
+-           "description": "Данные только для проверок загрузки",
+-           "distanceMeters": 1200,
+-           "durationMinutes": 45,
+-           "id": "route-1",
+-           "recommended": true,
+-           "stops": [
+-             {
+-               "description": "Синтетическое бесплатное посещение",
+-               "photoUrl": "images/test.jpg",
+-               "placeId": "place-1",
+-               "price": {
+-                 "checkedOn": "2024-02-29",
+-                 "kind": "known",
+-                 "rub": 0,
+-                 "sourceUrl": "https://test.example/free",
+-               },
+-             },
+-             {
+-               "description": "Синтетическая остановка",
+-               "photoUrl": "images/test.jpg",
+-               "placeId": "place-2",
+-               "price": {
+-                 "kind": "unknown",
+-               },
+-             },
+-           ],
+-           "title": "Синтетический маршрут route-1",
+-           "topics": [
+-             "museums",
+-           ],
+-         },
+-       ],
++       "places": [],
++       "routes": [],
+        "version": 1,
+      },
+    },
+  ]
+
+ ❯ tests/catalog/catalog-loader.test.ts:105:81
+    103|     const request = vi.fn().mockResolvedValue(response(catalog));
+    104|     const load = createCatalogLoader(endpoint, request);
+    105|     expect(await Promise.all([load({ force: false }), load({ force: fa…
+       |                                                                                 ^
+    106|       { ok: true, value: catalog },
+    107|       { ok: true, value: catalog },
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: две остановки и одна рекомендация
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+
+- Expected
++ Received
+
+  {
+    "ok": true,
+    "value": {
+-     "places": [
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-1",
+-         "mapUrl": "https://test.example/places/place-1",
+-         "name": "place-1",
+-         "websiteUrl": null,
+-       },
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-2",
+-         "mapUrl": "https://test.example/places/place-2",
+-         "name": "place-2",
+-         "websiteUrl": null,
+-       },
+-     ],
+-     "routes": [
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-1",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-1",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-     ],
++     "places": [],
++     "routes": [],
+      "version": 1,
+    },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:120:42
+    118|   ] as const)('принимает: %s', async (_label, payload) => {
+    119|     const load = createCatalogLoader(endpoint, vi.fn().mockResolvedVal…
+    120|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+       |                                          ^
+    121|   });
+    122|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: десять остановок
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+
+- Expected
++ Received
+
+  {
+    "ok": true,
+    "value": {
+-     "places": [
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-1",
+-         "mapUrl": "https://test.example/places/place-1",
+-         "name": "place-1",
+-         "websiteUrl": null,
+-       },
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-2",
+-         "mapUrl": "https://test.example/places/place-2",
+-         "name": "place-2",
+-         "websiteUrl": null,
+-       },
+-     ],
+-     "routes": [
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "ten",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут ten",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-     ],
++     "places": [],
++     "routes": [],
+      "version": 1,
+    },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:120:42
+    118|   ] as const)('принимает: %s', async (_label, payload) => {
+    119|     const load = createCatalogLoader(endpoint, vi.fn().mockResolvedVal…
+    120|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+       |                                          ^
+    121|   });
+    122|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > принимает: шесть рекомендаций
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: true, …(1) }
+
+- Expected
++ Received
+
+  {
+    "ok": true,
+    "value": {
+-     "places": [
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-1",
+-         "mapUrl": "https://test.example/places/place-1",
+-         "name": "place-1",
+-         "websiteUrl": null,
+-       },
+-       {
+-         "address": "Тестовый адрес",
+-         "id": "place-2",
+-         "mapUrl": "https://test.example/places/place-2",
+-         "name": "place-2",
+-         "websiteUrl": null,
+-       },
+-     ],
+-     "routes": [
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-0",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-0",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-1",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-1",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-2",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-2",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-3",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-3",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-4",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-4",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-       {
+-         "coverUrl": "images/test.jpg",
+-         "description": "Данные только для проверок загрузки",
+-         "distanceMeters": 1200,
+-         "durationMinutes": 45,
+-         "id": "route-5",
+-         "recommended": true,
+-         "stops": [
+-           {
+-             "description": "Синтетическое бесплатное посещение",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-1",
+-             "price": {
+-               "checkedOn": "2024-02-29",
+-               "kind": "known",
+-               "rub": 0,
+-               "sourceUrl": "https://test.example/free",
+-             },
+-           },
+-           {
+-             "description": "Синтетическая остановка",
+-             "photoUrl": "images/test.jpg",
+-             "placeId": "place-2",
+-             "price": {
+-               "kind": "unknown",
+-             },
+-           },
+-         ],
+-         "title": "Синтетический маршрут route-5",
+-         "topics": [
+-           "museums",
+-         ],
+-       },
+-     ],
++     "places": [],
++     "routes": [],
+      "version": 1,
+    },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:120:42
+    118|   ] as const)('принимает: %s', async (_label, payload) => {
+    119|     const load = createCatalogLoader(endpoint, vi.fn().mockResolvedVal…
+    120|     expect(await load({ force: false })).toStrictEqual({ ok: true, val…
+       |                                          ^
+    121|   });
+    122|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/8]⎯
+
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: пустой документ
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неверная версия
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет списка мест
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID мест
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: дубли ID маршрутов
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет рекомендаций
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: семь рекомендаций
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: тема вне справочника
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: повтор темы
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет тем
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нецелые минуты
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательные метры
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одна остановка
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: одиннадцать остановок
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестное место
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: обложка вне каталога фото
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: адрес сайта с небезопасной схемой
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: день вне календаря
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: отрицательная цена
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: нет источника известной цены
+ FAIL  tests/catalog/catalog-loader.test.ts > CatalogV1 · форма и границы > возвращает ошибку: неизвестная цена с рублями
+AssertionError: expected { ok: true, …(1) } to strictly equal { ok: false, …(1) }
+
+- Expected
++ Received
+
+  {
+-   "error": "CATALOG_LOAD_FAILED",
+-   "ok": false,
++   "ok": true,
++   "value": {
++     "places": [],
++     "routes": [],
++     "version": 1,
++   },
+  }
+
+ ❯ tests/catalog/catalog-loader.test.ts:147:42
+    145|   ] satisfies [string, unknown][])('возвращает ошибку: %s', async (_la…
+    146|     const load = createCatalogLoader(endpoint, vi.fn().mockResolvedVal…
+    147|     expect(await load({ force: false })).toStrictEqual(failure);
+       |                                          ^
+    148|   });
+    149| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/8]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  28 failed (28)
+   Start at  17:53:53
+   Duration  288ms (transform 35%, import 33%, tests 27%, worker 5%)
+Код выхода: 1. Длительность: 1.05 с.

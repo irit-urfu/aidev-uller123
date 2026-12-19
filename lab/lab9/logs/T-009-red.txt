@@ -1,0 +1,58 @@
+2026-12-06T17:57:32+05:00
+> node lab/lab9/browser-check.mjs chrome
+17:57:32 [vite] (client) Re-optimizing dependencies because vite config has changed
+Windows, chrome 158.0.8127.108, Playwright Core 1.65.1.
+FAIL: Штатный запуск из подпапки и полный каталог. AssertionError: В сборке загружается статический JSON в подпапке
+
+undefined !== 200
+
+FAIL: Две ошибки и успешный повтор с сохранённым контекстом. AssertionError: Expected values to be strictly equal:
++ actual - expected
+
++ ''
+- 'Загружаем маршруты…'
+
+FAIL: Успешная загрузка SYN-EMPTY и восстановление выдачи на 30 маршрутах. AssertionError: Expected values to be strictly equal:
++ actual - expected
+
++ ''
+- 'По выбранным интересам маршрутов не найдено'
+
+FAIL: Мобильная компоновка и доступность ошибки. AssertionError: Expected values to be strictly equal:
++ actual - expected
+
++ ''
+- 'Не удалось загрузить маршруты'
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Браузерные проверки
++ actual - expected
+
++ [
++   'chrome: Штатный запуск из подпапки и полный каталог',
++   'chrome: Две ошибки и успешный повтор с сохранённым контекстом',
++   'chrome: Успешная загрузка SYN-EMPTY и восстановление выдачи на 30 маршрутах',
++   'chrome: Мобильная компоновка и доступность ошибки'
++ ]
+- []
+
+    at file:///C:/Users/User/Documents/Codex/aidev-uller123/lab/lab9/browser-check.mjs:235:8
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [
+    'chrome: Штатный запуск из подпапки и полный каталог',
+    'chrome: Две ошибки и успешный повтор с сохранённым контекстом',
+    'chrome: Успешная загрузка SYN-EMPTY и восстановление выдачи на 30 маршрутах',
+    'chrome: Мобильная компоновка и доступность ошибки'
+  ],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.21.0
+Код выхода: 1. Длительность: 5.23 с.

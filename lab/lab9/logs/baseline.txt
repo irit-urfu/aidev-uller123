@@ -1,0 +1,57 @@
+2026-12-06T17:38:14+05:00
+> npm test
+
+> ekaterinburg-walk@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 C:/Users/User/Documents/Codex/aidev-uller123
+
+
+ Test Files  3 passed (3)
+      Tests  42 passed (42)
+   Start at  17:38:15
+   Duration  567ms (transform 46%, import 31%, worker 16%, tests 6%)
+Код выхода: 0. Длительность: 2.24 с.
+
+2026-12-06T17:38:16+05:00
+> npm run typecheck
+
+> ekaterinburg-walk@0.1.0 typecheck
+> tsc --noEmit
+Код выхода: 0. Длительность: 1.27 с.
+
+2026-12-06T17:38:17+05:00
+> npm run build
+
+> ekaterinburg-walk@0.1.0 build
+> vite build --base=./
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 26 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                0.73 kB │ gzip: 0.42 kB
+dist/assets/stone-commons-DyGqfYCp.jpg       107.15 kB
+dist/assets/pond-commons-B8a7DCEK.jpg        131.95 kB
+dist/assets/keyboard-commons-Bt_u0gdQ.jpg    138.17 kB
+dist/assets/yeltsin-commons-DomrafM9.jpg     147.37 kB
+dist/assets/palace-commons-DKjCToQ0.jpg      160.69 kB
+dist/assets/weiner-commons-Dqfo-QvT.jpg      183.71 kB
+dist/assets/business-commons-BunUGZV_.jpg    186.50 kB
+dist/assets/opera-commons-DYZ5Ht_a.jpg       187.84 kB
+dist/assets/garden-commons-CnmD7PSf.jpg      226.53 kB
+dist/assets/vysotsky-commons-DT_lV-Sk.jpg    233.78 kB
+dist/assets/literary-commons-Dap-tlXV.jpg    239.75 kB
+dist/assets/house-photo-rKMfMHFH.jpg         242.27 kB
+dist/assets/1905-commons-0_IJwn0B.jpg        246.01 kB
+dist/assets/dendro-commons-B5v0clmb.jpg      252.15 kB
+dist/assets/bridge-commons-B2oo_ypH.jpg      270.75 kB
+dist/assets/architecture-photo-D8LXrUdS.jpg  496.31 kB
+dist/assets/hero-Dw4E4rIx.jpg                537.47 kB
+dist/assets/index-Xsl1wjXA.css                 4.16 kB │ gzip: 1.54 kB
+dist/assets/index-DCczscAI.js                 32.40 kB │ gzip: 8.84 kB
+
+✓ built in 355ms
+Код выхода: 0. Длительность: 1.48 с.
