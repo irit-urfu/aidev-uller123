@@ -1,0 +1,127 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90mD:/repos/aidev-uller123[39m
+
+ [31m❯[39m tests/route/share-route.test.ts [2m([22m[2m8 tests[22m[2m | [22m[31m6 failed[39m[2m)[22m[32m 11[2mms[22m[39m
+   [31m❯[39m ФТ-26 · ссылка для обмена [2m(2)[22m
+[31m     [31m×[31m П-ФТ-26-01 · собирает каноническую ссылку на маршрут[39m[32m 5[2mms[22m[39m
+[31m     [31m×[31m П-ФТ-26-02 · кодирует идентификатор и сохраняет базу с подпапкой[39m[32m 1[2mms[22m[39m
+   [31m❯[39m ФТ-26 · выбор способа обмена [2m(5)[22m
+[31m     [31m×[31m П-ФТ-26-03 · использует Web Share, если он доступен[39m[32m 2[2mms[22m[39m
+[31m     [31m×[31m П-ФТ-26-04 · копирует ссылку, если Web Share недоступен[39m[32m 1[2mms[22m[39m
+[31m     [31m×[31m П-ФТ-26-05 · при отказе Web Share переходит к копированию[39m[32m 1[2mms[22m[39m
+     [32m✓[39m П-ФТ-26-06 · без доступных способов сообщает о неудаче[32m 0[2mms[22m[39m
+     [32m✓[39m П-ФТ-26-07 · при отказе копирования сообщает о неудаче[32m 0[2mms[22m[39m
+   [31m❯[39m ФТ-26 · ссылка открывает тот же маршрут [2m(1)[22m
+[31m     [31m×[31m П-ФТ-26-08 · идентификатор из ссылки открывает исходный маршрут[39m[32m 1[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 6 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/route/share-route.test.ts[2m > [22mФТ-26 · ссылка для обмена[2m > [22mП-ФТ-26-01 · собирает каноническую ссылку на маршрут
+[31m[1mAssertionError[22m: expected '' to be 'https://ekb.example/#route/museum' // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- https://ekb.example/#route/museum[39m
+
+[36m [2m❯[22m tests/route/share-route.test.ts:[2m11:43[22m[39m
+    [90m  9|[39m [34mdescribe[39m([32m'ФТ-26 · ссылка для обмена'[39m[33m,[39m () [33m=>[39m {
+    [90m 10|[39m   [34mit[39m([32m'П-ФТ-26-01 · собирает каноническую ссылку на маршрут'[39m[33m,[39m () [33m=>[39m {
+    [90m 11|[39m     expect(routeShareUrl('museum', base)).toBe('https://ekb.example/#r…
+    [90m   |[39m                                           [31m^[39m
+    [90m 12|[39m   })[33m;[39m
+    [90m 13|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m tests/route/share-route.test.ts[2m > [22mФТ-26 · ссылка для обмена[2m > [22mП-ФТ-26-02 · кодирует идентификатор и сохраняет базу с подпапкой
+[31m[1mAssertionError[22m: expected '' to be 'https://ekb.example/walks/#route/a%2F…' // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- https://ekb.example/walks/#route/a%2Fb%20c[39m
+
+[36m [2m❯[22m tests/route/share-route.test.ts:[2m16:8[22m[39m
+    [90m 14|[39m   it('П-ФТ-26-02 · кодирует идентификатор и сохраняет базу с подпапкой…
+    [90m 15|[39m     expect(routeShareUrl('a/b c', { origin: 'https://ekb.example', pat…
+    [90m 16|[39m       [33m.[39m[34mtoBe[39m([32m'https://ekb.example/walks/#route/a%2Fb%20c'[39m)[33m;[39m
+    [90m   |[39m        [31m^[39m
+    [90m 17|[39m   })[33m;[39m
+    [90m 18|[39m })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m tests/route/share-route.test.ts[2m > [22mФТ-26 · выбор способа обмена[2m > [22mП-ФТ-26-03 · использует Web Share, если он доступен
+[31m[1mAssertionError[22m: expected 'failed' to be 'shared' // Object.is equality[39m
+
+Expected: [32m"[7mshar[27med"[39m
+Received: [31m"[7mfail[27med"[39m
+
+[36m [2m❯[22m tests/route/share-route.test.ts:[2m25:21[22m[39m
+    [90m 23|[39m     [35mconst[39m copy [33m=[39m vi[33m.[39m[34mfn[39m([35masync[39m () [33m=>[39m {})[33m;[39m
+    [90m 24|[39m     const outcome = await shareRoute('Музейный день', 'https://ekb.exa…
+    [90m 25|[39m     [34mexpect[39m(outcome)[33m.[39m[34mtoBe[39m([32m'shared'[39m)[33m;[39m
+    [90m   |[39m                     [31m^[39m
+    [90m 26|[39m     expect(share).toHaveBeenCalledWith({ title: 'Музейный день', url: …
+    [90m 27|[39m     [34mexpect[39m(copy)[33m.[39mnot[33m.[39m[34mtoHaveBeenCalled[39m()[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m tests/route/share-route.test.ts[2m > [22mФТ-26 · выбор способа обмена[2m > [22mП-ФТ-26-04 · копирует ссылку, если Web Share недоступен
+[31m[1mAssertionError[22m: expected 'failed' to be 'copied' // Object.is equality[39m
+
+Expected: [32m"[7mcopi[27med"[39m
+Received: [31m"[7mfail[27med"[39m
+
+[36m [2m❯[22m tests/route/share-route.test.ts:[2m33:21[22m[39m
+    [90m 31|[39m     [35mconst[39m copy [33m=[39m vi[33m.[39m[34mfn[39m([35masync[39m () [33m=>[39m {})[33m;[39m
+    [90m 32|[39m     const outcome = await shareRoute('Музейный день', 'https://ekb.exa…
+    [90m 33|[39m     [34mexpect[39m(outcome)[33m.[39m[34mtoBe[39m([32m'copied'[39m)[33m;[39m
+    [90m   |[39m                     [31m^[39m
+    [90m 34|[39m     expect(copy).toHaveBeenCalledWith('https://ekb.example/#route/muse…
+    [90m 35|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m tests/route/share-route.test.ts[2m > [22mФТ-26 · выбор способа обмена[2m > [22mП-ФТ-26-05 · при отказе Web Share переходит к копированию
+[31m[1mAssertionError[22m: expected 'failed' to be 'copied' // Object.is equality[39m
+
+Expected: [32m"[7mcopi[27med"[39m
+Received: [31m"[7mfail[27med"[39m
+
+[36m [2m❯[22m tests/route/share-route.test.ts:[2m43:21[22m[39m
+    [90m 41|[39m     [35mconst[39m copy [33m=[39m vi[33m.[39m[34mfn[39m([35masync[39m () [33m=>[39m {})[33m;[39m
+    [90m 42|[39m     const outcome = await shareRoute('Музейный день', 'https://ekb.exa…
+    [90m 43|[39m     [34mexpect[39m(outcome)[33m.[39m[34mtoBe[39m([32m'copied'[39m)[33m;[39m
+    [90m   |[39m                     [31m^[39m
+    [90m 44|[39m     [34mexpect[39m(copy)[33m.[39m[34mtoHaveBeenCalledTimes[39m([34m1[39m)[33m;[39m
+    [90m 45|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m tests/route/share-route.test.ts[2m > [22mФТ-26 · ссылка открывает тот же маршрут[2m > [22mП-ФТ-26-08 · идентификатор из ссылки открывает исходный маршрут
+[31m[1mAssertionError[22m: expected false to be true // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- true[39m
+[31m+ false[39m
+
+[36m [2m❯[22m tests/route/share-route.test.ts:[2m70:23[22m[39m
+    [90m 68|[39m     [35mconst[39m id [33m=[39m [34mdecodeURIComponent[39m(url[33m.[39m[34msplit[39m([32m'#route/'[39m)[[34m1[39m] [33m??[39m [32m''[39m)[33m;[39m
+    [90m 69|[39m     const result = await openRoute(id, 'catalog', context, async () =>…
+    [90m 70|[39m     [34mexpect[39m(result[33m.[39mok)[33m.[39m[34mtoBe[39m([35mtrue[39m)[33m;[39m
+    [90m   |[39m                       [31m^[39m
+    [90m 71|[39m     [34mexpect[39m(result[33m.[39mok [33m&&[39m result[33m.[39mroute[33m.[39mid)[33m.[39m[34mtoBe[39m(route[33m.[39mid)[33m;[39m
+    [90m 72|[39m   })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m6 failed[39m[22m[2m | [22m[1m[32m2 passed[39m[22m[90m (8)[39m
+[2m   Start at [22m 13:05:40
+[2m   Duration [22m 275ms[2m (worker 47%, environment 21%, transform 17%, import 9%, tests 6%)[22m
+
