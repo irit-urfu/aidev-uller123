@@ -11,14 +11,25 @@ export interface ShareDeps {
 }
 
 export function routeShareUrl(id: string, base: ShareBase): string {
-  void id;
-  void base;
-  return '';
+  return `${base.origin}${base.pathname}#route/${encodeURIComponent(id)}`;
 }
 
 export async function shareRoute(title: string, url: string, deps: ShareDeps): Promise<ShareOutcome> {
-  void title;
-  void url;
-  void deps;
+  if (deps.share) {
+    try {
+      await deps.share({ title, url });
+      return 'shared';
+    } catch {
+      // Диалог отменён или система отказала — пробуем скопировать ссылку.
+    }
+  }
+  if (deps.copy) {
+    try {
+      await deps.copy(url);
+      return 'copied';
+    } catch {
+      return 'failed';
+    }
+  }
   return 'failed';
 }

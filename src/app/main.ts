@@ -2,6 +2,7 @@ import { createCatalogLoader } from '../catalog/catalog-loader';
 import { createFavorites } from '../favorites/favorites';
 import { routeView } from '../route/route-view';
 import { openRoute, type Origin } from '../route/open-route';
+import { routeShareUrl, shareRoute, type ShareDeps, type ShareOutcome } from '../route/share-route';
 import { initialCatalogContext } from '../catalog/catalog';
 import type { Route } from '../shared/contracts/catalog';
 import { createCard, mountCatalog, type WalkCard } from './catalog-view';
@@ -54,6 +55,23 @@ function favoriteButton(id: string) {
     if (location.hash === '#favorites') void navigate(false, true);
   });
   return button;
+}
+type ShareCapableNavigator = {
+  share?: (data: { title: string; url: string }) => Promise<void>;
+  clipboard?: { writeText?: (text: string) => Promise<void> };
+};
+function shareAdapter(): ShareDeps {
+  const nav = navigator as unknown as ShareCapableNavigator;
+  const share = nav.share?.bind(nav);
+  const writeText = nav.clipboard?.writeText?.bind(nav.clipboard);
+  const deps: { share?: ShareDeps['share']; copy?: ShareDeps['copy'] } = {};
+  if (share) deps.share = data => share(data);
+  if (writeText) deps.copy = text => writeText(text);
+  return deps;
+}
+async function shareCurrentRoute(id: string, title: string): Promise<ShareOutcome> {
+  const url = routeShareUrl(id, { origin: location.origin, pathname: location.pathname });
+  return shareRoute(title, url, shareAdapter());
 }
 function decorate(item: HTMLLIElement, walk: WalkCard, origin: Origin) {
   const title = item.querySelector('h3')!;
@@ -121,7 +139,12 @@ async function navigate(force = false, focusFirst = false) {
     try { id = decodeURIComponent(rawId ?? ''); } catch { /* Invalid fragment shows the same recovery screen. */ }
     const opened = await openRoute(id ?? '', origin, catalogContext(), () => load({ force }));
     if (generation !== sequence) return;
-    const article = opened.ok && routeView(opened.route, opened.places, favoriteButton(opened.id));
+    let article: HTMLElement | null = null;
+    if (opened.ok) {
+      const routeId = opened.id;
+      const routeTitle = opened.route.title;
+      article = routeView(opened.route, opened.places, favoriteButton(routeId), () => shareCurrentRoute(routeId, routeTitle));
+    }
     if (!article) { showFailure(true, origin); return; }
     screen.replaceChildren(back(origin), article);
   } else {
