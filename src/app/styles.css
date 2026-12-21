@@ -272,3 +272,12 @@ nav a[aria-current="page"] { font-weight: 750; background: var(--sage); border-r
 .walk-detail li img { max-width: 24rem; margin-bottom: .8rem; }
 .place-links a { background: var(--sage); border-radius: .4rem; }
 @media (max-width: 40rem) { .walk-overview { grid-template-columns: 1fr; } }
+.route-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; }
+.share-walk {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: .5rem .85rem;
+  font: inherit; color: var(--card); background: var(--pine); border: 1px solid var(--pine); border-radius: .5rem; cursor: pointer;
+}
+.share-walk::before { content: '↗' / ''; margin-inline-end: .38em; }
+.share-walk:hover { background: #254f45; }
+.share-note { color: var(--muted); font-size: .9rem; }
+.share-note:empty { display: none; }
