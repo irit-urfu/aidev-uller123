@@ -1,0 +1,72 @@
+{
+  "method_commit": "b1e8e85c71e4cdc05b8097aa3882c33e4cc1fc72",
+  "route": "pipelines/feature.md",
+  "answers": [
+    {
+      "question": "1",
+      "answer": "yes",
+      "evidence": "Постановка ДЗ 12: пользователь может вспомнить или сравнить остановки сохранённой прогулки прямо в избранном. Сейчас Э-3 позволяет открыть маршрут или удалить его (docs/design.md, Э-3.1 и Э-3.3)."
+    },
+    {
+      "question": "2",
+      "answer": "yes",
+      "evidence": "На Э-3 появляется свёрнутый список остановок в каждой сохранённой карточке. Действия открытия и удаления остаются доступны по ФТ-9 и ФТ-23."
+    },
+    {
+      "question": "3",
+      "answer": "no",
+      "evidence": "Критерии предпросмотра опираются на существующий порядок остановок. Правила расходов, доступа и хранения избранного заданы ФТ-13, ФТ-19–ФТ-25."
+    },
+    {
+      "question": "4",
+      "answer": "no",
+      "evidence": "На странице используются существующие Route, Stop и Place из src/shared/contracts/catalog.ts. Предпросмотр остаётся на экране избранного и использует текущий каталог."
+    },
+    {
+      "question": "5",
+      "answer": "yes",
+      "evidence": "Сохранённые ID уже связываются с маршрутами в src/app/main.ts. Для предпросмотра используются уже загруженные Route.stops и названия Place.name."
+    },
+    {
+      "question": "6",
+      "answer": "no",
+      "evidence": "Предпросмотр только отображает данные публичного каталога. Проверки проводятся на локальном стенде, изменение хранилища и выкатка вне границ задачи."
+    },
+    {
+      "question": "7",
+      "answer": "no",
+      "evidence": "Действующие нормы реакции, компоновки и доступности из docs/spec.md применяются к новому элементу. Пороговые значения и профиль испытаний сохраняются."
+    },
+    {
+      "question": "8",
+      "answer": "no",
+      "evidence": "README.md и package.json описывают локальный запуск и статическую сборку на Node.js 24. Постановка не требует платформы, миграций, новых зависимостей или другого порядка выкатки."
+    }
+  ],
+  "files": [
+    ".gitmodules",
+    "AGENTS.md",
+    "method",
+    "docs/product.md",
+    "docs/spec.md",
+    "docs/design.md",
+    "docs/architecture.md",
+    "docs/testing.md",
+    "docs/tasks.md",
+    "tasks/T-010.md",
+    "src/app/main.ts",
+    "src/app/styles.css",
+    "lab/lab12/report.md",
+    "lab/lab12/document-map.md",
+    "lab/lab12/green-browser.txt",
+    "lab/lab12/green-build.txt",
+    "lab/lab12/impact.json",
+    "lab/lab12/method-checks.md",
+    "lab/lab12/nfr.txt",
+    "lab/lab12/preview-nfr.mjs",
+    "lab/lab12/red-evidence.json",
+    "lab/lab12/review.md",
+    "lab/lab12/test-manifest.json",
+    "lab/lab12/tests/favorites-preview.mjs"
+  ]
+}
