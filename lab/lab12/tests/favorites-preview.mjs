@@ -122,6 +122,11 @@ function inspectUi(operation, { routeId, href, actionLabel, previewLabel, emptyM
   if (operation === 'empty') {
     return normalize(document.body?.innerText).includes(emptyMessage) && actionsIn(document, actionLabel).length === 0;
   }
+  if (operation === 'choose-route' || operation === 'return-favorites') {
+    const label = operation === 'choose-route' ? 'Выбрать маршрут' : 'Вернуться в избранное';
+    return [...document.querySelectorAll(`a[href], ${controls}`)]
+      .find(control => visible(control) && name(control).includes(label)) ?? null;
+  }
   if (operation === 'detail') {
     return location.href === href && [...document.querySelectorAll('main h1, main h2, main [role="heading"], h1')]
       .some(heading => visible(heading) && normalize(heading.innerText) === title);
@@ -235,13 +240,14 @@ async function openCatalog(cdp) {
   assert.ifError(response.errorText);
 }
 
-async function openFavorites(cdp) {
-  await click(cdp, 'nav');
+async function openFavorites(cdp, operation = 'nav') {
+  await click(cdp, operation);
   await eventually(() => evaluate(cdp, () => location.hash === '#favorites', []), 'Избранное не открылось');
 }
 
 async function assertEmpty(cdp) {
   await eventually(() => ui(cdp, 'empty'), `Пустое избранное не показывает «${emptyMessage}»`);
+  await eventually(() => ui(cdp, 'choose-route', {}, false), 'В пустом избранном нет действия «Выбрать маршрут»');
 }
 
 function selectWalks(catalogLinks, { routes, places }) {
@@ -299,9 +305,15 @@ async function test(cdp) {
   await click(cdp, 'preview', second);
   await assertPreview(cdp, second, true);
   await assertPreview(cdp, first, false);
+  await click(cdp, 'preview', first);
+  await assertPreview(cdp, first, true);
+  await assertPreview(cdp, second, true);
   await click(cdp, 'preview', second);
   await assertPreview(cdp, second, false);
-  console.log('OK: две карточки, раскрытие только выбранного маршрута');
+  await assertPreview(cdp, first, true);
+  await click(cdp, 'preview', first);
+  await assertPreview(cdp, first, false);
+  console.log('OK: карточки раскрываются и сворачиваются независимо');
 
   const nav = await ui(cdp, 'nav', {}, false);
   await onElement(cdp, nav, function () { this.focus(); });
@@ -315,15 +327,20 @@ async function test(cdp) {
   await assertKeyboardFocusIsVisible(cdp, first);
   console.log('OK: Tab, Enter, пробел, видимый фокус и состояние в дереве доступности');
 
+  await click(cdp, 'preview', first);
+  await assertPreview(cdp, first, true);
   const favoriteHref = await click(cdp, 'route-link', first);
   await eventually(() => ui(cdp, 'detail', { ...first, href: favoriteHref }), `Полная страница «${first.title}» не открылась`);
-  await openFavorites(cdp);
+  await openFavorites(cdp, 'return-favorites');
+  await assertPreview(cdp, first, false);
+  await assertPreview(cdp, second, false);
+  console.log('OK: полная страница и возврат в избранное со свёрнутыми списками');
   await click(cdp, 'action', first);
   await eventually(async () => !(await ui(cdp, 'route-link', first, false)), `Маршрут «${first.title}» не удалён`);
   assert.ok(await ui(cdp, 'route-link', second, false), `Маршрут «${second.title}» должен остаться`);
   await click(cdp, 'action', second);
   await assertEmpty(cdp);
-  console.log('OK: открытие полной страницы и удаление из избранного');
+  console.log('OK: удаление из избранного');
 }
 
 async function main() {
