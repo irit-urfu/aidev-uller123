@@ -75,7 +75,7 @@ async function connect(debuggerUrl) {
 }
 
 // Operate on rendered elements and the public links and controls that a user sees.
-function inspectUi(operation, { href, actionLabel, previewLabel, emptyMessage, title } = {}) {
+function inspectUi(operation, { routeId, href, actionLabel, previewLabel, emptyMessage, title } = {}) {
   const normalize = value => String(value ?? '').replace(/\s+/gu, ' ').trim();
   const visible = element => Boolean(element?.getClientRects().length) && element.checkVisibility({
     checkOpacity: true,
@@ -85,7 +85,11 @@ function inspectUi(operation, { href, actionLabel, previewLabel, emptyMessage, t
   const name = element => normalize(element.getAttribute('aria-label') || element.innerText || element.value);
   const actionsIn = (area, label) => [...area.querySelectorAll(controls)].filter(control => visible(control) && name(control) === label);
   const linksIn = area => [...area.querySelectorAll('a[href]')].filter(visible);
-  const pointsAtRoute = link => link.href === href;
+
+  function routeIdOf(link) {
+    const match = new URL(link.href).hash.match(/^#route\/([^/]+)(?:\/favorites)?$/u);
+    return match ? decodeURIComponent(match[1]) : null;
+  }
 
   function cardAround(link) {
     const candidate = link.closest('article, li, [role="article"], [role="listitem"]');
@@ -105,8 +109,9 @@ function inspectUi(operation, { href, actionLabel, previewLabel, emptyMessage, t
   if (operation === 'catalog') {
     return actionsIn(document, actionLabel).flatMap(action => {
       for (let area = action.parentElement; area && !area.matches('main, [role="main"], body'); area = area.parentElement) {
-        const links = linksIn(area).filter(link => normalize(link.innerText));
-        if (links.length) return links.map(link => ({ href: link.href, title: normalize(link.innerText) }));
+        const links = linksIn(area).map(link => ({ routeId: routeIdOf(link), title: normalize(link.innerText) }));
+        const routeLinks = links.filter(link => link.routeId && link.title);
+        if (routeLinks.length) return routeLinks;
       }
       return [];
     });
@@ -122,7 +127,7 @@ function inspectUi(operation, { href, actionLabel, previewLabel, emptyMessage, t
       .some(heading => visible(heading) && normalize(heading.innerText) === title);
   }
 
-  const link = linksIn(document).find(candidate => pointsAtRoute(candidate) && cardAround(candidate));
+  const link = linksIn(document).find(candidate => routeIdOf(candidate) === routeId && cardAround(candidate));
   if (operation === 'route-link') return link ?? null;
   const card = link && cardAround(link);
   if (operation === 'action') return card ? actionsIn(card, actionLabel)[0] : null;
@@ -163,14 +168,15 @@ async function onElement(cdp, objectId, fn) {
 
 async function click(cdp, operation, options) {
   const objectId = await eventually(() => ui(cdp, operation, options, false), `Элемент ${operation} недоступен`);
-  const point = await onElement(cdp, objectId, function () {
+  const { x, y, href } = await onElement(cdp, objectId, function () {
     this.scrollIntoView({ block: 'center', inline: 'nearest' });
     const bounds = this.getBoundingClientRect();
-    return { x: bounds.x + bounds.width / 2, y: bounds.y + bounds.height / 2 };
+    return { x: bounds.x + bounds.width / 2, y: bounds.y + bounds.height / 2, href: this.href };
   });
   for (const type of ['mousePressed', 'mouseReleased']) {
-    await cdp.send('Input.dispatchMouseEvent', { type, ...point, button: 'left', clickCount: 1 });
+    await cdp.send('Input.dispatchMouseEvent', { type, x, y, button: 'left', clickCount: 1 });
   }
+  return href;
 }
 
 async function press(cdp, code) {
@@ -242,17 +248,14 @@ function selectWalks(catalogLinks, { routes, places }) {
   assert.ok(Array.isArray(routes) && Array.isArray(places), 'Публичный JSON должен содержать массивы routes и places');
   const placeNames = new Map(places.map(place => [place.id, place.name]));
   const walks = routes.flatMap(route => {
-    const link = catalogLinks.find(({ href }) => {
-      const url = new URL(href);
-      return decodeURIComponent(`${url.pathname}${url.search}${url.hash}`).split(/[/?#&=]/u).includes(String(route.id));
-    }) ?? catalogLinks.find(({ title }) => title === (route.title ?? route.name));
+    const link = catalogLinks.find(({ routeId }) => routeId === String(route.id));
     if (!link || !Array.isArray(route.stops)) return [];
     const stops = route.stops.map(stop => placeNames.get(stop.placeId)?.replace(/\s+/gu, ' ').trim());
     if (new Set(stops).size < 2 || !stops.every(Boolean)) return [];
     return [{ ...link, stops }];
   });
   const first = walks[0];
-  const second = walks.find(walk => walk.href !== first.href && JSON.stringify(walk.stops) !== JSON.stringify(first.stops));
+  const second = walks.find(walk => walk.routeId !== first.routeId && JSON.stringify(walk.stops) !== JSON.stringify(first.stops));
   assert.ok(first && second, 'Нужны два доступных в каталоге маршрута с разными последовательностями остановок');
   return [first, second];
 }
@@ -312,8 +315,8 @@ async function test(cdp) {
   await assertKeyboardFocusIsVisible(cdp, first);
   console.log('OK: Tab, Enter, пробел, видимый фокус и состояние в дереве доступности');
 
-  await click(cdp, 'route-link', first);
-  await eventually(() => ui(cdp, 'detail', first), `Полная страница «${first.title}» не открылась`);
+  const favoriteHref = await click(cdp, 'route-link', first);
+  await eventually(() => ui(cdp, 'detail', { ...first, href: favoriteHref }), `Полная страница «${first.title}» не открылась`);
   await openFavorites(cdp);
   await click(cdp, 'action', first);
   await eventually(async () => !(await ui(cdp, 'route-link', first, false)), `Маршрут «${first.title}» не удалён`);
