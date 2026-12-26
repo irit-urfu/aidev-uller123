@@ -61,6 +61,20 @@ function decorate(item: HTMLLIElement, walk: WalkCard, origin: Origin) {
   title.replaceChildren(link(walk.title, href));
   item.append(favoriteButton(walk.id));
 }
+function stopPreview(route: Route, placeNames: ReadonlyMap<string, string>) {
+  const preview = document.createElement('details');
+  preview.className = 'stop-preview';
+  const summary = document.createElement('summary');
+  summary.textContent = 'Остановки';
+  const stops = document.createElement('ol');
+  for (const stop of route.stops) {
+    const item = document.createElement('li');
+    item.textContent = placeNames.get(stop.placeId)!;
+    stops.append(item);
+  }
+  preview.append(summary, stops);
+  return preview;
+}
 function back(origin: Origin) {
   return link(origin === 'favorites' ? 'Вернуться в избранное' : 'Вернуться в каталог', '#' + origin);
 }
@@ -135,10 +149,13 @@ async function navigate(force = false, focusFirst = false) {
     if (ids.length > 0) {
       const grid = document.createElement('ul');
       grid.className = 'route-grid';
+      const placeNames = new Map(data.places.map(place => [place.id, place.name]));
       for (const id of ids) {
-        const walk = asCard(byId.get(id)!);
+        const route = byId.get(id)!;
+        const walk = asCard(route);
         const item = createCard(walk);
         decorate(item, walk, 'favorites');
+        item.append(stopPreview(route, placeNames));
         grid.append(item);
       }
       screen.replaceChildren(title, grid);
