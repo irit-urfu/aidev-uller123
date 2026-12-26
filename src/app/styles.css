@@ -257,6 +257,18 @@ nav a, #walk-screen > a, .place-links a, .save-walk {
 nav a[aria-current="page"] { font-weight: 750; background: var(--sage); border-radius: .5rem; }
 .save-walk { align-self: flex-start; font: inherit; color: var(--pine); background: var(--card); border: 1px solid var(--muted); border-radius: .5rem; cursor: pointer; }
 .save-walk[aria-pressed="true"] { background: var(--sage); }
+.stop-preview { color: var(--pine); }
+.stop-preview summary {
+  min-block-size: 44px;
+  padding: .65rem .5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.stop-preview ol {
+  margin: 0;
+  padding-inline-start: 1.65rem;
+  overflow-wrap: anywhere;
+}
 .save-walk::before { content: '♡' / ''; margin-inline-end: .38em; }
 .save-walk[aria-pressed="true"]::before { content: '♥' / ''; color: var(--brick); }
 #storage-warning:not([hidden]) { margin-bottom: 1rem; padding: .85rem; background: #fae5e5; color: #78172a; }
