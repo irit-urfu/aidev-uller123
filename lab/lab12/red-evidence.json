@@ -1,0 +1,14 @@
+{
+  "change_type": "new",
+  "red": [
+    {
+      "command": "node acceptance_tests/favorites-preview.mjs",
+      "exit_code": 1,
+      "output": "OK: карточки каталога без предпросмотра\nOK: пустое избранное\nError: В карточке «Вдоль воды, без спешки» нет видимого элемента «Остановки»\n    at eventually (acceptance_tests/favorites-preview.mjs:28:9)\n    at async assertPreview (acceptance_tests/favorites-preview.mjs:188:20)\n    at async test (acceptance_tests/favorites-preview.mjs:284:3)\n    at async main (acceptance_tests/favorites-preview.mjs:350:7) {\n  [cause]: undefined\n}\n",
+      "recorded_by": "orchestrator",
+      "sha": "188fd693d9e02de57d9fc4f5a0d67ec033c53924"
+    }
+  ],
+  "before": [],
+  "after": []
+}
